@@ -1,0 +1,91 @@
+{
+  "entity": "machine-2-6",
+  "interval": 26,
+  "model": "gpt-4o",
+  "prompt_version": "table_then_graph_pilot_v1",
+  "input_image": "vlm_example_machine-2-6_iv26.png",
+  "candidate_count": 27,
+  "relation_pair_count": 63,
+  "response": {
+    "initial_table_cues": [
+      "채널 6: test 후보 범위 이탈률 99.2%, test 최대 급변 524.900",
+      "채널 23: test 후보 범위 이탈률 52.3%, test 최대 급변 533.351",
+      "채널 35: test 최대 급변 127.052"
+    ],
+    "visual_observations": [
+      "채널 6: 27900 근처에서 급격한 상승",
+      "채널 23: 27950 근처에서 급격한 변동",
+      "채널 35: 27900 이후 지속적인 변동"
+    ],
+    "channel_ranking": [
+      {
+        "rank": 1,
+        "channel": 6,
+        "priority_score": 90,
+        "table_evidence": "test 후보 범위 이탈률 99.2%, test 최대 급변 524.900",
+        "graph_evidence": "27900 근처에서 급격한 상승",
+        "confidence": "높음"
+      },
+      {
+        "rank": 2,
+        "channel": 23,
+        "priority_score": 85,
+        "table_evidence": "test 후보 범위 이탈률 52.3%, test 최대 급변 533.351",
+        "graph_evidence": "27950 근처에서 급격한 변동",
+        "confidence": "높음"
+      },
+      {
+        "rank": 3,
+        "channel": 35,
+        "priority_score": 80,
+        "table_evidence": "test 최대 급변 127.052",
+        "graph_evidence": "27900 이후 지속적인 변동",
+        "confidence": "높음"
+      }
+    ],
+    "relation_findings": [
+      {
+        "channel_pair": [
+          20,
+          35
+        ],
+        "train_relation": "같은 방향, 강도 0.89",
+        "test_change": "test 최대 이탈 419.1",
+        "graph_evidence": "27900 이후 동시 변동",
+        "confidence": "높음"
+      },
+      {
+        "channel_pair": [
+          27,
+          35
+        ],
+        "train_relation": "같은 방향, 강도 0.89",
+        "test_change": "test 최대 이탈 418.8",
+        "graph_evidence": "27900 이후 동시 변동",
+        "confidence": "높음"
+      }
+    ],
+    "uncertainties": [
+      "기준 불안정, 표와 그래프 불일치, 해석 한계"
+    ]
+  },
+  "usage": {
+    "completion_tokens": 559,
+    "prompt_tokens": 4898,
+    "total_tokens": 5457,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  }
+}

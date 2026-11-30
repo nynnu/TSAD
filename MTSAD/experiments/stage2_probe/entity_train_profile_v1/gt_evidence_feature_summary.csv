@@ -1,0 +1,15 @@
+feature,column,interpretation,gt_n,non_gt_n,gt_median,non_gt_median,median_difference_gt_minus_non_gt,auc_gt_positive
+self_range_outside_fraction,test_fraction_outside_fit_q05_q95,high=more,2449,8361,0.3571428571428571,0.1507936507936507,0.2063492063492064,0.5885855204087069
+self_max_deviation_iqr,test_max_deviation_over_fit_iqr,high=more,2157,7557,11.201462879434352,3.325387052084937,7.876075827349416,0.6631710881092907
+self_longest_outside_run,test_longest_outside_run,high=more,2449,8361,7.0,2.0,5.0,0.6556820738569753
+self_max_step_q99_ratio,test_max_step_over_fit_q99,high=more,2334,8074,6.76777860691942,1.200001519999392,5.567777086920028,0.8114317031893715
+daily_phase_max_surprise,daily_phase_max_tail_surprise,high=more,2449,8361,3.8573928109209015,2.6532728282649765,1.204119982655925,0.6965769683849293
+daily_phase_fraction_p01,daily_phase_fraction_p_lt_0_01,high=more,2449,8361,0.25,0.0714285714285714,0.1785714285714286,0.65234615848759
+daily_train_shape_repeatability,train_daily_shape_correlation,high=more reliable repetition,2449,8361,0.6934991653642806,0.7040433104185059,-0.010544145054225296,0.4936556487911339
+daily_vs_global_advantage,phase_minus_global_max_surprise,positive=phase more surprising,2449,8361,0.0,0.0,0.0,0.4662172790907482
+relation_break_max_q99,relation_break_max_q99_ratio,high=more,2045,6848,6.749034183841575,1.3335876391430102,5.415446544698565,0.7990550307908507
+relation_break_fraction,relation_break_fraction_gt_q99,high=more,2045,6848,0.1666666666666666,0.0535714285714285,0.11309523809523811,0.7357699426456139
+group_shared_amp_q99,group_shared_amp_q99_ratio,high=shared mode,798,3053,4.078906613620701,1.0987818754012024,2.9801247382194984,0.8037888694878369
+group_off_axis_q99,group_off_axis_q99_ratio,high=relationship change,798,3053,5.253266084207934,1.1535517550167849,4.0997143291911495,0.8175757933976769
+group_effective_channels,group_pc1_effective_channels,high=broader group,798,3053,5.232174035934004,4.602320830319245,0.6298532056147588,0.549714853790224
+group_support_ge2_fraction,group_fraction_support_ge2,high=broader support,798,3053,0.3571428571428571,0.2142857142857142,0.1428571428571429,0.7002299394079696

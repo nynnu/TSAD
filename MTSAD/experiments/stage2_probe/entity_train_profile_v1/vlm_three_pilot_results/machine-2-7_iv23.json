@@ -1,0 +1,127 @@
+{
+  "entity": "machine-2-7",
+  "interval": 23,
+  "model": "gpt-4o",
+  "prompt_version": "table_then_graph_pilot_v1",
+  "input_image": "vlm_example_machine-2-7_iv23.png",
+  "candidate_count": 31,
+  "relation_pair_count": 44,
+  "response": {
+    "initial_table_cues": [
+      "채널 18, 10, 20, 27: test 후보 범위 이탈률 100%, test 최대 급변 매우 높음",
+      "채널 21, 30: test 후보 범위 이탈률 97.4%, test 최대 급변 매우 높음",
+      "채널 0: test 후보 범위 이탈률 96.8%, test 최대 급변 높음"
+    ],
+    "visual_observations": [
+      "채널 18: 18700-18850 구간에서 급격한 상승",
+      "채널 10: 18700-18850 구간에서 급격한 상승",
+      "채널 20: 18700-18850 구간에서 급격한 상승",
+      "채널 27: 18700-18850 구간에서 급격한 상승",
+      "채널 21: 18700-18850 구간에서 급격한 상승",
+      "채널 30: 18700-18850 구간에서 급격한 상승",
+      "채널 0: 18700-18850 구간에서 급격한 상승"
+    ],
+    "channel_ranking": [
+      {
+        "rank": 1,
+        "channel": 18,
+        "priority_score": 90,
+        "table_evidence": "test 후보 범위 이탈률 100%, test 최대 급변 매우 높음",
+        "graph_evidence": "18700-18850 구간에서 급격한 상승",
+        "confidence": "높음"
+      },
+      {
+        "rank": 1,
+        "channel": 10,
+        "priority_score": 90,
+        "table_evidence": "test 후보 범위 이탈률 100%, test 최대 급변 매우 높음",
+        "graph_evidence": "18700-18850 구간에서 급격한 상승",
+        "confidence": "높음"
+      },
+      {
+        "rank": 1,
+        "channel": 20,
+        "priority_score": 90,
+        "table_evidence": "test 후보 범위 이탈률 100%, test 최대 급변 매우 높음",
+        "graph_evidence": "18700-18850 구간에서 급격한 상승",
+        "confidence": "높음"
+      },
+      {
+        "rank": 1,
+        "channel": 27,
+        "priority_score": 90,
+        "table_evidence": "test 후보 범위 이탈률 100%, test 최대 급변 매우 높음",
+        "graph_evidence": "18700-18850 구간에서 급격한 상승",
+        "confidence": "높음"
+      },
+      {
+        "rank": 2,
+        "channel": 21,
+        "priority_score": 85,
+        "table_evidence": "test 후보 범위 이탈률 97.4%, test 최대 급변 매우 높음",
+        "graph_evidence": "18700-18850 구간에서 급격한 상승",
+        "confidence": "높음"
+      },
+      {
+        "rank": 2,
+        "channel": 30,
+        "priority_score": 85,
+        "table_evidence": "test 후보 범위 이탈률 97.4%, test 최대 급변 매우 높음",
+        "graph_evidence": "18700-18850 구간에서 급격한 상승",
+        "confidence": "높음"
+      },
+      {
+        "rank": 3,
+        "channel": 0,
+        "priority_score": 80,
+        "table_evidence": "test 후보 범위 이탈률 96.8%, test 최대 급변 높음",
+        "graph_evidence": "18700-18850 구간에서 급격한 상승",
+        "confidence": "높음"
+      }
+    ],
+    "relation_findings": [
+      {
+        "channel_pair": [
+          21,
+          27
+        ],
+        "train_relation": "같은 방향, 강도 0.91",
+        "test_change": "18700-18850 구간에서 함께 급격한 상승",
+        "graph_evidence": "동일 구간에서 유사한 패턴",
+        "confidence": "높음"
+      },
+      {
+        "channel_pair": [
+          15,
+          18
+        ],
+        "train_relation": "같은 방향, 강도 0.69",
+        "test_change": "18700-18850 구간에서 함께 급격한 상승",
+        "graph_evidence": "동일 구간에서 유사한 패턴",
+        "confidence": "높음"
+      }
+    ],
+    "uncertainties": [
+      "기준 불안정, 표와 그래프 불일치, 해석 한계"
+    ]
+  },
+  "usage": {
+    "completion_tokens": 1021,
+    "prompt_tokens": 4109,
+    "total_tokens": 5130,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  }
+}

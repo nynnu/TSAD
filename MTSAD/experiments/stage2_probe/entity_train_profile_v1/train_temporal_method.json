@@ -1,0 +1,24 @@
+{
+  "data": "SMD train only; no test or labels read",
+  "sampling": "1-minute samples per original OmniAnomaly paper; timestamps are absent from local arrays",
+  "periods_ticks": [
+    144,
+    288,
+    360,
+    480,
+    720,
+    1440
+  ],
+  "period_interpretation": "1440 ticks is a candidate daily period; 144, 288, 360, 480, 720 are exploratory sub-daily candidates, not assumed truths",
+  "phase_origin": "relative to the first row in each train file; actual clock time cannot be recovered",
+  "split": "complete cycles in temporal order; first ~70% of cycles fit, remaining cycles held out",
+  "raw_phase_metric": "held-out MAE of phase-conditioned median divided by held-out MAE of one global fit median; <1 means phase profile predicts better",
+  "shape_metric": "subtract each cycle median first, then compare phase-conditioned profile with zero baseline; tests repeated within-cycle shape apart from level shift",
+  "radius": "about 1/96 of period on either side; minimum 1 tick",
+  "stability": "held-out cycle values outside fit q05-q95 and absolute differences above fit q99; reported per channel and period",
+  "caveats": [
+    "Period candidates are exploratory; no period is selected from holdout scores.",
+    "No timestamps means modulo phase is relative to file start, not wall-clock time.",
+    "Repeated shape is descriptive and does not imply a causal or operational cycle."
+  ]
+}

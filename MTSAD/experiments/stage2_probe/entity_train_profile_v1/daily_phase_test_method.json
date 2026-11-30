@@ -1,0 +1,12 @@
+{
+  "data": "train/test values and Stage1 intervals; no GT labels read",
+  "profile": "first ~70% complete 1440-tick train cycles; remaining complete cycles calibrate absolute residual tails",
+  "test_phase": "assumes train and test are contiguous; phase=(train_length+test_tick) mod 1440; relative index only, no clock timestamp",
+  "global_baseline": "same fit cycles pooled without phase",
+  "tail_score": "empirical two-sided absolute-residual tail surprise; -log10 empirical p, with add-one correction",
+  "caveats": [
+    "Window maxima depend on interval length.",
+    "Phase evidence should be interpreted together with its train holdout repeatability columns.",
+    "No labels used to build profiles or scores."
+  ]
+}

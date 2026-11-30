@@ -1,0 +1,11 @@
+{
+  "data": "SMD train only; no test or labels loaded",
+  "split": "per entity chronological: first 70% fit/profile, final 30% temporal holdout calibration",
+  "channel_indexing": "0-based to match Python Stage1 scripts",
+  "value_range": "fit first-70% q05/q25/median/q75/q95 and IQR/MAD",
+  "change_speed": "absolute first difference q50/q95/q99 in fit block",
+  "jump_calibration": "fraction of final-30% absolute first differences exceeding fit q99",
+  "range_calibration": "fraction of final-30% values outside fit q05-q95",
+  "flatness": "exact zero first-difference fraction and longest run in fit; exact equality only",
+  "important": "Holdout rates are a train-only stability check, not test anomaly scores. Train may contain atypical points; statistics are descriptive."
+}

@@ -1,0 +1,14 @@
+{
+  "data": "SMD train and test values plus Stage1 intervals; no GT labels read",
+  "stable_relations": "daily_phase_removed fit stable and holdout-match >=0.60 from train-only relation analysis",
+  "pair_relation_break": "linear residual of follower standardized phase-removed change from stable leader, calibrated by holdout train residual q99",
+  "group_shift": "PCA first mode and off-axis residual for positive zero-lag stable relation components; group edges require abs(rho)>=0.80 and holdout match>=0.80",
+  "group_coherence_audit": "reports effective number of PC1 channels and simultaneous signed member support above each member q90; high PC projection alone is insufficient to call a group-wide shift",
+  "test_window": "Stage1 interval [start,end), with entering difference included and exit difference excluded",
+  "phase_alignment": "assumes test immediately follows train; phases are relative to first train row, not wall-clock time",
+  "caveats": [
+    "Window max/q99 is descriptive; q99 is a per-tick calibration and not adjusted for interval length.",
+    "Groups and thresholds are exploratory and should be reviewed before VLM use.",
+    "Pair association is not causal; no labels were used."
+  ]
+}

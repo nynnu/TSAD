@@ -1,0 +1,26 @@
+{
+  "data": "SMD train only; no test or GT labels read",
+  "period_ticks": 1440,
+  "phase_profile_radius_ticks": 15,
+  "phase_profile": "daily median pattern fit on first ~70% complete daily cycles; actual wall-clock phase unavailable",
+  "fit_phase_residuals": "leave-one-day-out profile subtraction",
+  "channels_compared": "first differences; Spearman correlation across each complete day",
+  "lag_range_ticks": [
+    -5,
+    5
+  ],
+  "positive_lag_definition": "channel_i changes precede channel_j by this many ticks",
+  "fit_relation_rule": {
+    "min_abs_daily_rho": 0.35,
+    "min_fit_day_fraction": 0.7,
+    "min_sign_support": 0.75,
+    "lag_tolerance_ticks": 1
+  },
+  "holdout": "later complete train days; relation lag and sign are checked against the fit signature",
+  "caveats": [
+    "Pairwise association is descriptive, not causal.",
+    "Daily phase removal separates repeated within-day profile from remaining co-movement; it does not remove all shared drivers.",
+    "The candidate lag range is local (±5 ticks); longer delays are not assessed.",
+    "Thresholds are exploratory and should not be interpreted as calibrated anomaly cutoffs."
+  ]
+}

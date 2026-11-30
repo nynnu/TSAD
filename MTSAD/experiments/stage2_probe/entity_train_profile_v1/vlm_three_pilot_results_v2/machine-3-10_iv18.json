@@ -1,0 +1,357 @@
+{
+  "entity": "machine-3-10",
+  "interval": 18,
+  "model": "gpt-4o",
+  "prompt_version": "table_then_graph_all_channels_reliability_v2",
+  "input_image": "vlm_example_machine-3-10_iv18.png",
+  "candidate_count": 22,
+  "relation_pair_count": 39,
+  "response": {
+    "initial_table_cues": [
+      "채널 6: 뒤쪽 train 범위 이탈률 98.1%, test 후보 범위 이탈률 100.0%",
+      "채널 23, 25: test 후보 범위 이탈률 95.2%, 96.8%",
+      "채널 1, 15, 10, 2, 24, 22: test 후보 범위 이탈률 98.4%"
+    ],
+    "visual_observations": [
+      "채널 6: test 구간에서 큰 이탈",
+      "채널 23, 25: test 구간에서 지속적인 상승",
+      "채널 1, 15, 10, 2, 24, 22: test 구간에서 변동성 증가"
+    ],
+    "channel_assessments": [
+      {
+        "channel": 0,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "뒤쪽 train 범위 이탈률 0.9%, test 후보 범위 이탈률 49.2%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 1,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 98.4%",
+        "graph_evidence": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "channel": 2,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 98.4%",
+        "graph_evidence": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "channel": 3,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 96.8%",
+        "graph_evidence": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "channel": 6,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 98.1%, test 후보 범위 이탈률 100.0%",
+        "graph_evidence": "test 구간에서 큰 이탈",
+        "confidence": "높음"
+      },
+      {
+        "channel": 10,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 98.4%",
+        "graph_evidence": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "channel": 13,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 17.5%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 14,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 37.7%, test 후보 범위 이탈률 86.9%",
+        "graph_evidence": "test 구간에서 변동성 증가",
+        "confidence": "보통"
+      },
+      {
+        "channel": 15,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 98.4%",
+        "graph_evidence": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "channel": 18,
+        "train_baseline_reliability": "주의",
+        "table_evidence": "뒤쪽 train 범위 이탈률 14.4%, test 후보 범위 이탈률 50.8%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 19,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 28.6%, test 후보 범위 이탈률 49.6%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 20,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 21.3%, test 후보 범위 이탈률 50.8%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 21,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 27.5%, test 후보 범위 이탈률 49.6%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 22,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 98.4%",
+        "graph_evidence": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "channel": 23,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 95.2%",
+        "graph_evidence": "test 구간에서 지속적인 상승",
+        "confidence": "높음"
+      },
+      {
+        "channel": 24,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 98.4%",
+        "graph_evidence": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "channel": 25,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 96.8%",
+        "graph_evidence": "test 구간에서 지속적인 상승",
+        "confidence": "높음"
+      },
+      {
+        "channel": 27,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 21.2%, test 후보 범위 이탈률 50.8%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 30,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 27.5%, test 후보 범위 이탈률 49.6%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 33,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 5.4%, test 후보 범위 이탈률 47.6%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 34,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 21.0%, test 후보 범위 이탈률 0.0%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      },
+      {
+        "channel": 35,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 21.4%, test 후보 범위 이탈률 100.0%",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "보통"
+      }
+    ],
+    "channel_ranking": [
+      {
+        "rank": 1,
+        "channel": 6,
+        "priority_score": 95,
+        "reason": "test 구간에서 큰 이탈",
+        "confidence": "높음"
+      },
+      {
+        "rank": 2,
+        "channel": 23,
+        "priority_score": 90,
+        "reason": "test 구간에서 지속적인 상승",
+        "confidence": "높음"
+      },
+      {
+        "rank": 3,
+        "channel": 25,
+        "priority_score": 90,
+        "reason": "test 구간에서 지속적인 상승",
+        "confidence": "높음"
+      },
+      {
+        "rank": 4,
+        "channel": 1,
+        "priority_score": 85,
+        "reason": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "rank": 5,
+        "channel": 2,
+        "priority_score": 85,
+        "reason": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "rank": 6,
+        "channel": 3,
+        "priority_score": 85,
+        "reason": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "rank": 7,
+        "channel": 10,
+        "priority_score": 85,
+        "reason": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "rank": 8,
+        "channel": 15,
+        "priority_score": 85,
+        "reason": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "rank": 9,
+        "channel": 22,
+        "priority_score": 85,
+        "reason": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      },
+      {
+        "rank": 10,
+        "channel": 24,
+        "priority_score": 85,
+        "reason": "test 구간에서 변동성 증가",
+        "confidence": "높음"
+      }
+    ],
+    "relation_findings": [
+      {
+        "channel_pair": [
+          18,
+          27
+        ],
+        "train_relation": "같은 방향",
+        "test_change": "큰 변화 없음",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "높음"
+      },
+      {
+        "channel_pair": [
+          18,
+          20
+        ],
+        "train_relation": "같은 방향",
+        "test_change": "큰 변화 없음",
+        "graph_evidence": "test 구간에서 큰 변화 없음",
+        "confidence": "높음"
+      }
+    ],
+    "coverage_check": {
+      "expected_ids": [
+        1,
+        15,
+        10,
+        2,
+        24,
+        0,
+        22,
+        30,
+        21,
+        23,
+        25,
+        20,
+        27,
+        13,
+        3,
+        19,
+        33,
+        18,
+        14,
+        6,
+        34,
+        35
+      ],
+      "returned_assessment_ids": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        10,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27,
+        30,
+        33,
+        34,
+        35
+      ],
+      "returned_rank_ids": [
+        6,
+        23,
+        25,
+        1,
+        2,
+        3,
+        10,
+        15,
+        22,
+        24
+      ]
+    },
+    "uncertainties": [
+      "기준 불안정",
+      "표와 그래프 불일치",
+      "해석 한계"
+    ]
+  },
+  "usage": {
+    "completion_tokens": 2647,
+    "prompt_tokens": 4067,
+    "total_tokens": 6714,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  }
+}

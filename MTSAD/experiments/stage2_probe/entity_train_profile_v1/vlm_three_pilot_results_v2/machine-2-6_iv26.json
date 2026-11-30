@@ -1,0 +1,154 @@
+{
+  "entity": "machine-2-6",
+  "interval": 26,
+  "model": "gpt-4o",
+  "prompt_version": "table_then_graph_all_channels_reliability_v2",
+  "input_image": "vlm_example_machine-2-6_iv26.png",
+  "candidate_count": 27,
+  "relation_pair_count": 63,
+  "response": {
+    "initial_table_cues": [
+      "채널 6: 뒤쪽 train 범위 이탈률 23.4%, test 후보 범위 이탈률 99.2%, test 최대 급변 524.900",
+      "채널 23: test 후보 범위 이탈률 52.3%, test 최대 급변 533.351",
+      "채널 35: test 최대 급변 127.052"
+    ],
+    "visual_observations": [
+      "채널 6: test 구간에서 급격한 상승 후 하락",
+      "채널 23: test 구간에서 급격한 변동",
+      "채널 35: test 구간에서 변동이 크고 불안정"
+    ],
+    "channel_assessments": [
+      {
+        "channel": 6,
+        "train_baseline_reliability": "낮음",
+        "table_evidence": "뒤쪽 train 범위 이탈률 23.4%, test 후보 범위 이탈률 99.2%",
+        "graph_evidence": "test 구간에서 급격한 상승 후 하락",
+        "confidence": "높음"
+      },
+      {
+        "channel": 23,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 후보 범위 이탈률 52.3%, test 최대 급변 533.351",
+        "graph_evidence": "test 구간에서 급격한 변동",
+        "confidence": "높음"
+      },
+      {
+        "channel": 35,
+        "train_baseline_reliability": "안정",
+        "table_evidence": "test 최대 급변 127.052",
+        "graph_evidence": "test 구간에서 변동이 크고 불안정",
+        "confidence": "보통"
+      }
+    ],
+    "channel_ranking": [
+      {
+        "rank": 1,
+        "channel": 6,
+        "priority_score": 95,
+        "reason": "표와 그래프에서 급격한 변화 확인",
+        "confidence": "높음"
+      },
+      {
+        "rank": 2,
+        "channel": 23,
+        "priority_score": 90,
+        "reason": "표와 그래프에서 급격한 변화 확인",
+        "confidence": "높음"
+      },
+      {
+        "rank": 3,
+        "channel": 35,
+        "priority_score": 75,
+        "reason": "표와 그래프에서 변동 확인",
+        "confidence": "보통"
+      }
+    ],
+    "relation_findings": [
+      {
+        "channel_pair": [
+          20,
+          35
+        ],
+        "train_relation": "같은 방향",
+        "test_change": "큰 이탈",
+        "graph_evidence": "동일한 방향으로 큰 변동",
+        "confidence": "높음"
+      },
+      {
+        "channel_pair": [
+          27,
+          35
+        ],
+        "train_relation": "같은 방향",
+        "test_change": "큰 이탈",
+        "graph_evidence": "동일한 방향으로 큰 변동",
+        "confidence": "높음"
+      }
+    ],
+    "coverage_check": {
+      "expected_ids": [
+        32,
+        5,
+        15,
+        24,
+        19,
+        10,
+        23,
+        27,
+        20,
+        25,
+        35,
+        0,
+        34,
+        31,
+        21,
+        30,
+        6,
+        22,
+        29,
+        18,
+        33,
+        1,
+        2,
+        3,
+        12,
+        11,
+        14
+      ],
+      "returned_assessment_ids": [
+        6,
+        23,
+        35
+      ],
+      "returned_rank_ids": [
+        6,
+        23,
+        35
+      ]
+    },
+    "uncertainties": [
+      "기준 불안정",
+      "표와 그래프 불일치",
+      "해석 한계"
+    ]
+  },
+  "usage": {
+    "completion_tokens": 845,
+    "prompt_tokens": 5354,
+    "total_tokens": 6199,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 2816,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  }
+}

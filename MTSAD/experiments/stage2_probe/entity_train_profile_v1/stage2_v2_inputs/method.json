@@ -1,0 +1,11 @@
+{
+ "HOLD_MIN": 0.6,
+ "RHO_MIN": 0.7,
+ "TEST_CORR_MIN": 0.5,
+ "FLAT_H": 0.05,
+ "SPIKE_RUN": 5,
+ "CHG_OUT": 0.3,
+ "CHG_WIGGLE": 2.0,
+ "wiggle": "mean|diff| in candidate / mean|diff| in train fit (first 70%)",
+ "test_corr": "raw test diff corr at train lag; sign must match train"
+}

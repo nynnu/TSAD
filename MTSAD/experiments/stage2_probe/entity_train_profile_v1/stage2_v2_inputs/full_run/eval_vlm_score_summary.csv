@@ -1,0 +1,21 @@
+,,TP 틱 가중,machine 평균
+Stage1,HitRate@100%,0.698,0.722
+Stage1,HitRate@150%,0.809,0.828
+Stage1,NDCG@5,0.822,0.825
+Stage1,IPS@100%,0.795,0.805
+Stage1,IPS@150%,0.899,0.899
+기존(is_anomaly만),HitRate@100%,0.724,0.742
+기존(is_anomaly만),HitRate@150%,0.842,0.855
+기존(is_anomaly만),NDCG@5,0.825,0.828
+기존(is_anomaly만),IPS@100%,0.779,0.791
+기존(is_anomaly만),IPS@150%,0.892,0.894
+A: VLM score만,HitRate@100%,0.707,0.714
+A: VLM score만,HitRate@150%,0.834,0.844
+A: VLM score만,NDCG@5,0.772,0.776
+A: VLM score만,IPS@100%,0.704,0.713
+A: VLM score만,IPS@150%,0.843,0.849
+B: is_anomaly→score,HitRate@100%,0.707,0.714
+B: is_anomaly→score,HitRate@150%,0.834,0.844
+B: is_anomaly→score,NDCG@5,0.772,0.776
+B: is_anomaly→score,IPS@100%,0.704,0.713
+B: is_anomaly→score,IPS@150%,0.843,0.849

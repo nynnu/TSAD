@@ -1,0 +1,102 @@
+{
+  "entity": "machine-2-6",
+  "interval": 26,
+  "page": 1,
+  "image": "machine-2-6_iv26_p1.png",
+  "channels": [
+    18,
+    19,
+    20,
+    21,
+    24,
+    1,
+    2,
+    3
+  ],
+  "prompt": "그림에는 다변량 시계열의 채널 8개가 패널 하나씩 그려져 있습니다(패널 제목=채널 번호). 가로축은 시간 틱, 세로축은 원래 값(0–1 정규화)입니다.\n초록 띠는 과거(train) 값의 q05–q95 범위, 주황 영역은 검토 대상 구간 [27880, 28012)입니다.\n표나 다른 정보 없이 그림만 보고, 각 채널의 모양을 있는 그대로 기술하세요. 이상 여부나 원인은 판단하지 마세요.\n- shape: 가장 두드러진 변화 하나. 수준 상승, 수준 하강, 진동 시작, 단발 튐, 서서히 변함, 변화 없음\n- onset_tick: 그 변화가 시작된 가로축 값(눈금을 읽어 추정). 변화 없음이면 null\n- level_before / level_during: 변화 전 / 주황 구간 동안의 대표 세로축 값\n- returns_after_candidate: 주황 구간이 끝난 뒤 변화 전 수준으로 돌아오는지\n- description: 1–2문장. 변화가 언제, 어떤 모양으로, 어느 값에서 어느 값으로 갔는지, 초록 띠 기준 어디에 있는지 구체적으로.\n채널: [18, 19, 20, 21, 24, 1, 2, 3]",
+  "response": {
+    "18": {
+      "shape": "진동 시작",
+      "onset_tick": 27900,
+      "level_before": 0.3,
+      "level_during": 0.5,
+      "returns_after_candidate": "예",
+      "description": "27900 틱에서 진동이 시작되어 0.3에서 0.5로 변동하며, 초록 띠의 중간에서 위쪽으로 이동합니다."
+    },
+    "19": {
+      "shape": "수준 상승",
+      "onset_tick": 27880,
+      "level_before": 0.3,
+      "level_during": 0.6,
+      "returns_after_candidate": "예",
+      "description": "27880 틱에서 수준이 상승하여 0.3에서 0.6으로 올라가며, 초록 띠의 중간에서 위쪽으로 이동합니다."
+    },
+    "20": {
+      "shape": "진동 시작",
+      "onset_tick": 27900,
+      "level_before": 0.3,
+      "level_during": 0.5,
+      "returns_after_candidate": "예",
+      "description": "27900 틱에서 진동이 시작되어 0.3에서 0.5로 변동하며, 초록 띠의 중간에서 위쪽으로 이동합니다."
+    },
+    "21": {
+      "shape": "수준 상승",
+      "onset_tick": 27880,
+      "level_before": 0.3,
+      "level_during": 0.6,
+      "returns_after_candidate": "예",
+      "description": "27880 틱에서 수준이 상승하여 0.3에서 0.6으로 올라가며, 초록 띠의 중간에서 위쪽으로 이동합니다."
+    },
+    "24": {
+      "shape": "진동 시작",
+      "onset_tick": 27900,
+      "level_before": 0.3,
+      "level_during": 0.5,
+      "returns_after_candidate": "예",
+      "description": "27900 틱에서 진동이 시작되어 0.3에서 0.5로 변동하며, 초록 띠의 중간에서 위쪽으로 이동합니다."
+    },
+    "1": {
+      "shape": "진동 시작",
+      "onset_tick": 27900,
+      "level_before": 0.3,
+      "level_during": 0.5,
+      "returns_after_candidate": "예",
+      "description": "27900 틱에서 진동이 시작되어 0.3에서 0.5로 변동하며, 초록 띠의 중간에서 위쪽으로 이동합니다."
+    },
+    "2": {
+      "shape": "진동 시작",
+      "onset_tick": 27890,
+      "level_before": 0.3,
+      "level_during": 0.5,
+      "returns_after_candidate": "예",
+      "description": "27890 틱에서 진동이 시작되어 0.3에서 0.5로 변동하며, 초록 띠의 중간에서 위쪽으로 이동합니다."
+    },
+    "3": {
+      "shape": "수준 상승",
+      "onset_tick": 27880,
+      "level_before": 0.3,
+      "level_during": 0.6,
+      "returns_after_candidate": "예",
+      "description": "27880 틱에서 수준이 상승하여 0.3에서 0.6으로 올라가며, 초록 띠의 중간에서 위쪽으로 이동합니다."
+    }
+  },
+  "usage": {
+    "completion_tokens": 614,
+    "prompt_tokens": 2839,
+    "total_tokens": 3453,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  }
+}
