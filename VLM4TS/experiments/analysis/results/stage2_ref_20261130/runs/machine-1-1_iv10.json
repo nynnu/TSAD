@@ -1,0 +1,171 @@
+{
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 10,
+  "start": 18048,
+  "end": 18138,
+  "lo": 17948,
+  "step": 1,
+  "n": 290,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   22
+  ],
+  "neighbours": {
+   "0": [
+    16841,
+    15725,
+    20663,
+    19245,
+    13561
+   ],
+   "8": [
+    27431,
+    16841,
+    24557,
+    25991,
+    20663
+   ],
+   "9": [
+    16785,
+    19248,
+    7452,
+    26024,
+    16109
+   ],
+   "11": [
+    8298,
+    10929,
+    27117,
+    24257,
+    13558
+   ],
+   "12": [
+    24557,
+    25991,
+    27431,
+    19245,
+    17073
+   ],
+   "13": [
+    27431,
+    24557,
+    16841,
+    25991,
+    20663
+   ],
+   "14": [
+    27431,
+    26605,
+    4443,
+    3709,
+    22878
+   ],
+   "22": [
+    7394,
+    11696,
+    15702,
+    19209,
+    24516
+   ]
+  },
+  "images": [
+   "machine-1-1_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 28
+     },
+     {
+      "start": 124,
+      "end": 125
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 크게 벗어나며, 특히 인덱스 0-28과 124-125에서 명확한 이상이 관찰됩니다."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 명확한 이상이 없습니다."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 151,
+      "end": 206
+     }
+    ],
+    "reason": "파란 선이 인덱스 151-206에서 회색 선들과 크게 벗어나며, 명확한 이상이 관찰됩니다."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 123,
+      "end": 192
+     }
+    ],
+    "reason": "파란 선이 인덱스 123-192에서 회색 선들과 크게 벗어나며, 명확한 이상이 관찰됩니다."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 192
+     }
+    ],
+    "reason": "파란 선이 인덱스 122-192에서 회색 선들과 크게 벗어나며, 명확한 이상이 관찰됩니다."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 명확한 이상이 없습니다."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 166
+     }
+    ],
+    "reason": "파란 선이 인덱스 120-166에서 회색 선들과 크게 벗어나며, 명확한 이상이 관찰됩니다."
+   },
+   "22": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 명확한 이상이 없습니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 410,
+  "prompt_tokens": 3965,
+  "total_tokens": 4375,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

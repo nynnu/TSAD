@@ -1,0 +1,144 @@
+{
+ "window": {
+  "entity": "machine-2-5",
+  "interval": 5,
+  "start": 14218,
+  "end": 14276,
+  "lo": 14118,
+  "step": 1,
+  "n": 258,
+  "candidates": [
+   5,
+   6,
+   9,
+   12,
+   29,
+   31,
+   33
+  ],
+  "neighbours": {
+   "5": [
+    12679,
+    17477,
+    1640,
+    14598,
+    11178
+   ],
+   "6": [
+    4441,
+    7299,
+    13074,
+    17001,
+    2677
+   ],
+   "9": [
+    4855,
+    10834,
+    20892,
+    719,
+    18754
+   ],
+   "12": [
+    719,
+    10834,
+    18713,
+    20892,
+    19081
+   ],
+   "29": [
+    22247,
+    13683,
+    14540,
+    21653,
+    17016
+   ],
+   "31": [
+    12681,
+    6920,
+    22760,
+    4038,
+    8357
+   ],
+   "33": [
+    2653,
+    15574,
+    17509,
+    19315,
+    15963
+   ]
+  },
+  "images": [
+   "machine-2-5_iv5_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 140,
+      "end": 151
+     }
+    ],
+    "reason": "파란 선이 인덱스 140-151에서 회색 선들과 크게 벗어나며, 주황 영역과 일치합니다."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 141,
+      "end": 153
+     }
+    ],
+    "reason": "파란 선이 인덱스 141-153에서 회색 선들과 크게 벗어나며, 주황 영역과 일치합니다."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 일치하며, 주황 영역에서도 큰 차이가 없습니다."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 일치하며, 주황 영역에서도 큰 차이가 없습니다."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없습니다."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 124
+     }
+    ],
+    "reason": "파란 선이 인덱스 111-124에서 회색 선들과 크게 벗어나며, 주황 영역과 일치합니다."
+   },
+   "33": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 일치하며, 주황 영역에서도 큰 차이가 없습니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 317,
+  "prompt_tokens": 3695,
+  "total_tokens": 4012,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

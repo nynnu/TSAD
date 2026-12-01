@@ -1,0 +1,92 @@
+{
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 2,
+  "start": 2376,
+  "end": 2410,
+  "lo": 2276,
+  "step": 1,
+  "n": 234,
+  "candidates": [
+   8,
+   11,
+   13
+  ],
+  "neighbours": {
+   "8": [
+    12486,
+    3746,
+    10886,
+    6826,
+    7896
+   ],
+   "11": [
+    3706,
+    9526,
+    12346,
+    866,
+    22396
+   ],
+   "13": [
+    19566,
+    18146,
+    3736,
+    22396,
+    9496
+   ]
+  },
+  "images": [
+   "machine-3-3_iv2_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 124
+     }
+    ],
+    "reason": "파란 선이 인덱스 111부터 124까지 회색 선들보다 크게 위로 벗어남."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 124
+     }
+    ],
+    "reason": "파란 선이 인덱스 106부터 124까지 회색 선들보다 크게 아래로 벗어남."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 123
+     }
+    ],
+    "reason": "파란 선이 인덱스 111부터 123까지 회색 선들보다 크게 위로 벗어남."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 157,
+  "prompt_tokens": 2105,
+  "total_tokens": 2262,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

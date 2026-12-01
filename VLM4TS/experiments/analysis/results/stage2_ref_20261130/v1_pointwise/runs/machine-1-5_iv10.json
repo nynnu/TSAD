@@ -1,0 +1,131 @@
+{
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 10,
+  "start": 17938,
+  "end": 17959,
+  "lo": 17838,
+  "step": 1,
+  "n": 221,
+  "candidates": [
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "neighbours": {
+   "9": [
+    20718,
+    19278,
+    16398,
+    22158,
+    18738
+   ],
+   "10": [
+    20718,
+    19278,
+    19971,
+    20941,
+    16398
+   ],
+   "11": [
+    20718,
+    19278,
+    22158,
+    16398,
+    14958
+   ],
+   "12": [
+    20718,
+    19278,
+    16398,
+    22158,
+    14418
+   ],
+   "23": [
+    11923,
+    2258,
+    892,
+    1998,
+    9553
+   ],
+   "25": [
+    11923,
+    2258,
+    898,
+    1998,
+    9553
+   ]
+  },
+  "images": [
+   "machine-1-5_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 거의 동일한 패턴을 보이며, 주황 영역 내외로 큰 차이가 없습니다."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 거의 동일한 패턴을 보이며, 주황 영역 내외로 큰 차이가 없습니다."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 220
+     }
+    ],
+    "reason": "파란 선이 회색 선들에 비해 전반적으로 높은 변동성을 보이며, 주황 영역 외에서도 큰 차이가 있습니다."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 거의 동일한 패턴을 보이며, 주황 영역 내외로 큰 차이가 없습니다."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 160
+     }
+    ],
+    "reason": "파란 선이 주황 영역 내외에서 회색 선들과 다른 패턴을 보입니다."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 160
+     }
+    ],
+    "reason": "파란 선이 주황 영역 내외에서 회색 선들과 다른 패턴을 보입니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 275,
+  "prompt_tokens": 3262,
+  "total_tokens": 3537,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

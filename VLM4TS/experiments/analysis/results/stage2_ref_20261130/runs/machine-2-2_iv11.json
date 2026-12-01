@@ -1,0 +1,129 @@
+{
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 11,
+  "start": 14942,
+  "end": 14989,
+  "lo": 14842,
+  "step": 1,
+  "n": 247,
+  "candidates": [
+   1,
+   2,
+   3,
+   22,
+   23,
+   25,
+   32
+  ],
+  "neighbours": {
+   "1": [
+    3785,
+    16397,
+    11919,
+    5250,
+    13941
+   ],
+   "2": [
+    3785,
+    11919,
+    13941,
+    20683,
+    7442
+   ],
+   "3": [
+    20684,
+    7442,
+    21944,
+    19119,
+    20054
+   ],
+   "22": [
+    19040,
+    3251,
+    23385,
+    4650,
+    13290
+   ],
+   "23": [
+    7642,
+    16282,
+    4762,
+    11962,
+    3322
+   ],
+   "25": [
+    7642,
+    4762,
+    16282,
+    3322,
+    6202
+   ],
+   "32": [
+    5872,
+    8002,
+    11842,
+    6892,
+    8962
+   ]
+  },
+  "images": [
+   "machine-2-2_iv11_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "22": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "32": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 287,
+  "prompt_tokens": 3695,
+  "total_tokens": 3982,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

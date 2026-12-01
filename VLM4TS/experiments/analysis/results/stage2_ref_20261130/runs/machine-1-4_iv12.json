@@ -1,0 +1,113 @@
+{
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 12,
+  "start": 20184,
+  "end": 20234,
+  "lo": 20084,
+  "step": 1,
+  "n": 250,
+  "candidates": [
+   8,
+   11,
+   12,
+   14,
+   15
+  ],
+  "neighbours": {
+   "8": [
+    12332,
+    2734,
+    21307,
+    10323,
+    7691
+   ],
+   "11": [
+    11808,
+    12332,
+    2734,
+    13444,
+    7691
+   ],
+   "12": [
+    12332,
+    10323,
+    21307,
+    2734,
+    20512
+   ],
+   "14": [
+    12332,
+    11808,
+    13468,
+    2734,
+    7691
+   ],
+   "15": [
+    12332,
+    2734,
+    14828,
+    7691,
+    13444
+   ]
+  },
+  "images": [
+   "machine-1-4_iv12_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 편차가 최대값을 넘지 않음."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 108,
+      "end": 147
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 크게 벗어나며, 편차가 최대값을 초과함."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 편차가 최대값을 넘지 않음."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 108,
+      "end": 147
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 크게 벗어나며, 편차가 최대값을 초과함."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 편차가 최대값을 넘지 않음."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 229,
+  "prompt_tokens": 3155,
+  "total_tokens": 3384,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

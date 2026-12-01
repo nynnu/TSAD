@@ -1,0 +1,235 @@
+{
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 7,
+  "start": 15879,
+  "end": 16001,
+  "lo": 15779,
+  "step": 2,
+  "n": 161,
+  "candidates": [
+   5,
+   6,
+   8,
+   10,
+   11,
+   12,
+   16,
+   17,
+   19,
+   29,
+   31,
+   33
+  ],
+  "neighbours": {
+   "5": [
+    20087,
+    7078,
+    5164,
+    12792,
+    17944
+   ],
+   "6": [
+    20098,
+    7801,
+    12584,
+    2819,
+    9716
+   ],
+   "8": [
+    12450,
+    408,
+    1847,
+    2354,
+    15040
+   ],
+   "10": [
+    20085,
+    4504,
+    14291,
+    7050,
+    15449
+   ],
+   "11": [
+    20089,
+    4500,
+    5780,
+    14039,
+    8329
+   ],
+   "12": [
+    20088,
+    4500,
+    5778,
+    7059,
+    2926
+   ],
+   "16": [
+    801,
+    22974,
+    9979,
+    13760,
+    2239
+   ],
+   "17": [
+    2480,
+    7063,
+    8062,
+    23059,
+    20314
+   ],
+   "19": [
+    12950,
+    9990,
+    2770,
+    1330,
+    8550
+   ],
+   "29": [
+    20089,
+    5509,
+    10919,
+    325,
+    649
+   ],
+   "31": [
+    11495,
+    7130,
+    8060,
+    8987,
+    9680
+   ],
+   "33": [
+    10400,
+    7360,
+    1850,
+    3150,
+    8780
+   ]
+  },
+  "images": [
+   "machine-1-2_iv7_p1.png",
+   "machine-1-2_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 40,
+      "end": 82
+     }
+    ],
+    "reason": "파란 선이 인덱스 40부터 82까지 회색 선들과 크게 벗어남."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 40,
+      "end": 83
+     }
+    ],
+    "reason": "파란 선이 인덱스 40부터 83까지 회색 선들과 크게 벗어남."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 58,
+      "end": 93
+     }
+    ],
+    "reason": "파란 선이 인덱스 58부터 93까지 회색 선들과 크게 벗어남."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 58,
+      "end": 104
+     }
+    ],
+    "reason": "파란 선이 인덱스 58부터 104까지 회색 선들과 크게 벗어남."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 42,
+      "end": 93
+     }
+    ],
+    "reason": "파란 선이 인덱스 42부터 93까지 회색 선들과 크게 벗어남."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 58,
+      "end": 96
+     }
+    ],
+    "reason": "파란 선이 인덱스 58부터 96까지 회색 선들과 크게 벗어남."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일함."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일함."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 96
+     }
+    ],
+    "reason": "파란 선이 인덱스 74부터 96까지 회색 선들과 크게 벗어남."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일함."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일함."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 39,
+      "end": 42
+     }
+    ],
+    "reason": "파란 선이 인덱스 39부터 42까지 회색 선들과 크게 벗어남."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 487,
+  "prompt_tokens": 5458,
+  "total_tokens": 5945,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

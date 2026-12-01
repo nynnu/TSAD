@@ -1,0 +1,157 @@
+{
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 8,
+  "start": 18647,
+  "end": 18808,
+  "lo": 18547,
+  "step": 2,
+  "n": 181,
+  "candidates": [
+   4,
+   12,
+   15,
+   16,
+   17,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "4": [
+    5715,
+    11566,
+    8182,
+    15389,
+    1444
+   ],
+   "12": [
+    17311,
+    10051,
+    14513,
+    21551,
+    11483
+   ],
+   "15": [
+    7297,
+    7806,
+    18978,
+    22987,
+    2836
+   ],
+   "16": [
+    13853,
+    8589,
+    10072,
+    15872,
+    23067
+   ],
+   "17": [
+    12338,
+    17027,
+    1798,
+    8187,
+    7307
+   ],
+   "31": [
+    8680,
+    7960,
+    9410,
+    10300,
+    10850
+   ],
+   "34": [
+    6695,
+    3664,
+    5344,
+    12455,
+    20823
+   ],
+   "35": [
+    7611,
+    20823,
+    6695,
+    4,
+    974
+   ]
+  },
+  "images": [
+   "machine-1-2_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 130
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 낮은 수준을 유지하며, 주황 영역과 일치합니다."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 26,
+      "end": 54
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 크게 벗어나며, 주황 영역과 일치합니다."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 63,
+      "end": 64
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 크게 벗어나며, 주황 영역과 일치합니다."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일한 수준을 유지합니다."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일한 수준을 유지합니다."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일한 수준을 유지합니다."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일한 수준을 유지합니다."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일한 수준을 유지합니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 298,
+  "prompt_tokens": 3965,
+  "total_tokens": 4263,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

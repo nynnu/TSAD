@@ -1,0 +1,147 @@
+{
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 16,
+  "start": 22246,
+  "end": 22275,
+  "lo": 22146,
+  "step": 1,
+  "n": 229,
+  "candidates": [
+   0,
+   5,
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "neighbours": {
+   "0": [
+    13521,
+    20436,
+    9318,
+    19618,
+    1788
+   ],
+   "5": [
+    14404,
+    6306,
+    21174,
+    13506,
+    429
+   ],
+   "9": [
+    17826,
+    19266,
+    14406,
+    17046,
+    20706
+   ],
+   "10": [
+    10845,
+    14725,
+    17826,
+    19266,
+    20910
+   ],
+   "11": [
+    13506,
+    17826,
+    7746,
+    19266,
+    9186
+   ],
+   "12": [
+    19266,
+    16386,
+    17826,
+    20706,
+    14946
+   ],
+   "23": [
+    17826,
+    20016,
+    20676,
+    20286,
+    1987
+   ],
+   "25": [
+    17826,
+    12066,
+    19428,
+    19698,
+    21558
+   ]
+  },
+  "images": [
+   "machine-2-2_iv16_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없습니다."
+   },
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 150
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 급격히 하락하며 회색 선들과 큰 차이를 보입니다."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없습니다."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없습니다."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없습니다."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없습니다."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없습니다."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없습니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 334,
+  "prompt_tokens": 3965,
+  "total_tokens": 4299,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

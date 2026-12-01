@@ -1,0 +1,131 @@
+{
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 10,
+  "start": 19707,
+  "end": 19748,
+  "lo": 19607,
+  "step": 1,
+  "n": 241,
+  "candidates": [
+   10,
+   14,
+   15,
+   24,
+   32,
+   33
+  ],
+  "neighbours": {
+   "10": [
+    7364,
+    20207,
+    8324,
+    18947,
+    4724
+   ],
+   "14": [
+    18347,
+    5199,
+    2344,
+    12414,
+    6104
+   ],
+   "15": [
+    7364,
+    20207,
+    8324,
+    18947,
+    4724
+   ],
+   "24": [
+    14099,
+    10799,
+    14498,
+    19257,
+    27858
+   ],
+   "32": [
+    25259,
+    17106,
+    167,
+    635,
+    906
+   ],
+   "33": [
+    17924,
+    15530,
+    23118,
+    24261,
+    1965
+   ]
+  },
+  "images": [
+   "machine-3-8_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 거의 동일한 패턴을 보임."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 140,
+      "end": 240
+     }
+    ],
+    "reason": "파란 선이 주황 영역 이후로 회색 선들과 크게 다른 패턴을 보임."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 140
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 다른 패턴을 보임."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 115
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 다른 패턴을 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 248,
+  "prompt_tokens": 3425,
+  "total_tokens": 3673,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

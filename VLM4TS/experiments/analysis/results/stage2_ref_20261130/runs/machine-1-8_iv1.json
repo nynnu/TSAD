@@ -1,0 +1,141 @@
+{
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 1,
+  "start": 2121,
+  "end": 2227,
+  "lo": 2021,
+  "step": 2,
+  "n": 153,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   14
+  ],
+  "neighbours": {
+   "0": [
+    2870,
+    23030,
+    22594,
+    4301,
+    0
+   ],
+   "8": [
+    583,
+    2582,
+    2925,
+    3452,
+    18843
+   ],
+   "9": [
+    8827,
+    2640,
+    3747,
+    2328,
+    958
+   ],
+   "11": [
+    8554,
+    19476,
+    885,
+    9411,
+    3509
+   ],
+   "12": [
+    2640,
+    641,
+    2983,
+    8572,
+    3510
+   ],
+   "14": [
+    1494,
+    112,
+    9359,
+    13703,
+    12263
+   ]
+  },
+  "images": [
+   "machine-1-8_iv1_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 70,
+      "end": 118
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 크게 벗어나며, 특히 70-118 구간에서 지속적인 이상 패턴을 보입니다."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없습니다."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 39,
+      "end": 51
+     }
+    ],
+    "reason": "파란 선이 39-51 구간에서 회색 선들과 크게 벗어나는 스파이크를 보입니다."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 39,
+      "end": 51
+     }
+    ],
+    "reason": "파란 선이 39-51 구간에서 회색 선들과 크게 벗어나는 스파이크를 보입니다."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 39,
+      "end": 51
+     }
+    ],
+    "reason": "파란 선이 39-51 구간에서 회색 선들과 크게 벗어나는 스파이크를 보입니다."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 39,
+      "end": 72
+     }
+    ],
+    "reason": "파란 선이 39-72 구간에서 회색 선들과 크게 벗어나는 스파이크를 보입니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 298,
+  "prompt_tokens": 3425,
+  "total_tokens": 3723,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

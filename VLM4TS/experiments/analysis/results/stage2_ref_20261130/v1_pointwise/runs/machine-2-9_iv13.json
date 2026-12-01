@@ -1,0 +1,181 @@
+{
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 13,
+  "start": 19714,
+  "end": 19926,
+  "lo": 19608,
+  "step": 2,
+  "n": 212,
+  "candidates": [
+   9,
+   10,
+   14,
+   15,
+   24,
+   29,
+   31,
+   32,
+   33
+  ],
+  "neighbours": {
+   "9": [
+    8833,
+    18487,
+    22253,
+    9352,
+    11757
+   ],
+   "10": [
+    7937,
+    5957,
+    7217,
+    9497,
+    5237
+   ],
+   "14": [
+    12894,
+    11630,
+    46,
+    4229,
+    1482
+   ],
+   "15": [
+    7937,
+    5957,
+    7217,
+    9497,
+    5237
+   ],
+   "24": [
+    1419,
+    4142,
+    5192,
+    5672,
+    6122
+   ],
+   "29": [
+    3481,
+    6212,
+    20661,
+    2221,
+    15844
+   ],
+   "31": [
+    26233,
+    18050,
+    21982,
+    26900,
+    23367
+   ],
+   "32": [
+    25266,
+    17120,
+    13776,
+    2760,
+    7122
+   ],
+   "33": [
+    25266,
+    8691,
+    23507,
+    16813,
+    7396
+   ]
+  },
+  "images": [
+   "machine-2-9_iv13_p1.png",
+   "machine-2-9_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 211
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 다른 패턴을 보이며, 여러 인덱스에서 큰 편차가 있음."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 편차가 크지 않음."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 211
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 다른 패턴을 보이며, 여러 인덱스에서 큰 편차가 있음."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 63,
+      "end": 112
+     }
+    ],
+    "reason": "파란 선이 특정 구간에서 회색 선들과 크게 다른 패턴을 보임."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 편차가 크지 않음."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 61,
+      "end": 61
+     }
+    ],
+    "reason": "특정 인덱스에서 파란 선이 회색 선들과 크게 다른 패턴을 보임."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 61,
+      "end": 61
+     }
+    ],
+    "reason": "특정 인덱스에서 파란 선이 회색 선들과 크게 다른 패턴을 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 394,
+  "prompt_tokens": 4634,
+  "total_tokens": 5028,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

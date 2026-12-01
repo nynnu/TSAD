@@ -1,0 +1,164 @@
+{
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 6,
+  "start": 15826,
+  "end": 15895,
+  "lo": 15726,
+  "step": 1,
+  "n": 269,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "neighbours": {
+   "0": [
+    19246,
+    20664,
+    17949,
+    16842,
+    13562
+   ],
+   "8": [
+    21243,
+    6134,
+    12556,
+    1101,
+    13961
+   ],
+   "9": [
+    16726,
+    20736,
+    17889,
+    17046,
+    19357
+   ],
+   "11": [
+    20632,
+    22682,
+    24198,
+    10645,
+    13499
+   ],
+   "12": [
+    19124,
+    24436,
+    17827,
+    20542,
+    25870
+   ],
+   "13": [
+    1870,
+    17539,
+    13379,
+    21781,
+    3635
+   ],
+   "14": [
+    6009,
+    1101,
+    27306,
+    26746,
+    7389
+   ]
+  },
+  "images": [
+   "machine-1-1_iv6_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 168
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 다르며, 이후에도 높은 수준을 유지합니다."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 168
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 급격히 상승하며 회색 선들과 크게 다릅니다."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 150,
+      "end": 168
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 급격히 상승하며 회색 선들과 크게 다릅니다."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 149,
+      "end": 168
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 급격히 상승하며 회색 선들과 크게 다릅니다."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 149,
+      "end": 168
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 급격히 상승하며 회색 선들과 크게 다릅니다."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 168
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 급격히 상승하며 회색 선들과 크게 다릅니다."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 168
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 급격히 상승하며 회색 선들과 크게 다릅니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 325,
+  "prompt_tokens": 3695,
+  "total_tokens": 4020,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

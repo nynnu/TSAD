@@ -1,0 +1,159 @@
+{
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 9,
+  "start": 18355,
+  "end": 18395,
+  "lo": 18255,
+  "step": 1,
+  "n": 240,
+  "candidates": [
+   6,
+   16,
+   17,
+   18,
+   20,
+   25,
+   30
+  ],
+  "neighbours": {
+   "6": [
+    17871,
+    17534,
+    17201,
+    18843,
+    19092
+   ],
+   "16": [
+    19327,
+    18671,
+    8804,
+    4719,
+    16801
+   ],
+   "17": [
+    19371,
+    18715,
+    8852,
+    16517,
+    4762
+   ],
+   "18": [
+    8549,
+    4157,
+    3326,
+    20410,
+    2734
+   ],
+   "20": [
+    4157,
+    8549,
+    20410,
+    2734,
+    17669
+   ],
+   "25": [
+    17605,
+    17974,
+    23447,
+    19103,
+    19796
+   ],
+   "30": [
+    3900,
+    4157,
+    2718,
+    273,
+    2461
+   ]
+  },
+  "images": [
+   "machine-3-5_iv9_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 108,
+      "end": 130
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 122-130 구간에서 큰 편차를 보임."
+   },
+   "16": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 130
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 122-130 구간에서 큰 편차를 보임."
+   },
+   "17": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 132
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 124-132 구간에서 큰 편차를 보임."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 119
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 112-119 구간에서 큰 편차를 보임."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 119
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 112-119 구간에서 큰 편차를 보임."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 119
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 112-119 구간에서 큰 편차를 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 380,
+  "prompt_tokens": 3695,
+  "total_tokens": 4075,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

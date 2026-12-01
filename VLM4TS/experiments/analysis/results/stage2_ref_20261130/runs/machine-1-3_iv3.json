@@ -1,0 +1,177 @@
+{
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 3,
+  "start": 4854,
+  "end": 4894,
+  "lo": 4754,
+  "step": 1,
+  "n": 240,
+  "candidates": [
+   8,
+   11,
+   12,
+   13,
+   14,
+   15,
+   29,
+   33
+  ],
+  "neighbours": {
+   "8": [
+    13053,
+    17591,
+    11821,
+    19945,
+    7043
+   ],
+   "11": [
+    13053,
+    19785,
+    7043,
+    13504,
+    21245
+   ],
+   "12": [
+    13053,
+    11821,
+    17591,
+    19785,
+    7043
+   ],
+   "13": [
+    7453,
+    13053,
+    9833,
+    7043,
+    11693
+   ],
+   "14": [
+    13053,
+    19785,
+    7043,
+    21245,
+    13504
+   ],
+   "15": [
+    13053,
+    7043,
+    17591,
+    11821,
+    13504
+   ],
+   "29": [
+    6347,
+    7408,
+    5488,
+    6612,
+    5019
+   ],
+   "33": [
+    5374,
+    10220,
+    7590,
+    8995,
+    12595
+   ]
+  },
+  "images": [
+   "machine-1-3_iv3_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 139
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 139
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 139
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보임."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 139
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 139
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 69
+     }
+    ],
+    "reason": "파란 선이 초반에 회색 선들과 크게 벗어남."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 90
+     }
+    ],
+    "reason": "파란 선이 해당 구간에서 회색 선들보다 크게 벗어남."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 330,
+  "prompt_tokens": 3965,
+  "total_tokens": 4295,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

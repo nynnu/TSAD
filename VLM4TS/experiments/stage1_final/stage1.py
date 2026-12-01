@@ -62,10 +62,29 @@ def patches(dino, imgs):
         return m.forward_features(torch.stack([tf(im) for im in imgs]).to(dev))["x_norm_patchtokens"].cpu().numpy()   # (N, 256, 768)
 
 
+class _CompatUnpickler(pickle.Unpickler):
+    def find_class(self, module, name):
+        if module.startswith("numpy._core"):                 # written under numpy 2, read under numpy 1
+            module = "numpy.core" + module[len("numpy._core"):]
+        return super().find_class(module, name)
+
+
+def _load_model(path):
+    """Load a pickled sklearn model. The saved models import numpy._core (numpy 2); numpy 1 only has numpy.core."""
+    try:
+        with open(path, "rb") as f:
+            return pickle.load(f)
+    except ModuleNotFoundError as e:
+        if "numpy._core" not in str(e):
+            raise
+        with open(path, "rb") as f:
+            return _CompatUnpickler(f).load()
+
+
 def dino_scores(dino, tr, te, window_stride=1):
     """채널 × 틱 spike 점수, 높이 점수 (열 14틱마다 같은 값). 그림을 못 그리는 채널은 NaN"""
-    sc0, clf = pickle.load(open(HERE / "models" / "spike_direction.pkl", "rb"))
-    sc1, reg = pickle.load(open(HERE / "models" / "height_v3.pkl", "rb"))
+    sc0, clf = _load_model(HERE / "models" / "spike_direction.pkl")
+    sc1, reg = _load_model(HERE / "models" / "height_v3.pkl")
     T, C = te.shape; nwin = T // WIN
     spike = np.full((C, T), np.nan, np.float32); height = np.full((C, T), np.nan, np.float32)
     for c in range(C):
@@ -160,7 +179,7 @@ def deseason(tr, te):
             continue
         prof = np.array([a[k::Pd].mean() for k in range(Pd)])
         ra = uniform_filter1d(np.abs(a - prof[np.arange(len(a)) % Pd]), ROLL_WIN)
-        rb = uniform_filter1d(np.abs(b - prof[np.arange(len(b)) % Pd]), ROLL_WIN)
+        rb = uniform_filter1d(np.abs(b - prof[(len(a) + np.arange(len(b))) % Pd]), ROLL_WIN)   # test continues train: phase starts at len(train) % Pd (offset 0 left periods that do not divide len(train) 5x off, ASD)
         out[c] = (rb - ra.mean()) / max(ra.std(), 1e-6)
     return out
 
@@ -210,7 +229,7 @@ def cached_scores(f, key, compute):
 
 
 def run_machine(e, data, cache, dino_fn):
-    tr = np.loadtxt(data / "train" / f"{e}.txt", delimiter=","); te = np.loadtxt(data / "test" / f"{e}.txt", delimiter=",")
+    tr = np.loadtxt(data / "train" / f"{e}.txt", delimiter=",", ndmin=2); te = np.loadtxt(data / "test" / f"{e}.txt", delimiter=",", ndmin=2)
     spike, height = cached_scores(cache / f"{e}_dino.npz", cache_key(tr, te), lambda: dino_scores(dino_fn(), tr, te))
     T = min(len(te), spike.shape[1]); te = te[:T]
     X = calib(drop_flat(spike[:, :T], te, tr)) + calib(drop_flat(height[:, :T], te, tr))   # spike 점수 + 높이 점수

@@ -1,0 +1,136 @@
+{
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 10,
+  "start": 22230,
+  "end": 22319,
+  "lo": 22130,
+  "step": 1,
+  "n": 289,
+  "candidates": [
+   8,
+   9,
+   13,
+   14,
+   19,
+   32
+  ],
+  "neighbours": {
+   "8": [
+    7702,
+    20692,
+    3382,
+    502,
+    9142
+   ],
+   "9": [
+    14930,
+    20690,
+    12051,
+    23330,
+    9171
+   ],
+   "13": [
+    7701,
+    16372,
+    20691,
+    19251,
+    18430
+   ],
+   "14": [
+    18430,
+    20692,
+    7702,
+    14902,
+    3382
+   ],
+   "19": [
+    7733,
+    10620,
+    17802,
+    1964,
+    531
+   ],
+   "32": [
+    7732,
+    20942,
+    10833,
+    6621,
+    8031
+   ]
+  },
+  "images": [
+   "machine-2-7_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 160,
+      "end": 163
+     }
+    ],
+    "reason": "파란 선이 인덱스 160-163에서 회색 선들과 크게 벗어남."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보임."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 161,
+      "end": 163
+     }
+    ],
+    "reason": "파란 선이 인덱스 161-163에서 회색 선들과 크게 벗어남."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 160,
+      "end": 163
+     }
+    ],
+    "reason": "파란 선이 인덱스 160-163에서 회색 선들과 크게 벗어남."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 115,
+      "end": 126
+     }
+    ],
+    "reason": "파란 선이 인덱스 115-126에서 회색 선들과 크게 벗어남."
+   },
+   "32": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 253,
+  "prompt_tokens": 3425,
+  "total_tokens": 3678,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

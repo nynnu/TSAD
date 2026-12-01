@@ -1,0 +1,204 @@
+{
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 3,
+  "start": 11322,
+  "end": 11425,
+  "lo": 11222,
+  "step": 2,
+  "n": 152,
+  "candidates": [
+   1,
+   2,
+   3,
+   8,
+   11,
+   12,
+   14,
+   15,
+   25,
+   29
+  ],
+  "neighbours": {
+   "1": [
+    168,
+    1606,
+    11549,
+    10252,
+    18957
+   ],
+   "2": [
+    178,
+    1609,
+    11549,
+    8822,
+    10257
+   ],
+   "3": [
+    180,
+    1618,
+    8840,
+    11551,
+    10262
+   ],
+   "8": [
+    12272,
+    20442,
+    16102,
+    7632,
+    10252
+   ],
+   "11": [
+    20442,
+    12272,
+    7620,
+    23037,
+    2700
+   ],
+   "12": [
+    23036,
+    7620,
+    13397,
+    20442,
+    5080
+   ],
+   "14": [
+    20442,
+    12272,
+    7620,
+    21220,
+    13100
+   ],
+   "15": [
+    20442,
+    10252,
+    8872,
+    2672,
+    16102
+   ],
+   "25": [
+    12343,
+    16785,
+    12652,
+    16470,
+    18161
+   ],
+   "29": [
+    10496,
+    8737,
+    13550,
+    13181,
+    9891
+   ]
+  },
+  "images": [
+   "machine-1-4_iv3_p1.png",
+   "machine-1-4_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 101
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 높게 유지되며, 주황 영역과 일치."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 101
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 높게 유지되며, 주황 영역과 일치."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 101
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 높게 유지되며, 주황 영역과 일치."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 101
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 높게 유지되며, 주황 영역과 일치."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 101
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 높게 유지되며, 주황 영역과 일치."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 101
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 높게 유지되며, 주황 영역과 일치."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 101
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 높게 유지되며, 주황 영역과 일치."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 447,
+  "prompt_tokens": 5100,
+  "total_tokens": 5547,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

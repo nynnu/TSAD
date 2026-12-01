@@ -1,0 +1,141 @@
+{
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 11,
+  "start": 9719,
+  "end": 9756,
+  "lo": 9619,
+  "step": 1,
+  "n": 237,
+  "candidates": [
+   8,
+   9,
+   10,
+   12,
+   15,
+   16
+  ],
+  "neighbours": {
+   "8": [
+    22589,
+    3919,
+    2449,
+    11019,
+    8149
+   ],
+   "9": [
+    12394,
+    8291,
+    3124,
+    18693,
+    11213
+   ],
+   "10": [
+    8291,
+    13709,
+    5331,
+    19903,
+    1341
+   ],
+   "12": [
+    8439,
+    22629,
+    5469,
+    3649,
+    3929
+   ],
+   "15": [
+    2279,
+    6829,
+    12539,
+    1019,
+    11069
+   ],
+   "16": [
+    5331,
+    8291,
+    13709,
+    10185,
+    18509
+   ]
+  },
+  "images": [
+   "machine-3-3_iv11_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 136
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 136
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 136
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 136
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 136
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 벗어남."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 동일하여 이상이 아님."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 246,
+  "prompt_tokens": 3243,
+  "total_tokens": 3489,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

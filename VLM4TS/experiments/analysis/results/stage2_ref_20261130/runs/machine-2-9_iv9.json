@@ -1,0 +1,141 @@
+{
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 9,
+  "start": 17851,
+  "end": 17930,
+  "lo": 17751,
+  "step": 1,
+  "n": 279,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "neighbours": {
+   "8": [
+    21249,
+    3753,
+    6775,
+    25461,
+    22447
+   ],
+   "9": [
+    13819,
+    15686,
+    20474,
+    25918,
+    14525
+   ],
+   "11": [
+    15457,
+    21252,
+    24002,
+    13794,
+    11094
+   ],
+   "12": [
+    27215,
+    21267,
+    20441,
+    24335,
+    25763
+   ],
+   "13": [
+    12096,
+    14833,
+    657,
+    13534,
+    19661
+   ],
+   "14": [
+    15449,
+    25743,
+    2167,
+    5713,
+    23124
+   ]
+  },
+  "images": [
+   "machine-2-9_iv9_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 178
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 149에서 최대 편차를 보임."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 139,
+      "end": 178
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 141에서 최대 편차를 보임."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 178
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 141에서 최대 편차를 보임."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 139,
+      "end": 178
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 141에서 최대 편차를 보임."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 178
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 149에서 최대 편차를 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 304,
+  "prompt_tokens": 3425,
+  "total_tokens": 3729,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

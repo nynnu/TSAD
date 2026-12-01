@@ -1,0 +1,152 @@
+{
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 4,
+  "start": 13602,
+  "end": 13642,
+  "lo": 13502,
+  "step": 1,
+  "n": 240,
+  "candidates": [
+   0,
+   5,
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "neighbours": {
+   "0": [
+    9090,
+    20707,
+    19145,
+    10000,
+    6241
+   ],
+   "5": [
+    7742,
+    9182,
+    22142,
+    12062,
+    10622
+   ],
+   "9": [
+    14865,
+    13803,
+    14541,
+    23025,
+    20160
+   ],
+   "10": [
+    13803,
+    16905,
+    21571,
+    23025,
+    9106
+   ],
+   "11": [
+    3342,
+    14942,
+    9182,
+    17702,
+    6612
+   ],
+   "12": [
+    9952,
+    7129,
+    14942,
+    22652,
+    11572
+   ],
+   "23": [
+    10313,
+    21955,
+    21312,
+    14844,
+    13233
+   ],
+   "25": [
+    21955,
+    10313,
+    21312,
+    1987,
+    7747
+   ]
+  },
+  "images": [
+   "machine-1-5_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 118,
+      "end": 139
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들보다 크게 상승하여 평소 패턴과 다릅니다."
+   },
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 145
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 급격히 하락하여 회색 선들과 다른 패턴을 보입니다."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 유사한 패턴을 보입니다."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 유사한 패턴을 보입니다."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 유사한 패턴을 보입니다."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 유사한 패턴을 보입니다."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 유사한 패턴을 보입니다."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 유사한 패턴을 보입니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 313,
+  "prompt_tokens": 3965,
+  "total_tokens": 4278,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

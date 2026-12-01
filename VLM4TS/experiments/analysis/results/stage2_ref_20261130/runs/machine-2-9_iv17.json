@@ -1,0 +1,163 @@
+{
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 17,
+  "start": 25817,
+  "end": 25963,
+  "lo": 25717,
+  "step": 2,
+  "n": 173,
+  "candidates": [
+   6,
+   8,
+   9,
+   12,
+   13,
+   14,
+   33
+  ],
+  "neighbours": {
+   "6": [
+    22187,
+    24445,
+    27217,
+    23167,
+    22582
+   ],
+   "8": [
+    24289,
+    20395,
+    27169,
+    15412,
+    16544
+   ],
+   "9": [
+    14324,
+    15254,
+    17525,
+    20236,
+    24053
+   ],
+   "12": [
+    24289,
+    27169,
+    27985,
+    13774,
+    6309
+   ],
+   "13": [
+    24289,
+    27169,
+    20395,
+    15411,
+    16544
+   ],
+   "14": [
+    3716,
+    2215,
+    27169,
+    21967,
+    18344
+   ],
+   "33": [
+    6359,
+    18318,
+    19167,
+    5359,
+    9693
+   ]
+  },
+  "images": [
+   "machine-2-9_iv17_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 9
+     },
+     {
+      "start": 100,
+      "end": 102
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 크게 벗어나며, 특히 인덱스 0-9와 100-102에서 큰 편차를 보입니다."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 92,
+      "end": 93
+     }
+    ],
+    "reason": "인덱스 92-93에서 파란 선이 회색 선들보다 크게 아래로 벗어납니다."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 일치하며, 큰 편차가 없습니다."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 93,
+      "end": 93
+     }
+    ],
+    "reason": "인덱스 93에서 파란 선이 회색 선들보다 크게 위로 벗어납니다."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 93,
+      "end": 93
+     }
+    ],
+    "reason": "인덱스 93에서 파란 선이 회색 선들보다 크게 위로 벗어납니다."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 93,
+      "end": 93
+     }
+    ],
+    "reason": "인덱스 93에서 파란 선이 회색 선들보다 크게 위로 벗어납니다."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 106
+     }
+    ],
+    "reason": "인덱스 106에서 파란 선이 회색 선들보다 크게 위로 벗어납니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 350,
+  "prompt_tokens": 3695,
+  "total_tokens": 4045,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

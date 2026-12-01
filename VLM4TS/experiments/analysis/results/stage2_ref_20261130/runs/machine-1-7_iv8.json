@@ -1,0 +1,95 @@
+{
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 8,
+  "start": 8283,
+  "end": 8338,
+  "lo": 8183,
+  "step": 1,
+  "n": 255,
+  "candidates": [
+   4,
+   16,
+   17,
+   31
+  ],
+  "neighbours": {
+   "4": [
+    15364,
+    11548,
+    7549,
+    7851,
+    23442
+   ],
+   "16": [
+    11580,
+    15839,
+    18016,
+    23191,
+    8586
+   ],
+   "17": [
+    11746,
+    7801,
+    7325,
+    23156,
+    226
+   ],
+   "31": [
+    22586,
+    6743,
+    19703,
+    15379,
+    5298
+   ]
+  },
+  "images": [
+   "machine-1-7_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 154
+     }
+    ],
+    "reason": "파란 선이 인덱스 120-121에서 회색 선들보다 크게 아래로 벗어남."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일한 모양을 보임."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일한 모양을 보임."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 상승 패턴을 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 150,
+  "prompt_tokens": 2375,
+  "total_tokens": 2525,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

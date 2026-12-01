@@ -1,0 +1,207 @@
+{
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 6,
+  "start": 15538,
+  "end": 15632,
+  "lo": 15438,
+  "step": 1,
+  "n": 294,
+  "candidates": [
+   1,
+   4,
+   8,
+   9,
+   10,
+   13,
+   17,
+   19,
+   32,
+   34,
+   35
+  ],
+  "neighbours": {
+   "1": [
+    1999,
+    22846,
+    11928,
+    556,
+    15132
+   ],
+   "4": [
+    5738,
+    11616,
+    12579,
+    18598,
+    1493
+   ],
+   "8": [
+    10589,
+    13486,
+    10001,
+    15141,
+    21501
+   ],
+   "9": [
+    11119,
+    18318,
+    6476,
+    5006,
+    20856
+   ],
+   "10": [
+    19758,
+    11119,
+    21198,
+    16878,
+    9679
+   ],
+   "13": [
+    13998,
+    11436,
+    18316,
+    10039,
+    13013
+   ],
+   "17": [
+    1894,
+    8283,
+    4528,
+    12434,
+    17123
+   ],
+   "19": [
+    6798,
+    3918,
+    18316,
+    1709,
+    13999
+   ],
+   "32": [
+    10519,
+    779,
+    10099,
+    18518,
+    2669
+   ],
+   "34": [
+    20177,
+    138,
+    619,
+    1758,
+    2405
+   ],
+   "35": [
+    138,
+    2238,
+    5118,
+    8898,
+    14465
+   ]
+  },
+  "images": [
+   "machine-1-2_iv6_p1.png",
+   "machine-1-2_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 115,
+      "end": 219
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 높고 변동성이 큼."
+   },
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보임."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보임."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보임."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 157,
+      "end": 220
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 크게 높아짐."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 99,
+      "end": 153
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 높고 변동성이 큼."
+   },
+   "17": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 102,
+      "end": 150
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 크게 높아짐."
+   },
+   "19": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보임."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 157,
+      "end": 157
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 크게 높아짐."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보임."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 388,
+  "prompt_tokens": 5370,
+  "total_tokens": 5758,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

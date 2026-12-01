@@ -1,0 +1,191 @@
+{
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 14,
+  "start": 20761,
+  "end": 20884,
+  "lo": 20661,
+  "step": 2,
+  "n": 162,
+  "candidates": [
+   0,
+   3,
+   6,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "neighbours": {
+   "0": [
+    15723,
+    17946,
+    19243,
+    16839,
+    13557
+   ],
+   "3": [
+    15710,
+    19209,
+    25910,
+    265,
+    3025
+   ],
+   "6": [
+    10323,
+    10646,
+    8429,
+    7774,
+    9344
+   ],
+   "8": [
+    27429,
+    17946,
+    16839,
+    25989,
+    24555
+   ],
+   "9": [
+    16651,
+    15557,
+    17814,
+    19371,
+    7318
+   ],
+   "11": [
+    22586,
+    963,
+    10630,
+    24123,
+    20302
+   ],
+   "12": [
+    16645,
+    24361,
+    25795,
+    19049,
+    15557
+   ],
+   "13": [
+    27429,
+    16839,
+    17946,
+    25989,
+    24555
+   ],
+   "14": [
+    26535,
+    22837,
+    4362,
+    27339,
+    18986
+   ]
+  },
+  "images": [
+   "machine-1-1_iv14_p1.png",
+   "machine-1-1_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 107
+     }
+    ],
+    "reason": "파란 선이 인덱스 60부터 107까지 회색 선들과 크게 벗어나며, 특히 급격한 하락이 나타남."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 107
+     }
+    ],
+    "reason": "파란 선이 인덱스 60부터 107까지 회색 선들과 크게 벗어나며, 급격한 상승이 나타남."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 161
+     }
+    ],
+    "reason": "파란 선이 인덱스 106부터 161까지 회색 선들과 크게 벗어나며, 급격한 상승이 나타남."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 161
+     }
+    ],
+    "reason": "파란 선이 인덱스 106부터 161까지 회색 선들과 크게 벗어나며, 급격한 상승이 나타남."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 107
+     }
+    ],
+    "reason": "파란 선이 인덱스 60부터 107까지 회색 선들과 크게 벗어나며, 급격한 상승이 나타남."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 107
+     }
+    ],
+    "reason": "파란 선이 인덱스 60부터 107까지 회색 선들과 크게 벗어나며, 급격한 상승이 나타남."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 107
+     }
+    ],
+    "reason": "파란 선이 인덱스 60부터 107까지 회색 선들과 크게 벗어나며, 급격한 상승이 나타남."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 468,
+  "prompt_tokens": 4830,
+  "total_tokens": 5298,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

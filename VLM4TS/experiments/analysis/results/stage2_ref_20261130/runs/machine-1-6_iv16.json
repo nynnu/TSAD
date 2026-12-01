@@ -1,0 +1,132 @@
+{
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 16,
+  "start": 13271,
+  "end": 13304,
+  "lo": 13171,
+  "step": 1,
+  "n": 233,
+  "candidates": [
+   4,
+   16,
+   17,
+   34,
+   35
+  ],
+  "neighbours": {
+   "4": [
+    14212,
+    13685,
+    13926,
+    14457,
+    14690
+   ],
+   "16": [
+    2869,
+    4693,
+    7534,
+    3214,
+    14401
+   ],
+   "17": [
+    4802,
+    2759,
+    20274,
+    3542,
+    5267
+   ],
+   "34": [
+    11602,
+    16020,
+    17440,
+    5939,
+    20351
+   ],
+   "35": [
+    11602,
+    16020,
+    17440,
+    5939,
+    20351
+   ]
+  },
+  "images": [
+   "machine-1-6_iv16_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 24
+     },
+     {
+      "start": 100,
+      "end": 132
+     }
+    ],
+    "reason": "파란 선이 인덱스 0-24와 100-132에서 회색 선들과 크게 벗어남."
+   },
+   "16": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 106
+     }
+    ],
+    "reason": "인덱스 106에서 파란 선이 회색 선들과 크게 벗어남."
+   },
+   "17": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 153,
+      "end": 231
+     }
+    ],
+    "reason": "인덱스 153-231에서 파란 선이 회색 선들과 크게 벗어남."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 121
+     }
+    ],
+    "reason": "인덱스 106-121에서 파란 선이 회색 선들과 크게 벗어남."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 121
+     }
+    ],
+    "reason": "인덱스 106-121에서 파란 선이 회색 선들과 크게 벗어남."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 248,
+  "prompt_tokens": 3155,
+  "total_tokens": 3403,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 1,
+  "start": 2089,
+  "end": 2118,
+  "lo": 1989,
+  "step": 1,
+  "n": 229,
+  "candidates": [
+   5,
+   9,
+   10,
+   13,
+   14,
+   15,
+   23,
+   25,
+   32
+  ],
+  "neighbours": {
+   "5": [
+    3428,
+    4868,
+    550,
+    846,
+    5097
+   ],
+   "9": [
+    2482,
+    9527,
+    987,
+    3377,
+    22373
+   ],
+   "10": [
+    5850,
+    2482,
+    4035,
+    22373,
+    12437
+   ],
+   "13": [
+    1699,
+    5218,
+    6718,
+    12498,
+    21848
+   ],
+   "14": [
+    19708,
+    12478,
+    9818,
+    5198,
+    8838
+   ],
+   "15": [
+    7778,
+    4898,
+    559,
+    3428,
+    9158
+   ],
+   "23": [
+    17828,
+    4868,
+    22148,
+    3428,
+    16388
+   ],
+   "25": [
+    12068,
+    17828,
+    9670,
+    22148,
+    4868
+   ],
+   "32": [
+    8468,
+    8948,
+    11708,
+    13748,
+    4988
+   ]
+  },
+  "images": [
+   "machine-2-2_iv1_p1.png",
+   "machine-2-2_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 135
+     }
+    ],
+    "reason": "파란 선이 회색 선보다 지속적으로 낮고, 주황 영역을 포함하여 벗어남."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 112
+     }
+    ],
+    "reason": "파란 선이 회색 선보다 높고, 주황 영역과 일치하여 벗어남."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선과 거의 동일하여 이상 없음."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선이 유사한 패턴을 보여 이상 없음."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선이 유사한 패턴을 보여 이상 없음."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선이 유사한 패턴을 보여 이상 없음."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선이 유사한 패턴을 보여 이상 없음."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선이 유사한 패턴을 보여 이상 없음."
+   },
+   "32": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선이 동일하여 이상 없음."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 315,
+  "prompt_tokens": 4648,
+  "total_tokens": 4963,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

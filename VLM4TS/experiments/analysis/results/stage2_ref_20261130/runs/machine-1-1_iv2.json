@@ -1,0 +1,167 @@
+{
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 2,
+  "start": 7616,
+  "end": 7663,
+  "lo": 7516,
+  "step": 1,
+  "n": 247,
+  "candidates": [
+   1,
+   6,
+   8,
+   9,
+   11,
+   12,
+   14,
+   32
+  ],
+  "neighbours": {
+   "1": [
+    9016,
+    26102,
+    10463,
+    1822,
+    23232
+   ],
+   "6": [
+    8275,
+    9969,
+    9250,
+    7763,
+    20434
+   ],
+   "8": [
+    11829,
+    13243,
+    8945,
+    10377,
+    4603
+   ],
+   "9": [
+    17375,
+    16172,
+    8368,
+    192,
+    13076
+   ],
+   "11": [
+    11805,
+    14667,
+    10357,
+    23166,
+    21830
+   ],
+   "12": [
+    8918,
+    11805,
+    21830,
+    399,
+    10367
+   ],
+   "14": [
+    11829,
+    13243,
+    8935,
+    10375,
+    4631
+   ],
+   "32": [
+    20767,
+    21886,
+    19309,
+    3184,
+    10429
+   ]
+  },
+  "images": [
+   "machine-1-1_iv2_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 146
+     }
+    ],
+    "reason": "주황 영역에서 파란 선이 회색 선들과 다른 상승 패턴을 보임."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 122
+     }
+    ],
+    "reason": "주황 영역에서 파란 선이 회색 선들과 다른 급격한 상승을 보임."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 122
+     }
+    ],
+    "reason": "주황 영역에서 파란 선이 회색 선들과 다른 급격한 상승을 보임."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 122
+     }
+    ],
+    "reason": "주황 영역에서 파란 선이 회색 선들과 다른 급격한 상승을 보임."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 122
+     }
+    ],
+    "reason": "주황 영역에서 파란 선이 회색 선들과 다른 급격한 상승을 보임."
+   },
+   "32": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 동일한 패턴을 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 336,
+  "prompt_tokens": 3783,
+  "total_tokens": 4119,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

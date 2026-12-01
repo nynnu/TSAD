@@ -1,0 +1,123 @@
+{
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 9,
+  "start": 19508,
+  "end": 19565,
+  "lo": 19408,
+  "step": 1,
+  "n": 257,
+  "candidates": [
+   22,
+   23,
+   25,
+   34,
+   35
+  ],
+  "neighbours": {
+   "22": [
+    26133,
+    13266,
+    21837,
+    11852,
+    441
+   ],
+   "23": [
+    23990,
+    3280,
+    20097,
+    1116,
+    23246
+   ],
+   "25": [
+    23990,
+    3280,
+    20097,
+    1116,
+    23246
+   ],
+   "34": [
+    23984,
+    3277,
+    23241,
+    10877,
+    1777
+   ],
+   "35": [
+    23984,
+    3276,
+    23241,
+    10877,
+    1107
+   ]
+  },
+  "images": [
+   "machine-3-8_iv9_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "22": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역 내외에서 큰 차이가 없습니다."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 37
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 낮은 값을 유지하며, 주황 영역과 무관하게 이상이 지속됩니다."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 37
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 낮은 값을 유지하며, 주황 영역과 무관하게 이상이 지속됩니다."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 9,
+      "end": 44
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 낮은 값을 유지하며, 주황 영역과 무관하게 이상이 지속됩니다."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 44
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 지속적으로 낮은 값을 유지하며, 주황 영역과 무관하게 이상이 지속됩니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 257,
+  "prompt_tokens": 3155,
+  "total_tokens": 3412,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 11,
+  "start": 21053,
+  "end": 21094,
+  "lo": 20953,
+  "step": 1,
+  "n": 241,
+  "candidates": [
+   11,
+   12,
+   13,
+   19,
+   21,
+   22,
+   24
+  ],
+  "neighbours": {
+   "11": [
+    13041,
+    20629,
+    21219,
+    20018,
+    20326
+   ],
+   "12": [
+    20623,
+    21196,
+    22626,
+    20194,
+    22093
+   ],
+   "13": [
+    23415,
+    2684,
+    19979,
+    3032,
+    8716
+   ],
+   "19": [
+    18259,
+    2458,
+    5780,
+    3838,
+    7098
+   ],
+   "21": [
+    2458,
+    18259,
+    5780,
+    3838,
+    7098
+   ],
+   "22": [
+    19982,
+    19320,
+    21793,
+    23206,
+    20703
+   ],
+   "24": [
+    10750,
+    12286,
+    14584,
+    15517,
+    20105
+   ]
+  },
+  "images": [
+   "machine-3-5_iv11_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 120
+     }
+    ],
+    "reason": "인덱스 117에서 큰 음의 편차가 발생하며, 회색 선들과 다른 패턴을 보임."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 90,
+      "end": 125
+     }
+    ],
+    "reason": "인덱스 92와 118에서 큰 양의 편차가 발생하며, 회색 선들과 다른 패턴을 보임."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 115,
+      "end": 120
+     },
+     {
+      "start": 225,
+      "end": 226
+     }
+    ],
+    "reason": "인덱스 116과 119에서 큰 양의 편차가 발생하며, 회색 선들과 다른 패턴을 보임."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 115,
+      "end": 120
+     },
+     {
+      "start": 225,
+      "end": 226
+     }
+    ],
+    "reason": "인덱스 116과 119에서 큰 양의 편차가 발생하며, 회색 선들과 다른 패턴을 보임."
+   },
+   "22": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 116,
+      "end": 116
+     }
+    ],
+    "reason": "인덱스 116에서 큰 양의 편차가 발생하며, 회색 선들과 다른 패턴을 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 356,
+  "prompt_tokens": 3695,
+  "total_tokens": 4051,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 4,
+  "start": 15043,
+  "end": 15083,
+  "lo": 14943,
+  "step": 1,
+  "n": 240,
+  "candidates": [
+   6,
+   8,
+   9,
+   11,
+   13,
+   14,
+   23,
+   25
+  ],
+  "neighbours": {
+   "6": [
+    3430,
+    17768,
+    22233,
+    20723,
+    6341
+   ],
+   "8": [
+    4864,
+    10624,
+    13503,
+    9184,
+    7744
+   ],
+   "9": [
+    22143,
+    20703,
+    12064,
+    23343,
+    9184
+   ],
+   "11": [
+    3643,
+    12215,
+    13663,
+    781,
+    9519
+   ],
+   "13": [
+    13503,
+    9184,
+    12064,
+    10624,
+    4864
+   ],
+   "14": [
+    10624,
+    7744,
+    4864,
+    13503,
+    3424
+   ],
+   "23": [
+    19474,
+    19917,
+    17652,
+    2016,
+    4842
+   ],
+   "25": [
+    19474,
+    19917,
+    17652,
+    2016,
+    4842
+   ]
+  },
+  "images": [
+   "machine-2-7_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없음."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 139
+     }
+    ],
+    "reason": "인덱스 120 근처에서 큰 편차가 발생하며, 주황 영역과 일치."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일하며, 편차가 매우 작음."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 139
+     }
+    ],
+    "reason": "인덱스 120 근처에서 큰 편차가 발생하며, 주황 영역과 일치."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 139
+     }
+    ],
+    "reason": "인덱스 120 근처에서 큰 편차가 발생하며, 주황 영역과 일치."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 139
+     }
+    ],
+    "reason": "인덱스 120 근처에서 큰 편차가 발생하며, 주황 영역과 일치."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 141
+     }
+    ],
+    "reason": "인덱스 120 근처에서 큰 편차가 발생하며, 주황 영역과 일치."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 141
+     }
+    ],
+    "reason": "인덱스 120 근처에서 큰 편차가 발생하며, 주황 영역과 일치."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 353,
+  "prompt_tokens": 3965,
+  "total_tokens": 4318,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

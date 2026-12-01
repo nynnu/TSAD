@@ -1,0 +1,167 @@
+{
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 4,
+  "start": 2947,
+  "end": 3088,
+  "lo": 2847,
+  "step": 2,
+  "n": 171,
+  "candidates": [
+   4,
+   6,
+   12,
+   15,
+   16,
+   17,
+   18,
+   25
+  ],
+  "neighbours": {
+   "4": [
+    4592,
+    20,
+    361,
+    5717,
+    857
+   ],
+   "6": [
+    5532,
+    3372,
+    3777,
+    2267,
+    4629
+   ],
+   "12": [
+    1137,
+    267,
+    2203,
+    1618,
+    3762
+   ],
+   "15": [
+    2497,
+    1417,
+    117,
+    23067,
+    1067
+   ],
+   "16": [
+    4671,
+    13149,
+    7512,
+    3192,
+    14379
+   ],
+   "17": [
+    20287,
+    1146,
+    419,
+    15859,
+    4094
+   ],
+   "18": [
+    1218,
+    4082,
+    21379,
+    19907,
+    11271
+   ],
+   "25": [
+    454,
+    805,
+    1886,
+    2271,
+    1200
+   ]
+  },
+  "images": [
+   "machine-1-6_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 120
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 크게 벗어나며 급격한 하락과 회복을 보임."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며 큰 차이가 없음."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 10
+     }
+    ],
+    "reason": "초반에 파란 선이 회색 선들보다 크게 상승하여 벗어남."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 120
+     }
+    ],
+    "reason": "파란 선이 회색 선들보다 크게 상승하여 벗어남."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며 큰 차이가 없음."
+   },
+   "17": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 130
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 크게 벗어나며 불규칙한 상승과 하락을 보임."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며 큰 차이가 없음."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 120
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 크게 벗어나며 급격한 하락과 회복을 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 339,
+  "prompt_tokens": 3965,
+  "total_tokens": 4304,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 12,
+  "start": 19880,
+  "end": 19924,
+  "lo": 19780,
+  "step": 1,
+  "n": 244,
+  "candidates": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15
+  ],
+  "neighbours": {
+   "8": [
+    21240,
+    7038,
+    13499,
+    11816,
+    2971
+   ],
+   "9": [
+    14722,
+    15877,
+    15597,
+    21935,
+    16326
+   ],
+   "10": [
+    21136,
+    14503,
+    14208,
+    22386,
+    21392
+   ],
+   "11": [
+    21240,
+    13499,
+    11816,
+    7038,
+    17586
+   ],
+   "12": [
+    7038,
+    13499,
+    11816,
+    21240,
+    2971
+   ],
+   "14": [
+    21240,
+    11816,
+    7038,
+    13499,
+    13048
+   ],
+   "15": [
+    21240,
+    2971,
+    4471,
+    10240,
+    18720
+   ]
+  },
+  "images": [
+   "machine-1-3_iv12_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 모두 유사한 스파이크를 보이며, 평소 모습과 다르지 않음."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 80,
+      "end": 100
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 다른 스파이크를 보이며, 주황 영역 이전에 시작됨."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 모두 유사한 스파이크를 보이며, 평소 모습과 다르지 않음."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 모두 유사한 패턴을 보이며, 평소 모습과 다르지 않음."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 모두 유사한 스파이크를 보이며, 평소 모습과 다르지 않음."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 모두 유사한 패턴을 보이며, 평소 모습과 다르지 않음."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 모두 유사한 주기적 패턴을 보이며, 평소 모습과 다르지 않음."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 312,
+  "prompt_tokens": 3331,
+  "total_tokens": 3643,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

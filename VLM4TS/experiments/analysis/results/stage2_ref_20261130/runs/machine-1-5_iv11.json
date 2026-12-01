@@ -1,0 +1,164 @@
+{
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 11,
+  "start": 20975,
+  "end": 21023,
+  "lo": 20875,
+  "step": 1,
+  "n": 248,
+  "candidates": [
+   0,
+   6,
+   10,
+   18,
+   20,
+   27,
+   30
+  ],
+  "neighbours": {
+   "0": [
+    13496,
+    15076,
+    1278,
+    20411,
+    1579
+   ],
+   "6": [
+    15051,
+    16785,
+    8464,
+    6585,
+    12113
+   ],
+   "10": [
+    17772,
+    19212,
+    19905,
+    16332,
+    22092
+   ],
+   "18": [
+    13943,
+    23432,
+    21947,
+    16314,
+    10500
+   ],
+   "20": [
+    23433,
+    21948,
+    13943,
+    16315,
+    20411
+   ],
+   "27": [
+    1528,
+    445,
+    9811,
+    22376,
+    12128
+   ],
+   "30": [
+    9811,
+    8957,
+    1732,
+    22121,
+    11975
+   ]
+  },
+  "images": [
+   "machine-1-5_iv11_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 126,
+      "end": 127
+     }
+    ],
+    "reason": "파란 선이 인덱스 126-127에서 회색 선들보다 크게 위로 벗어남."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 147
+     }
+    ],
+    "reason": "파란 선이 인덱스 100-147에서 회색 선들과 다른 패턴을 보이며 상승함."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 147
+     }
+    ],
+    "reason": "파란 선이 인덱스 100-147에서 회색 선들보다 크게 위로 벗어남."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 128
+     }
+    ],
+    "reason": "파란 선이 인덱스 113-128에서 회색 선들보다 크게 위로 벗어남."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 127
+     }
+    ],
+    "reason": "파란 선이 인덱스 113-127에서 회색 선들보다 크게 위로 벗어남."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 127
+     }
+    ],
+    "reason": "파란 선이 인덱스 113-127에서 회색 선들보다 크게 위로 벗어남."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 127
+     }
+    ],
+    "reason": "파란 선이 인덱스 113-127에서 회색 선들보다 크게 위로 벗어남."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 350,
+  "prompt_tokens": 3695,
+  "total_tokens": 4045,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

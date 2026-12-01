@@ -1,0 +1,82 @@
+{
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 12,
+  "start": 15116,
+  "end": 15144,
+  "lo": 15016,
+  "step": 1,
+  "n": 228,
+  "candidates": [
+   9,
+   10,
+   17
+  ],
+  "neighbours": {
+   "9": [
+    16096,
+    17056,
+    18796,
+    13036,
+    18496
+   ],
+   "10": [
+    16096,
+    17056,
+    18496,
+    18796,
+    13036
+   ],
+   "17": [
+    11801,
+    12977,
+    16062,
+    20517,
+    10931
+   ]
+  },
+  "images": [
+   "machine-2-2_iv12_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 스파이크 패턴을 보이며, 편차도 최대 편차 이내로 정상 범위에 있음."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선과 회색 선들이 유사한 스파이크 패턴을 보이며, 편차도 최대 편차 이내로 정상 범위에 있음."
+   },
+   "17": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 109,
+      "end": 127
+     }
+    ],
+    "reason": "파란 선이 인덱스 109부터 127까지 회색 선들과 다른 스파이크 패턴을 보이며, 편차가 최대 편차를 초과함."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 167,
+  "prompt_tokens": 2105,
+  "total_tokens": 2272,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

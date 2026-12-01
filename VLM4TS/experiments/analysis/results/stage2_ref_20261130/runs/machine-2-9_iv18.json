@@ -1,0 +1,167 @@
+{
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 18,
+  "start": 27332,
+  "end": 27389,
+  "lo": 27232,
+  "step": 1,
+  "n": 257,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   18,
+   33
+  ],
+  "neighbours": {
+   "8": [
+    24352,
+    25780,
+    15474,
+    20458,
+    16606
+   ],
+   "9": [
+    25780,
+    9213,
+    12456,
+    18144,
+    23713
+   ],
+   "11": [
+    12874,
+    4321,
+    22859,
+    10004,
+    2774
+   ],
+   "12": [
+    25780,
+    24352,
+    13836,
+    28048,
+    5823
+   ],
+   "13": [
+    24352,
+    25780,
+    20458,
+    15474,
+    16606
+   ],
+   "14": [
+    3778,
+    2278,
+    20885,
+    25646,
+    24218
+   ],
+   "18": [
+    688,
+    1253,
+    9150,
+    4817,
+    7739
+   ],
+   "33": [
+    5299,
+    2947,
+    4548,
+    7509,
+    16771
+   ]
+  },
+  "images": [
+   "machine-2-9_iv18_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 126
+     }
+    ],
+    "reason": "파란 선이 121-126 구간에서 회색 선들과 크게 벗어남."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 차이가 없음."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 124
+     }
+    ],
+    "reason": "파란 선이 120-124 구간에서 회색 선들과 크게 벗어남."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 123,
+      "end": 124
+     }
+    ],
+    "reason": "파란 선이 123-124 구간에서 회색 선들과 크게 벗어남."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 124
+     }
+    ],
+    "reason": "파란 선이 122-124 구간에서 회색 선들과 크게 벗어남."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 126
+     }
+    ],
+    "reason": "파란 선이 121-126 구간에서 회색 선들과 크게 벗어남."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 큰 차이가 없음."
+   },
+   "33": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 큰 차이가 없음."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 308,
+  "prompt_tokens": 3965,
+  "total_tokens": 4273,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

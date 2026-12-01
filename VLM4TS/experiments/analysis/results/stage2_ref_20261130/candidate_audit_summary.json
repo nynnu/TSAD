@@ -1,0 +1,31 @@
+{
+ "current (Z>=2.33, top16)": {
+  "gt_recall": 0.698,
+  "mean_candidates": 12.5,
+  "gt_share_of_candidates": 0.572
+ },
+ "rank test p=1/20": {
+  "gt_recall": 0.389,
+  "mean_candidates": 6.8,
+  "gt_share_of_candidates": 0.584
+ },
+ "rank test p<=2/20": {
+  "gt_recall": 0.55,
+  "mean_candidates": 10.4,
+  "gt_share_of_candidates": 0.544
+ },
+ "union current + rank test": {
+  "gt_recall": 0.759,
+  "mean_candidates": 14.5,
+  "gt_share_of_candidates": 0.537
+ },
+ "current misses": {
+  "n": 430,
+  "below_2_33": 258,
+  "cut_by_cap": 172,
+  "not_live": 0,
+  "of_those_rank_test_p1": 87
+ },
+ "interval HitRate@100%, rank by Z": 0.697,
+ "interval HitRate@100%, rank by p, then statistic": 0.637
+}

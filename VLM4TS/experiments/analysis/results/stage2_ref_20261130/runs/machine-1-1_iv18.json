@@ -1,0 +1,181 @@
+{
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 18,
+  "start": 26094,
+  "end": 26363,
+  "lo": 25960,
+  "step": 2,
+  "n": 269,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   18,
+   22
+  ],
+  "neighbours": {
+   "0": [
+    23452,
+    21991,
+    3449,
+    6331,
+    12078
+   ],
+   "8": [
+    27400,
+    24526,
+    16810,
+    17917,
+    20632
+   ],
+   "9": [
+    17248,
+    8241,
+    65,
+    24327,
+    12949
+   ],
+   "11": [
+    27400,
+    7388,
+    13147,
+    25203,
+    2313
+   ],
+   "12": [
+    27400,
+    24526,
+    7484,
+    653,
+    5077
+   ],
+   "13": [
+    27400,
+    24526,
+    16810,
+    17917,
+    20632
+   ],
+   "14": [
+    27400,
+    26506,
+    24526,
+    23814,
+    14496
+   ],
+   "18": [
+    5942,
+    11689,
+    23075,
+    27385,
+    24518
+   ],
+   "22": [
+    4494,
+    13128,
+    11691,
+    7394,
+    19204
+   ]
+  },
+  "images": [
+   "machine-1-1_iv18_p1.png",
+   "machine-1-1_iv18_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 67,
+      "end": 245
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 비교해 지속적으로 높은 편차를 보이며, 특히 인덱스 67-245 구간에서 큰 변동을 보입니다."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없습니다."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없습니다."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 67,
+      "end": 213
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 비교해 인덱스 67-213 구간에서 지속적으로 높은 편차를 보입니다."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 67,
+      "end": 213
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 비교해 인덱스 67-213 구간에서 지속적으로 높은 편차를 보입니다."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 67,
+      "end": 141
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 비교해 인덱스 67-141 구간에서 높은 편차를 보입니다."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 67,
+      "end": 227
+     }
+    ],
+    "reason": "파란 선이 회색 선들과 비교해 인덱스 67-227 구간에서 지속적으로 높은 편차를 보입니다."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없습니다."
+   },
+   "22": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 큰 편차가 없습니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 426,
+  "prompt_tokens": 4830,
+  "total_tokens": 5256,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 6,
+  "start": 5430,
+  "end": 5467,
+  "lo": 5330,
+  "step": 1,
+  "n": 237,
+  "candidates": [
+   5,
+   8,
+   10,
+   12,
+   14,
+   15,
+   16
+  ],
+  "neighbours": {
+   "5": [
+    4300,
+    5705,
+    8290,
+    3074,
+    11171
+   ],
+   "8": [
+    8290,
+    6830,
+    2450,
+    22590,
+    12480
+   ],
+   "10": [
+    8290,
+    13708,
+    9618,
+    1340,
+    19902
+   ],
+   "12": [
+    8290,
+    9490,
+    6650,
+    22460,
+    2280
+   ],
+   "14": [
+    2450,
+    6830,
+    3750,
+    8120,
+    22320
+   ],
+   "15": [
+    8290,
+    9618,
+    12760,
+    2280,
+    6830
+   ],
+   "16": [
+    8290,
+    9618,
+    13708,
+    10184,
+    18508
+   ]
+  },
+  "images": [
+   "machine-3-3_iv6_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 191
+     }
+    ],
+    "reason": "파란 선이 인덱스 119부터 191까지 회색 선들과 크게 벗어나며, 특히 186-190에서 큰 음의 편차를 보입니다."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 편차도 크지 않습니다."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 편차도 크지 않습니다."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 120
+     }
+    ],
+    "reason": "파란 선이 인덱스 119-120에서 회색 선들과 크게 벗어납니다."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 120
+     }
+    ],
+    "reason": "파란 선이 인덱스 119-120에서 회색 선들과 크게 벗어납니다."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 120
+     }
+    ],
+    "reason": "파란 선이 인덱스 119-120에서 회색 선들과 크게 벗어납니다."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 동일하여 이상이 아닙니다."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 316,
+  "prompt_tokens": 3513,
+  "total_tokens": 3829,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

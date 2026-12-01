@@ -1,0 +1,149 @@
+{
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 13,
+  "start": 20039,
+  "end": 20087,
+  "lo": 19939,
+  "step": 1,
+  "n": 248,
+  "candidates": [
+   8,
+   11,
+   12,
+   14,
+   15,
+   18,
+   33
+  ],
+  "neighbours": {
+   "8": [
+    21239,
+    11815,
+    7037,
+    13498,
+    17585
+   ],
+   "11": [
+    21239,
+    7037,
+    13498,
+    11815,
+    17585
+   ],
+   "12": [
+    7037,
+    13498,
+    11815,
+    21239,
+    2970
+   ],
+   "14": [
+    21239,
+    7037,
+    11815,
+    13498,
+    17585
+   ],
+   "15": [
+    21239,
+    2970,
+    4470,
+    10239,
+    18719
+   ],
+   "18": [
+    21379,
+    9820,
+    10089,
+    17534,
+    21631
+   ],
+   "33": [
+    19351,
+    21235,
+    22039,
+    18580,
+    16636
+   ]
+  },
+  "images": [
+   "machine-1-3_iv13_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 186
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 168에서 큰 편차를 보임."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 거의 동일하여 이상이 아님."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 124
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 124에서 큰 편차를 보임."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 98
+     }
+    ],
+    "reason": "초반부터 파란 선이 회색 선들과 크게 벗어나며, 특히 101에서 큰 편차를 보임."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 97,
+      "end": 98
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 98에서 큰 편차를 보임."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 324,
+  "prompt_tokens": 3513,
+  "total_tokens": 3837,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

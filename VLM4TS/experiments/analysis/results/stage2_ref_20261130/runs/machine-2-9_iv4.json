@@ -1,0 +1,185 @@
+{
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 4,
+  "start": 15565,
+  "end": 15647,
+  "lo": 15465,
+  "step": 1,
+  "n": 282,
+  "candidates": [
+   1,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   20,
+   27
+  ],
+  "neighbours": {
+   "1": [
+    18831,
+    19975,
+    3046,
+    9329,
+    7303
+   ],
+   "8": [
+    16597,
+    25770,
+    27223,
+    19033,
+    24342
+   ],
+   "9": [
+    17734,
+    19246,
+    20613,
+    13802,
+    16605
+   ],
+   "11": [
+    18983,
+    21245,
+    23968,
+    25396,
+    20335
+   ],
+   "12": [
+    17734,
+    21250,
+    20424,
+    24318,
+    27198
+   ],
+   "13": [
+    16597,
+    20449,
+    23446,
+    28077,
+    24343
+   ],
+   "14": [
+    17767,
+    16595,
+    25771,
+    24342,
+    27223
+   ],
+   "20": [
+    14349,
+    25874,
+    21632,
+    12965,
+    218
+   ],
+   "27": [
+    14349,
+    25874,
+    21632,
+    12965,
+    218
+   ]
+  },
+  "images": [
+   "machine-2-9_iv4_p1.png",
+   "machine-2-9_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 158,
+      "end": 180
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어남."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 157,
+      "end": 180
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어남."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 133,
+      "end": 159
+     },
+     {
+      "start": 198,
+      "end": 280
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어남."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 133,
+      "end": 159
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어남."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 133,
+      "end": 159
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어남."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 380,
+  "prompt_tokens": 4830,
+  "total_tokens": 5210,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}

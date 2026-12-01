@@ -1,0 +1,131 @@
+{
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 12,
+  "start": 19385,
+  "end": 19425,
+  "lo": 19285,
+  "step": 1,
+  "n": 240,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "neighbours": {
+   "8": [
+    16848,
+    15678,
+    17930,
+    20715,
+    25911
+   ],
+   "9": [
+    15504,
+    17773,
+    20652,
+    16644,
+    13841
+   ],
+   "11": [
+    15706,
+    17963,
+    21300,
+    24071,
+    25516
+   ],
+   "12": [
+    21289,
+    15504,
+    17954,
+    27237,
+    24356
+   ],
+   "13": [
+    25148,
+    26637,
+    6535,
+    7940,
+    23667
+   ],
+   "14": [
+    16838,
+    20704,
+    15751,
+    18004,
+    26120
+   ]
+  },
+  "images": [
+   "machine-2-9_iv12_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 103,
+      "end": 121
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 104-119 구간에서 큰 편차를 보임."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 103,
+      "end": 121
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 103-121 구간에서 큰 편차를 보임."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 103,
+      "end": 121
+     }
+    ],
+    "reason": "파란 선이 주황 영역에서 회색 선들과 크게 벗어나며, 특히 103-121 구간에서 큰 편차를 보임."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "파란 선이 회색 선들과 유사한 패턴을 보이며, 주황 영역에서도 큰 차이가 없음."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 295,
+  "prompt_tokens": 3425,
+  "total_tokens": 3720,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0
+  }
+ }
+}
