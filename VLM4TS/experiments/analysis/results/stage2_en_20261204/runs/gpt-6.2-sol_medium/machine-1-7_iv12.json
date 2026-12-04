@@ -1,0 +1,289 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 12,
+  "start": 17931,
+  "end": 18202,
+  "lo": 17796,
+  "step": 2,
+  "n": 271,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   11,
+   12,
+   14,
+   15,
+   16,
+   23,
+   28,
+   29
+  ],
+  "neighbours": {
+   "0": [
+    510,
+    14910,
+    7619,
+    19230,
+    6803
+   ],
+   "1": [
+    5514,
+    8230,
+    7618,
+    509,
+    19231
+   ],
+   "2": [
+    5516,
+    8232,
+    7617,
+    508,
+    19230
+   ],
+   "3": [
+    5517,
+    7617,
+    8232,
+    508,
+    19229
+   ],
+   "4": [
+    6912,
+    1830,
+    3014,
+    4681,
+    5579
+   ],
+   "5": [
+    506,
+    14909,
+    19231,
+    3379,
+    13469
+   ],
+   "6": [
+    504,
+    8458,
+    13762,
+    10087,
+    14482
+   ],
+   "8": [
+    514,
+    19230,
+    14916,
+    7621,
+    13472
+   ],
+   "11": [
+    19232,
+    513,
+    21953,
+    21045,
+    13475
+   ],
+   "12": [
+    515,
+    7617,
+    19228,
+    14914,
+    13472
+   ],
+   "14": [
+    19232,
+    513,
+    14913,
+    7621,
+    13475
+   ],
+   "15": [
+    516,
+    19239,
+    13476,
+    14917,
+    3395
+   ],
+   "16": [
+    22971,
+    12444,
+    8366,
+    18535,
+    1039
+   ],
+   "23": [
+    16056,
+    20711,
+    1859,
+    14675,
+    19322
+   ],
+   "28": [
+    5561,
+    12936,
+    1272,
+    1917,
+    2676
+   ],
+   "29": [
+    5560,
+    19689,
+    16743,
+    13416,
+    22206
+   ]
+  },
+  "images": [
+   "machine-1-7_iv12_p1.png",
+   "machine-1-7_iv12_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 161,
+      "end": 174
+     }
+    ],
+    "reason": "Blue rises into a broad, flat-topped spike that stands above the shorter, lower grey peaks before returning to baseline."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 166,
+      "end": 173
+     }
+    ],
+    "reason": "Blue shows a sharp cluster of peaks that rise far above the small grey spikes and then quickly return to baseline."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 166,
+      "end": 182
+     }
+    ],
+    "reason": "Blue forms a tall, sharp peak followed by a decaying tail that stays above the much smaller grey peaks before rejoining the baseline."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 166,
+      "end": 202
+     }
+    ],
+    "reason": "Blue rises into a much taller peak than the grey lines and then decays slowly back toward baseline."
+   },
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue steps down to a lower flat level, but the grey lines show the same two levels and step shape, and the deviation stays within usual variation."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey lines also show a sharp drop followed by a gradual rise, and blue's lower recovery stays within the usual variation."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 166,
+      "end": 173
+     }
+    ],
+    "reason": "Blue briefly spikes above the grey lines, while the later downward step and lower level are also seen in the grey references."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey lines show comparably tall bursts in the same interval, and blue's flatter top and slightly longer duration stay within usual variation."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's jagged burst and return to baseline resemble the grey bursts, with deviations within usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue sustains a high plateau through the burst, but the grey lines reach the same level and the longer flat top stays within usual variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's brief cluster of peaks and preceding low stretch stay within the variation shown by the grey lines."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 170,
+      "end": 175
+     }
+    ],
+    "reason": "The initial burst resembles the grey bursts, but blue stays elevated and oscillates after the grey peaks have fallen away."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue remains on the usual flat baseline without a spike or level shift."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 167,
+      "end": 182
+     }
+    ],
+    "reason": "Blue makes a sharp down-up swing followed by a deep trough not seen in grey, then gradually recovers into the usual band."
+   },
+   "28": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 168,
+      "end": 172
+     }
+    ],
+    "reason": "Blue shows a brief cluster of tall spikes while all grey references remain flat."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's isolated narrow spike has a comparable grey counterpart and stays below the usual deviation maximum."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1080,
+  "prompt_tokens": 7198,
+  "total_tokens": 8278,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 205,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7195,
+   "cached_tokens": 0
+  }
+ }
+}

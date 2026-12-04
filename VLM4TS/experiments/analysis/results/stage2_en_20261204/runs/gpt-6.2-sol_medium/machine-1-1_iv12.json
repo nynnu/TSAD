@@ -1,0 +1,309 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 12,
+  "start": 18439,
+  "end": 18547,
+  "lo": 18339,
+  "step": 2,
+  "n": 154,
+  "candidates": [
+   0,
+   2,
+   3,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "neighbours": {
+   "0": [
+    15093,
+    13660,
+    16203,
+    12343,
+    19896
+   ],
+   "2": [
+    13667,
+    15095,
+    16206,
+    12325,
+    19892
+   ],
+   "3": [
+    13669,
+    15089,
+    12323,
+    19892,
+    16203
+   ],
+   "18": [
+    15092,
+    12341,
+    19896,
+    13703,
+    16203
+   ],
+   "19": [
+    13665,
+    15092,
+    16202,
+    12343,
+    19889
+   ],
+   "20": [
+    15092,
+    13660,
+    16203,
+    12343,
+    19896
+   ],
+   "21": [
+    15092,
+    13660,
+    16203,
+    12343,
+    19896
+   ],
+   "23": [
+    19871,
+    13703,
+    17636,
+    15033,
+    12330
+   ],
+   "24": [
+    13660,
+    15092,
+    16203,
+    12342,
+    19896
+   ],
+   "27": [
+    15092,
+    13660,
+    16203,
+    12345,
+    19896
+   ],
+   "28": [
+    13710,
+    19921,
+    25041,
+    16126,
+    22171
+   ],
+   "29": [
+    26411,
+    20967,
+    27836,
+    20235,
+    21477
+   ],
+   "30": [
+    15092,
+    13660,
+    16203,
+    12345,
+    19896
+   ],
+   "31": [
+    16203,
+    25037,
+    15092,
+    13702,
+    26496
+   ],
+   "32": [
+    13710,
+    19921,
+    25041,
+    16133,
+    14426
+   ],
+   "33": [
+    13710,
+    19921,
+    25041,
+    23676,
+    16126
+   ]
+  },
+  "images": [
+   "machine-1-1_iv12_p1.png",
+   "machine-1-1_iv12_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 70
+     }
+    ],
+    "reason": "The blue trace rises into a sharp spike at index 67 that exceeds the usual variation, then falls back toward the grey traces."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad blue crest occurs earlier than similar grey crests, but its deviation stays within the usual variation."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The rounded blue hump peaks earlier than comparable grey humps without exceeding the usual variation."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief blue spike near index 67 is within the variation of the grey traces, which also show sharp peaks."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 70
+     }
+    ],
+    "reason": "The blue trace climbs into a narrow peak at index 67 that exceeds the usual variation before quickly receding."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 65,
+      "end": 70
+     }
+    ],
+    "reason": "A short, sharp blue spike at index 67 exceeds the usual variation and quickly falls back."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 64,
+      "end": 70
+     }
+    ],
+    "reason": "The blue trace makes a brief upward excursion whose sharp peak at index 67 exceeds the usual variation."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace has a brief spike near index 66, but the grey traces also show abrupt spikes and the deviation remains within the usual variation."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 65,
+      "end": 71
+     }
+    ],
+    "reason": "The blue trace rises into a sharp spike at index 67 that exceeds the usual variation before dropping back."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 64,
+      "end": 70
+     }
+    ],
+    "reason": "A narrow blue peak at index 67 rises beyond the usual variation and quickly subsides."
+   },
+   "28": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 65,
+      "end": 70
+     }
+    ],
+    "reason": "A tall, narrow blue spike at index 67 interrupts the nearly flat baseline and exceeds the small grey spikes."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 66,
+      "end": 71
+     }
+    ],
+    "reason": "The blue trace forms a pronounced double spike near indices 67 and 69 with no comparable peak in the grey traces."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 64,
+      "end": 70
+     }
+    ],
+    "reason": "A short rise culminates in a sharp blue spike at index 67 that exceeds the usual variation before rapidly falling away."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 65,
+      "end": 71
+     }
+    ],
+    "reason": "The blue trace forms a tall, abrupt spike at index 67 with a smaller shoulder on the way down."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 65,
+      "end": 70
+     }
+    ],
+    "reason": "A narrow blue spike at index 67 rises well above the small grey fluctuations and quickly returns to baseline."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 65,
+      "end": 70
+     }
+    ],
+    "reason": "The otherwise flat blue trace shows a tall, narrow spike at index 67 followed by a much smaller secondary peak."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1221,
+  "prompt_tokens": 7383,
+  "total_tokens": 8604,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 313,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

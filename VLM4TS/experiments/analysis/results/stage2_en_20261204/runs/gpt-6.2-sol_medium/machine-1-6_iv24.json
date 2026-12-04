@@ -1,0 +1,316 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 24,
+  "start": 21439,
+  "end": 21576,
+  "lo": 21339,
+  "step": 2,
+  "n": 169,
+  "candidates": [
+   1,
+   2,
+   4,
+   8,
+   9,
+   10,
+   11,
+   14,
+   15,
+   18,
+   19,
+   22,
+   24,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "1": [
+    20506,
+    20844,
+    19581,
+    19967,
+    19238
+   ],
+   "2": [
+    20506,
+    20843,
+    19589,
+    20018,
+    19246
+   ],
+   "4": [
+    20991,
+    20199,
+    20547,
+    19862,
+    19369
+   ],
+   "8": [
+    17150,
+    15594,
+    6069,
+    8819,
+    9908
+   ],
+   "9": [
+    8513,
+    14395,
+    18909,
+    11260,
+    16510
+   ],
+   "10": [
+    11259,
+    15593,
+    8513,
+    12488,
+    14394
+   ],
+   "11": [
+    20725,
+    19705,
+    20382,
+    20045,
+    18802
+   ],
+   "14": [
+    20168,
+    19549,
+    18922,
+    6192,
+    5835
+   ],
+   "15": [
+    20462,
+    20805,
+    20080,
+    19513,
+    18841
+   ],
+   "18": [
+    1181,
+    2617,
+    11262,
+    4058,
+    19896
+   ],
+   "19": [
+    1180,
+    2627,
+    4058,
+    11262,
+    19896
+   ],
+   "22": [
+    4722,
+    14670,
+    1454,
+    292,
+    6253
+   ],
+   "24": [
+    14684,
+    4713,
+    20717,
+    17841,
+    6317
+   ],
+   "31": [
+    13353,
+    4711,
+    1456,
+    17775,
+    183
+   ],
+   "34": [
+    13364,
+    14673,
+    17533,
+    10478,
+    8855
+   ],
+   "35": [
+    13364,
+    14673,
+    17533,
+    10478,
+    8855
+   ]
+  },
+  "images": [
+   "machine-1-6_iv24_p1.png",
+   "machine-1-6_iv24_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace has sharp spikes near 111 and 164, but the grey traces show comparable or larger isolated spikes and the blue deviations stay within the reference maximum."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The shallow trough around 84–94 and the rebound near 111 stay within the range of the grey oscillations."
+   },
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace stays flat and has no measurable departure from the grey references."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 46
+     },
+     {
+      "start": 103,
+      "end": 114
+     }
+    ],
+    "reason": "The early blue oscillations stay above the grey traces, and a later burst contains a sharp spike near 104 that exceeds the reference variation."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 20,
+      "end": 22
+     },
+     {
+      "start": 71,
+      "end": 74
+     }
+    ],
+    "reason": "Several narrow blue spikes exceed the local grey variation, with the strongest deviations near 21 and 72."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 71,
+      "end": 74
+     },
+     {
+      "start": 163,
+      "end": 165
+     }
+    ],
+    "reason": "The blue spikes near 72 and 164 exceed the local grey variation, unlike the spike near 104, which also appears in grey."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 77,
+      "end": 124
+     }
+    ],
+    "reason": "The blue trace runs above the grey cluster through a stretch of elevated oscillation that includes a sharp peak near 111–112."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue peaks near 59, 111, and 124 are brief and remain within the reference variation for sharp spikes."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace repeatedly swings between sharp peaks and low troughs, much like the grey traces."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 58,
+      "end": 115
+     }
+    ],
+    "reason": "The blue trace repeatedly drops below the grey cluster through the middle of the window, with its deepest dip near 112."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 58,
+      "end": 115
+     }
+    ],
+    "reason": "The blue trace stays mostly on the low side of the grey cluster through the middle of the window and drops sharply near 111–112."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 168
+     }
+    ],
+    "reason": "The blue trace starts above the grey cluster, drops abruptly near 76, and stays near its minimum below the grey traces through the end."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 10,
+      "end": 168
+     }
+    ],
+    "reason": "The blue trace runs high before dropping abruptly near 76 and then remains mostly below the grey cluster through the end."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 21,
+      "end": 130
+     }
+    ],
+    "reason": "The blue trace rises above the grey cluster, steps sharply below it near 76, and returns to the grey range around 130."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 21,
+      "end": 130
+     }
+    ],
+    "reason": "The blue trace holds an elevated level, drops abruptly near 76, and stays mostly below the grey cluster until about 130."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 21,
+      "end": 130
+     }
+    ],
+    "reason": "The blue trace holds an elevated level, drops abruptly near 76, and stays mostly below the grey cluster until about 130."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1929,
+  "prompt_tokens": 7198,
+  "total_tokens": 9127,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 894,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7195,
+   "cached_tokens": 0
+  }
+ }
+}

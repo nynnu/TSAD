@@ -1,0 +1,278 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 20,
+  "start": 16478,
+  "end": 16512,
+  "lo": 16378,
+  "step": 1,
+  "n": 234,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   21,
+   24,
+   27,
+   29,
+   30,
+   31
+  ],
+  "neighbours": {
+   "0": [
+    17818,
+    6299,
+    13498,
+    10618,
+    4648
+   ],
+   "1": [
+    9177,
+    10616,
+    17817,
+    6297,
+    12057
+   ],
+   "2": [
+    17817,
+    6298,
+    13497,
+    9177,
+    10616
+   ],
+   "3": [
+    17816,
+    6298,
+    13497,
+    54,
+    14919
+   ],
+   "8": [
+    17818,
+    6299,
+    9177,
+    13498,
+    4858
+   ],
+   "9": [
+    17818,
+    1979,
+    539,
+    6299,
+    22138
+   ],
+   "10": [
+    540,
+    1980,
+    22139,
+    17819,
+    6298
+   ],
+   "11": [
+    17818,
+    6299,
+    6538,
+    17274,
+    9178
+   ],
+   "12": [
+    17818,
+    6299,
+    13499,
+    9177,
+    4859
+   ],
+   "14": [
+    6299,
+    17819,
+    15282,
+    9178,
+    16857
+   ],
+   "21": [
+    17821,
+    3176,
+    20699,
+    291,
+    10737
+   ],
+   "24": [
+    17818,
+    5574,
+    15174,
+    20699,
+    13730
+   ],
+   "27": [
+    17821,
+    20699,
+    10737,
+    9298,
+    3176
+   ],
+   "29": [
+    17818,
+    12058,
+    9178,
+    13498,
+    10619
+   ],
+   "30": [
+    17820,
+    20699,
+    10737,
+    3090,
+    4635
+   ],
+   "31": [
+    17818,
+    253,
+    20698,
+    9523,
+    10797
+   ]
+  },
+  "images": [
+   "machine-1-6_iv20_p1.png",
+   "machine-1-6_iv20_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief peak near 115 has grey counterparts, and the surrounding fluctuations stay within the usual spread."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The main spike and the smaller peaks that follow are comparable to spikes in the grey traces."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp rise and taper recur in the grey traces, and the slightly higher blue shoulder stays within the usual deviation range."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 115,
+      "end": 145
+     }
+    ],
+    "reason": "After the initial rise, blue stays elevated on a broad shoulder while the grey traces fall back sooner."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow burst near 115 is also present in the grey traces and returns promptly to the usual level."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief multi-peaked burst matches the grey burst in overall shape, with no unusual deviation from the near-zero baseline afterward."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 114
+     }
+    ],
+    "reason": "The burst itself recurs, but its leading edge has a sharp downward deviation relative to the grey traces at 113, followed by an immediate rebound."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The close-set blue spikes differ in timing from the grey spikes but stay within the usual variation of the burst."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short, flat-topped peak and rapid return to baseline have counterparts in the grey traces."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 118
+     }
+    ],
+    "reason": "The brief burst contains a sharp upward excursion at 116 that exceeds the usual grey-to-grey variation."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 82
+     },
+     {
+      "start": 121,
+      "end": 139
+     }
+    ],
+    "reason": "An isolated upward spike at 82 just exceeds the usual variation, and a later cluster of elevated peaks stays above the grey traces through about 139."
+   },
+   "24": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The dip and subsequent rebound peaks have grey counterparts and stay within the usual deviation range."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 139
+     }
+    ],
+    "reason": "The rebound forms a sustained cluster of peaks above the grey traces, with its largest departure at 132."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad rise, crest and steep return are closely matched by the grey traces."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The trough followed by a multi-peaked rebound recurs in the grey traces, with differences in depth and height within usual variation."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp V-shaped drop and recovery have grey counterparts, and the trough stays within the usual grey-to-grey deviation range."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1515,
+  "prompt_tokens": 7383,
+  "total_tokens": 8898,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 663,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

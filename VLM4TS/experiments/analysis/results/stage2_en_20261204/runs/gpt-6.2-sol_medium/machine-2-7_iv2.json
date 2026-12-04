@@ -1,0 +1,281 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 2,
+  "start": 5481,
+  "end": 5549,
+  "lo": 5381,
+  "step": 1,
+  "n": 268,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   19,
+   20,
+   21,
+   24,
+   25,
+   27,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    16902,
+    6821,
+    22660,
+    15460,
+    2506
+   ],
+   "1": [
+    6806,
+    2491,
+    14016,
+    15466,
+    3944
+   ],
+   "2": [
+    18333,
+    14017,
+    6807,
+    15465,
+    2492
+   ],
+   "3": [
+    18336,
+    6817,
+    14018,
+    15463,
+    16897
+   ],
+   "6": [
+    6820,
+    3958,
+    15472,
+    8272,
+    2910
+   ],
+   "19": [
+    6823,
+    15461,
+    18334,
+    16900,
+    12593
+   ],
+   "20": [
+    16901,
+    14020,
+    6823,
+    2501,
+    15460
+   ],
+   "21": [
+    16901,
+    6823,
+    15460,
+    14020,
+    12584
+   ],
+   "24": [
+    6824,
+    8256,
+    14019,
+    15459,
+    3943
+   ],
+   "25": [
+    15459,
+    2456,
+    6838,
+    3921,
+    12588
+   ],
+   "27": [
+    16901,
+    14020,
+    6823,
+    2501,
+    15460
+   ],
+   "29": [
+    5658,
+    5962,
+    3300,
+    6927,
+    4120
+   ],
+   "30": [
+    16901,
+    6823,
+    15460,
+    14020,
+    12584
+   ],
+   "31": [
+    16903,
+    3954,
+    18334,
+    6832,
+    15471
+   ],
+   "34": [
+    16901,
+    18341,
+    6824,
+    15463,
+    22666
+   ],
+   "35": [
+    16901,
+    18341,
+    6824,
+    15463,
+    22666
+   ]
+  },
+  "images": [
+   "machine-2-7_iv2_p1.png",
+   "machine-2-7_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 141
+     }
+    ],
+    "reason": "Blue breaks from the shared crest in three sharp upward bursts, with the tallest near indices 136–140."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 143
+     },
+     {
+      "start": 254,
+      "end": 261
+     }
+    ],
+    "reason": "Blue shows a cluster of upward spikes dominated by a sharp peak near 139, then a smaller isolated spike near 257."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 153
+     },
+     {
+      "start": 254,
+      "end": 263
+     }
+    ],
+    "reason": "A small upward bump precedes a tall spike with a gradual decay, and a second smaller bump appears near 257."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 213
+     },
+     {
+      "start": 254,
+      "end": 266
+     }
+    ],
+    "reason": "Blue lifts above the shared crest, surges into a sharp peak with a long decay past the flagged band, and shows a smaller late bump."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the recurring downward trend, and its late dips stay within the usual variation."
+   },
+   "19": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue has several upward bumps on the broad crest, but their deviations stay within the variation among the grey traces."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue tracks the same noisy rise, broad crest, and gradual decline as the grey traces."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The small upward bump near 138 stays within the usual variation of the shared broad crest."
+   },
+   "24": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the shared rise and decline, and the brief upward bump near 179 stays within the channel's usual variation."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's slightly higher early level and subsequent decline are both within the spread of the grey traces."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the grey traces through the noisy crest and gradual decline without a distinct departure."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The abrupt drops from the upper level recur in the grey traces, and their deviations do not exceed the reference maximum."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's small bump near 138 is within the normal variation of the shared rise, crest, and decline."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue runs somewhat higher early and lower around the crest, but those offsets and brief dips remain within usual variation."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue runs slightly high across the broad crest, but its bumps and subsequent decline remain within usual variation."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue shows the same broad rise and decline as the grey traces, with modest crest bumps within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1224,
+  "prompt_tokens": 7383,
+  "total_tokens": 8607,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 377,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

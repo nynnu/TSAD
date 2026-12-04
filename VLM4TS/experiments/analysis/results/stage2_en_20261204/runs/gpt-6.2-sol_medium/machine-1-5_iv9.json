@@ -1,0 +1,227 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 9,
+  "start": 16423,
+  "end": 16519,
+  "lo": 16323,
+  "step": 1,
+  "n": 296,
+  "candidates": [
+   0,
+   2,
+   6,
+   9,
+   10,
+   11,
+   12,
+   18,
+   23,
+   25,
+   29,
+   31
+  ],
+  "neighbours": {
+   "0": [
+    20419,
+    3282,
+    13505,
+    4732,
+    6167
+   ],
+   "2": [
+    149,
+    17685,
+    7507,
+    20227,
+    12052
+   ],
+   "6": [
+    13676,
+    6037,
+    4796,
+    9547,
+    8810
+   ],
+   "9": [
+    22083,
+    18663,
+    16923,
+    19203,
+    17763
+   ],
+   "10": [
+    18663,
+    22083,
+    19896,
+    16923,
+    13520
+   ],
+   "11": [
+    20643,
+    19203,
+    22083,
+    17763,
+    14883
+   ],
+   "12": [
+    22083,
+    14343,
+    19203,
+    17763,
+    7070
+   ],
+   "18": [
+    14873,
+    13423,
+    19178,
+    7668,
+    6218
+   ],
+   "23": [
+    14672,
+    10871,
+    21176,
+    12655,
+    10509
+   ],
+   "25": [
+    14672,
+    10871,
+    12655,
+    21176,
+    10509
+   ],
+   "29": [
+    23020,
+    14163,
+    17763,
+    19203,
+    20643
+   ],
+   "31": [
+    6984,
+    5556,
+    8417,
+    4316,
+    4014
+   ]
+  },
+  "images": [
+   "machine-1-5_iv9_p1.png",
+   "machine-1-5_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 119
+     }
+    ],
+    "reason": "A brief upward burst rises above the usual repeating pulses before returning to their normal height."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The fluctuations, including the peak near 156, stay within the variation shown by the grey traces."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 126
+     }
+    ],
+    "reason": "A brief dip is followed by a sharp upward spike that decays back into the grey traces."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same narrow spike near 184, and the blue spike is within their usual variation."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow spike near 184 also appears in the grey traces."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near 184 recurs in the grey traces, and the surrounding fluctuations remain within their usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same isolated spike near 184, including a taller example."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 119
+     }
+    ],
+    "reason": "A cluster of unusually tall upward peaks breaks from the usual oscillations and then quickly subsides."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 118
+     }
+    ],
+    "reason": "The blue spike near 115 is visibly taller than the nearby grey peaks and stays elevated over several ticks before dropping back."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 118
+     }
+    ],
+    "reason": "A sharp upward burst rises well above the nearby grey peaks for several ticks before returning to baseline."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and isolated spike match the grey traces exactly."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 295
+     }
+    ],
+    "reason": "Repeated upward oscillations exceed the grey traces throughout the window, with an especially tall spike near 116."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1555,
+  "prompt_tokens": 5492,
+  "total_tokens": 7047,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 931,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5489,
+   "cached_tokens": 0
+  }
+ }
+}

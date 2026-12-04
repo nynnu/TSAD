@@ -1,0 +1,136 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 14,
+  "start": 21393,
+  "end": 21443,
+  "lo": 21293,
+  "step": 1,
+  "n": 250,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   14,
+   15,
+   30
+  ],
+  "neighbours": {
+   "8": [
+    2720,
+    10309,
+    13454,
+    22263,
+    13155
+   ],
+   "9": [
+    15685,
+    21025,
+    20632,
+    21964,
+    18627
+   ],
+   "11": [
+    16159,
+    22263,
+    13454,
+    13155,
+    14814
+   ],
+   "12": [
+    13454,
+    2720,
+    20356,
+    10596,
+    6646
+   ],
+   "14": [
+    2720,
+    10309,
+    13454,
+    13155,
+    11968
+   ],
+   "15": [
+    13453,
+    9263,
+    16463,
+    19343,
+    973
+   ],
+   "30": [
+    19852,
+    9754,
+    21671,
+    14591,
+    20198
+   ]
+  },
+  "images": [
+   "machine-1-4_iv14_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near index 126 and the smaller recurring peaks stay within the grey traces' usual variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and isolated spikes match the grey traces within the allowed timing tolerance."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near index 126 stands out from the surrounding oscillations but remains within the variation seen among the grey traces."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated spikes near indices 109 and 126 do not exceed the grey traces' usual variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 126 and the smaller oscillations stay within the grey traces' usual variation."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 125,
+      "end": 127
+     }
+    ],
+    "reason": "A narrow upward spike near index 126 exceeds the grey traces' usual variation before the regular pulse pattern resumes."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace follows the grey traces' generally rising, irregular pattern, and its late dip stays within their usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 871,
+  "prompt_tokens": 3519,
+  "total_tokens": 4390,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 512,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3516,
+   "cached_tokens": 0
+  }
+ }
+}

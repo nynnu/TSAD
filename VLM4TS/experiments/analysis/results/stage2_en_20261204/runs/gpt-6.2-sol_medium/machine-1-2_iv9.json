@@ -1,0 +1,173 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 9,
+  "start": 20185,
+  "end": 20295,
+  "lo": 20085,
+  "step": 2,
+  "n": 155,
+  "candidates": [
+   5,
+   10,
+   11,
+   12,
+   14,
+   17,
+   22,
+   29,
+   31
+  ],
+  "neighbours": {
+   "5": [
+    15777,
+    12787,
+    7065,
+    17948,
+    22544
+   ],
+   "10": [
+    15779,
+    4500,
+    14284,
+    7048,
+    8330
+   ],
+   "11": [
+    15775,
+    4497,
+    5776,
+    14036,
+    12642
+   ],
+   "12": [
+    15776,
+    4497,
+    5774,
+    7048,
+    2927
+   ],
+   "14": [
+    7103,
+    15824,
+    15085,
+    18327,
+    19131
+   ],
+   "17": [
+    13815,
+    8550,
+    12944,
+    18145,
+    16895
+   ],
+   "22": [
+    19142,
+    22987,
+    22022,
+    20582,
+    20962
+   ],
+   "29": [
+    15775,
+    5505,
+    115,
+    1195,
+    1519
+   ],
+   "31": [
+    18327,
+    12578,
+    8058,
+    8778,
+    9508
+   ]
+  },
+  "images": [
+   "machine-1-2_iv9_p1.png",
+   "machine-1-2_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 75,
+      "end": 85
+     }
+    ],
+    "reason": "Blue makes a sharp V-shaped drop below the grey traces, then climbs back into their range."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's raised plateau and brief spikes have counterparts in the grey traces, and none of its deviations exceeds the grey-to-grey maximum."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show a high plateau followed by a sharp drop, and blue's differences in timing and height are within usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, flat-topped pulse recurs in the grey traces, and the smaller spikes stay within usual variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near 107 stands out, but the grey traces also spike there and the height difference stays within usual variation."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's isolated spike near 75 matches the grey traces exactly."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 55,
+      "end": 55
+     }
+    ],
+    "reason": "The brief upward spike at 55 exceeds the usual variation among the grey traces, while the smaller spike near 101 does not."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated spike at 75 reaches but does not exceed the largest deviation seen among the grey traces."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 47,
+      "end": 47
+     }
+    ],
+    "reason": "Blue adds an isolated spike at 47 that is absent from the grey traces, while the spike near 75 matches them."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 709,
+  "prompt_tokens": 4371,
+  "total_tokens": 5080,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 223,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4368,
+   "cached_tokens": 0
+  }
+ }
+}

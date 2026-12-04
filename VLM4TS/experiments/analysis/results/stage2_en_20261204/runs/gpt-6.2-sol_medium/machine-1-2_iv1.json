@@ -1,0 +1,306 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 1,
+  "start": 4579,
+  "end": 4711,
+  "lo": 4479,
+  "step": 2,
+  "n": 166,
+  "candidates": [
+   4,
+   5,
+   8,
+   10,
+   11,
+   12,
+   14,
+   15,
+   16,
+   17,
+   19,
+   23,
+   25,
+   31,
+   33
+  ],
+  "neighbours": {
+   "4": [
+    17074,
+    15087,
+    18415,
+    5304,
+    10971
+   ],
+   "5": [
+    3816,
+    9879,
+    14198,
+    8438,
+    22535
+   ],
+   "8": [
+    13169,
+    2743,
+    8701,
+    5624,
+    3993
+   ],
+   "10": [
+    15754,
+    20064,
+    14262,
+    7335,
+    8304
+   ],
+   "11": [
+    20067,
+    15758,
+    5769,
+    14024,
+    8310
+   ],
+   "12": [
+    15758,
+    20067,
+    5769,
+    7025,
+    2900
+   ],
+   "14": [
+    20096,
+    7114,
+    13990,
+    15096,
+    12942
+   ],
+   "15": [
+    19250,
+    17810,
+    18902,
+    8952,
+    23199
+   ],
+   "16": [
+    6181,
+    6743,
+    7649,
+    14122,
+    5839
+   ],
+   "17": [
+    8234,
+    1845,
+    12385,
+    17074,
+    18594
+   ],
+   "19": [
+    8809,
+    14508,
+    3179,
+    10429,
+    13248
+   ],
+   "23": [
+    14283,
+    11424,
+    3454,
+    15708,
+    20028
+   ],
+   "25": [
+    14283,
+    11424,
+    3454,
+    15708,
+    20028
+   ],
+   "31": [
+    3147,
+    7356,
+    8045,
+    8765,
+    9495
+   ],
+   "33": [
+    14283,
+    8765,
+    3147,
+    19868,
+    20638
+   ]
+  },
+  "images": [
+   "machine-1-2_iv1_p1.png",
+   "machine-1-2_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Several grey traces show a similar downward step near 75, and the blue trace’s brief bump and surrounding levels stay within usual variation."
+   },
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 57,
+      "end": 70
+     },
+     {
+      "start": 74,
+      "end": 93
+     }
+    ],
+    "reason": "A sharp upward spike gives way to a low shelf, followed by a separate burst of deep dips and rebounds that the grey traces do not show in the same sequence."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same narrow spike near 102, including a taller example, and the smaller peaks stay within usual variation."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 110
+     },
+     {
+      "start": 139,
+      "end": 141
+     }
+    ],
+    "reason": "The blue trace has a sharp spike and rebound near 102–108 and unusually tall isolated spikes near 42 and 140."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same high plateau and abrupt drop, and the surrounding spikes stay within usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also reach the high plateau and drop back sharply, and the blue trace’s adjoining spikes stay within usual variation."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 110
+     },
+     {
+      "start": 126,
+      "end": 128
+     }
+    ],
+    "reason": "The blue trace has a sharp spike and a secondary peak near 102 and 108, followed by an isolated spike near 127 that also exceeds the grey variation."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show a similar spike near 102, and neither the earlier burst nor the later isolated peaks exceed usual variation."
+   },
+   "16": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 77,
+      "end": 79
+     }
+    ],
+    "reason": "The main spike near 81 recurs in grey, but the smaller spike near 78 exceeds the usual variation."
+   },
+   "17": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 76
+     }
+    ],
+    "reason": "The blue trace jumps from a flat baseline into a narrow spike near 75 that is much taller than the nearby grey bumps."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 102
+     }
+    ],
+    "reason": "The grey traces match the earlier tall spike near 60 but not the isolated blue spike near 101."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 90
+     }
+    ],
+    "reason": "Two tall peaks near 76–77 and 82–83 dominate a short burst whose amplitude is not matched by the grey traces."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 90
+     }
+    ],
+    "reason": "The blue trace shows a short burst with two tall peaks near 76–77 and 82–83 that stand well above the grey traces."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 58,
+      "end": 60
+     },
+     {
+      "start": 74,
+      "end": 77
+     }
+    ],
+    "reason": "Two narrow pulses near 59 and 75–76 interrupt the flat blue baseline without matching pulses in the aligned grey traces."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 57,
+      "end": 59
+     },
+     {
+      "start": 73,
+      "end": 82
+     }
+    ],
+    "reason": "An isolated spike near 58 and a taller cluster near 74–80 rise sharply above the recurring low oscillations."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1988,
+  "prompt_tokens": 7115,
+  "total_tokens": 9103,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 978,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7112,
+   "cached_tokens": 0
+  }
+ }
+}

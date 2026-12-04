@@ -1,0 +1,224 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 11,
+  "start": 15231,
+  "end": 15287,
+  "lo": 15131,
+  "step": 1,
+  "n": 256,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "neighbours": {
+   "0": [
+    728,
+    19451,
+    7839,
+    3607,
+    5736
+   ],
+   "1": [
+    14551,
+    19448,
+    21613,
+    5537,
+    17044
+   ],
+   "2": [
+    19450,
+    729,
+    8697,
+    7341,
+    18620
+   ],
+   "3": [
+    19450,
+    8698,
+    729,
+    18620,
+    21615
+   ],
+   "5": [
+    18018,
+    728,
+    19453,
+    3601,
+    13691
+   ],
+   "8": [
+    19451,
+    730,
+    7839,
+    8451,
+    5735
+   ],
+   "9": [
+    8700,
+    739,
+    19460,
+    14602,
+    5162
+   ],
+   "10": [
+    16624,
+    22385,
+    7992,
+    2231,
+    12314
+   ],
+   "11": [
+    19451,
+    13695,
+    732,
+    14577,
+    21267
+   ],
+   "12": [
+    19451,
+    730,
+    7839,
+    8451,
+    5735
+   ],
+   "13": [
+    19452,
+    12251,
+    13688,
+    22180,
+    23356
+   ],
+   "14": [
+    19451,
+    7839,
+    729,
+    13695,
+    18014
+   ],
+   "15": [
+    730,
+    19451,
+    18010,
+    13687,
+    3609
+   ]
+  },
+  "images": [
+   "machine-1-7_iv11_p1.png",
+   "machine-1-7_iv11_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief cluster of jagged spikes recurs in the grey traces, and its deviations stay within usual variation."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short double-peaked rise and return to baseline are consistent with the grey traces."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp rise near index 120 and its taper match the shape and levels seen in the grey traces."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad peak and gradual decay follow the grey traces, and the slightly lower late baseline stays within usual variation."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The step down near index 130 and the subsequent slow rise recur in the grey traces, which span the blue trace's lower level."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short burst of high oscillations and abrupt return to baseline recur in the grey traces."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 115 and the smaller scattered spikes stay within the channel's usual deviation range."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 109,
+      "end": 125
+     },
+     {
+      "start": 177,
+      "end": 180
+     }
+    ],
+    "reason": "The spike cluster near index 115 and the isolated spike at 178 are the two clearest departures from the nearly flat grey traces, with smaller unmatched spikes elsewhere."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 116
+     }
+    ],
+    "reason": "The burst recurs in the grey traces, but its sharp blue peak at index 114 exceeds the usual deviation range before dropping back."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The abrupt rise into a high oscillating plateau and the sharp drop near index 124 recur in the grey traces."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The compact cluster of sharp peaks near indices 109–124 is consistent with the grey traces after allowing for small timing offsets."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief multi-peaked burst and later small spikes stay within the variation shown by the grey traces."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief burst of tall peaks and intervening dips recurs in the grey traces, and its deviations stay within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 900,
+  "prompt_tokens": 6262,
+  "total_tokens": 7162,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 204,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6259,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 8,
+  "start": 4709,
+  "end": 4816,
+  "lo": 4609,
+  "step": 2,
+  "n": 154,
+  "candidates": [
+   0,
+   4,
+   5,
+   8,
+   9,
+   10,
+   15,
+   16,
+   22,
+   24,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    80,
+    9299,
+    7968,
+    2989,
+    11823
+   ],
+   "4": [
+    5809,
+    333,
+    915,
+    1273,
+    0
+   ],
+   "5": [
+    2332,
+    2972,
+    7055,
+    17740,
+    1552
+   ],
+   "8": [
+    18119,
+    5339,
+    14135,
+    12889,
+    17328
+   ],
+   "9": [
+    110,
+    15664,
+    5735,
+    18979,
+    16580
+   ],
+   "10": [
+    9903,
+    110,
+    18979,
+    8976,
+    12559
+   ],
+   "15": [
+    6438,
+    5549,
+    18048,
+    9118,
+    16319
+   ],
+   "16": [
+    2785,
+    7450,
+    3130,
+    14317,
+    15843
+   ],
+   "22": [
+    20914,
+    16357,
+    6234,
+    17792,
+    12214
+   ],
+   "24": [
+    20681,
+    6279,
+    15158,
+    16352,
+    12268
+   ],
+   "30": [
+    16352,
+    17815,
+    20633,
+    3067,
+    1490
+   ],
+   "31": [
+    69,
+    10428,
+    20636,
+    16196,
+    1368
+   ],
+   "32": [
+    5984,
+    13031,
+    12608,
+    14889,
+    19421
+   ],
+   "33": [
+    14889,
+    12547,
+    7970,
+    19464,
+    7288
+   ],
+   "34": [
+    16369,
+    42,
+    15107,
+    9454,
+    6281
+   ],
+   "35": [
+    16369,
+    41,
+    15107,
+    9454,
+    6281
+   ]
+  },
+  "images": [
+   "machine-1-6_iv8_p1.png",
+   "machine-1-6_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief upward spike near 69 is comparable to sharp peaks in the grey traces and stays within the reference variation."
+   },
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 55,
+      "end": 92
+     },
+     {
+      "start": 94,
+      "end": 129
+     }
+    ],
+    "reason": "Blue makes two unusually deep drops with gradual recoveries, then makes a third, shallower drop and recovers past the flagged band."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The downward steps and gradual rebounds also occur in the grey traces, with differences in timing and level within the reference variation."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 69,
+      "end": 84
+     }
+    ],
+    "reason": "A sharp upward spike is followed by a short stretch of elevated oscillation with several peaks above the grey traces."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 69,
+      "end": 69
+     }
+    ],
+    "reason": "The narrow upward spike at 69 rises well above the grey spikes before blue immediately returns to baseline."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 95,
+      "end": 95
+     }
+    ],
+    "reason": "A narrow upward spike at 95 breaks the otherwise near-flat baseline without a comparable grey spike nearby."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 84
+     },
+     {
+      "start": 96,
+      "end": 96
+     }
+    ],
+    "reason": "The main departures are an upward jump into a short elevated stretch and a later isolated spike that rises well above the grey traces."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same narrow spike near 95, and blue stays within the reference variation."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 73,
+      "end": 84
+     }
+    ],
+    "reason": "Blue steps up into a sustained high plateau that the grey traces do not show, then drops back abruptly."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 73,
+      "end": 84
+     },
+     {
+      "start": 137,
+      "end": 153
+     }
+    ],
+    "reason": "Blue forms a high plateau absent from the grey traces and later settles into a sustained low stretch that lasts through the end of the window."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 73,
+      "end": 84
+     }
+    ],
+    "reason": "Blue rises into a sustained plateau above the grey traces and then drops abruptly, even though no single point exceeds the largest grey-to-grey deviation."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 73,
+      "end": 84
+     }
+    ],
+    "reason": "Blue steps up and stays elevated for several indices, while the grey traces do not show a comparable sustained plateau."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 19,
+      "end": 19
+     }
+    ],
+    "reason": "The narrow spike at 19 exceeds the grey spike variation, whereas the smaller spike at 50 stays within it."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 19,
+      "end": 19
+     },
+     {
+      "start": 50,
+      "end": 50
+     }
+    ],
+    "reason": "Two isolated upward spikes rise well above the nearby grey fluctuations, with blue returning to baseline immediately after each."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 84
+     }
+    ],
+    "reason": "A sharp upward spike falls into a short elevated plateau that has no matching shape in the grey traces."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 84
+     }
+    ],
+    "reason": "A sharp upward spike is followed by a raised plateau before blue drops back into the grey band."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1717,
+  "prompt_tokens": 7383,
+  "total_tokens": 9100,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 734,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

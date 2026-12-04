@@ -1,0 +1,294 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 7,
+  "start": 7887,
+  "end": 8027,
+  "lo": 7787,
+  "step": 2,
+  "n": 170,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   17,
+   23,
+   25
+  ],
+  "neighbours": {
+   "0": [
+    19399,
+    3557,
+    13637,
+    20730,
+    22130
+   ],
+   "1": [
+    678,
+    19400,
+    15078,
+    8648,
+    6970
+   ],
+   "2": [
+    678,
+    8404,
+    19400,
+    15079,
+    6977
+   ],
+   "3": [
+    8404,
+    678,
+    5688,
+    19400,
+    6976
+   ],
+   "4": [
+    23357,
+    7447,
+    23017,
+    18139,
+    18679
+   ],
+   "8": [
+    21565,
+    15493,
+    13635,
+    22130,
+    20192
+   ],
+   "9": [
+    17963,
+    685,
+    15083,
+    19401,
+    8641
+   ],
+   "10": [
+    4906,
+    12109,
+    9228,
+    16419,
+    22180
+   ],
+   "11": [
+    680,
+    17963,
+    15079,
+    19398,
+    13638
+   ],
+   "12": [
+    678,
+    19399,
+    15079,
+    17967,
+    8402
+   ],
+   "13": [
+    20749,
+    16430,
+    6337,
+    10669,
+    1743
+   ],
+   "14": [
+    19398,
+    15079,
+    678,
+    21564,
+    13637
+   ],
+   "15": [
+    20737,
+    6337,
+    17727,
+    16217,
+    5007
+   ],
+   "17": [
+    22957,
+    11547,
+    8169,
+    11,
+    983
+   ],
+   "23": [
+    7334,
+    9847,
+    10876,
+    6994,
+    9286
+   ],
+   "25": [
+    19307,
+    14985,
+    4906,
+    2027,
+    6347
+   ]
+  },
+  "images": [
+   "machine-1-7_iv7_p1.png",
+   "machine-1-7_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue peak near 80–90 is broader than some grey peaks, but the grey traces show comparable rises and falls in the same region."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 79,
+      "end": 89
+     }
+    ],
+    "reason": "Blue forms a cluster of sharp upward spikes that exceed the grey traces, then returns to baseline."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue rise and taper near index 80 recur in the grey traces, which include both smaller and larger peaks."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue shows a sharp rise followed by a gradual decay, a shape and amplitude also seen in the grey traces."
+   },
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 169
+     }
+    ],
+    "reason": "The downward steps recur in grey, but blue starts below every grey trace and stays below them through the end of the window."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue burst near 80–89 is broader than some grey bursts, but the grey traces show comparable clustered spikes and the deviations stay within their observed variation."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 79,
+      "end": 89
+     }
+    ],
+    "reason": "Blue jumps to a high, slightly uneven plateau while the grey traces show only shorter, lower peaks in that interval."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 79,
+      "end": 89
+     }
+    ],
+    "reason": "Blue rises abruptly into a sustained plateau near 80–88 while the grey traces remain close to baseline there."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 79,
+      "end": 89
+     }
+    ],
+    "reason": "Blue jumps to a high plateau and stays well above the shorter, lower grey peaks before dropping back."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The high rectangular pulse in blue also appears in the grey traces with small timing differences."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 79,
+      "end": 89
+     }
+    ],
+    "reason": "Blue forms a sustained, uneven hump near 80–88, whereas the grey traces show mainly isolated narrow spikes."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The jagged blue burst near 80–89 has counterparts in the grey traces, including peaks taller than the blue peaks."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 79,
+      "end": 89
+     }
+    ],
+    "reason": "Blue forms a broad hump near 80–89 that does not match the narrow recurring spikes in grey."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue is flat apart from isolated narrow pulses whose shape and height are consistent with the pulses seen in grey."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 80,
+      "end": 94
+     }
+    ],
+    "reason": "Blue drops into a deep, jagged trough well below the grey traces and then gradually rises back into their range."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 79,
+      "end": 89
+     }
+    ],
+    "reason": "Blue makes several sharp downward plunges and rebounds that are absent from the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1588,
+  "prompt_tokens": 7383,
+  "total_tokens": 8971,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 697,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

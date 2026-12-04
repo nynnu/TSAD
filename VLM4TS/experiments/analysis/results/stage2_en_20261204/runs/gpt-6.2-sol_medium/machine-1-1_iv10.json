@@ -1,0 +1,162 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 10,
+  "start": 18048,
+  "end": 18138,
+  "lo": 17948,
+  "step": 1,
+  "n": 290,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   22
+  ],
+  "neighbours": {
+   "0": [
+    16841,
+    15725,
+    20663,
+    19245,
+    13561
+   ],
+   "8": [
+    27431,
+    16841,
+    24557,
+    25991,
+    20663
+   ],
+   "9": [
+    16785,
+    19248,
+    7452,
+    26024,
+    16109
+   ],
+   "11": [
+    8298,
+    10929,
+    27117,
+    24257,
+    13558
+   ],
+   "12": [
+    24557,
+    25991,
+    27431,
+    19245,
+    17073
+   ],
+   "13": [
+    27431,
+    24557,
+    16841,
+    25991,
+    20663
+   ],
+   "14": [
+    27431,
+    26605,
+    4443,
+    3709,
+    22878
+   ],
+   "22": [
+    7394,
+    11696,
+    15702,
+    19209,
+    24516
+   ]
+  },
+  "images": [
+   "machine-1-1_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show a low stretch followed by a rise to a high plateau, and the sharper blue step near 124 stays within usual variation."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near 123 recurs in the grey traces, and the smaller later spikes stay within usual variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show isolated spikes from a near-zero baseline, including a tall spike near 185, and the blue deviations stay within usual variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 150,
+      "end": 166
+     },
+     {
+      "start": 178,
+      "end": 207
+     }
+    ],
+    "reason": "Two bursts of upward spikes rise above the usual grey variation, with peaks near 151, 154, and 185 and smaller spikes continuing past 189."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 149,
+      "end": 166
+     },
+     {
+      "start": 178,
+      "end": 207
+     }
+    ],
+    "reason": "Two bursts of upward spikes stand out from the grey traces, peaking near 151 and 185, with the second burst tapering off past 189."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near 123 recurs in the grey traces, and the smaller fluctuations that follow stay within usual variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show a sharp spike near 123 and intermittent later spikes, and none of the blue excursions exceeds usual variation."
+   },
+   "22": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace follows the same uneven decline as the grey traces and remains within usual variation at the end."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 731,
+  "prompt_tokens": 3972,
+  "total_tokens": 4703,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 233,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3969,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 10,
+  "start": 20288,
+  "end": 20357,
+  "lo": 20188,
+  "step": 1,
+  "n": 269,
+  "candidates": [
+   1,
+   2,
+   13,
+   16,
+   17,
+   22,
+   23,
+   24,
+   25
+  ],
+  "neighbours": {
+   "1": [
+    21565,
+    20597,
+    22561,
+    22831,
+    20934
+   ],
+   "2": [
+    21558,
+    20601,
+    22830,
+    22560,
+    20941
+   ],
+   "13": [
+    23386,
+    19890,
+    2668,
+    3014,
+    23026
+   ],
+   "16": [
+    21007,
+    13142,
+    15599,
+    21794,
+    3804
+   ],
+   "17": [
+    13142,
+    21007,
+    21794,
+    17489,
+    8174
+   ],
+   "22": [
+    20824,
+    19853,
+    23077,
+    22454,
+    4417
+   ],
+   "23": [
+    20668,
+    22626,
+    20937,
+    23228,
+    19919
+   ],
+   "24": [
+    15509,
+    14576,
+    20838,
+    8846,
+    10742
+   ],
+   "25": [
+    20668,
+    22626,
+    20937,
+    23229,
+    19919
+   ]
+  },
+  "images": [
+   "machine-3-5_iv10_p1.png",
+   "machine-3-5_iv10_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace has sharp dips and rebounds, but the grey traces show comparable dips and the deviations stay within usual variation."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad blue troughs, including the one near index 153, resemble troughs in the grey traces."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue spikes around indices 104–107 are prominent, but the grey traces also show sharp spikes and the deviations stay within usual variation."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow blue spike cluster around indices 115–120 stays within the grey traces’ usual variation after allowing for timing offsets."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp blue spike near index 119 stays within the grey traces’ usual spike variation after allowing for timing offsets."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 103,
+      "end": 113
+     },
+     {
+      "start": 144,
+      "end": 156
+     }
+    ],
+    "reason": "Two bursts of upward spikes rise well above the grey traces and repeatedly exceed the usual deviation."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 146,
+      "end": 230
+     }
+    ],
+    "reason": "A sharp drop near index 153 leads into a sustained low plateau below the grey traces until the blue trace steps back up near index 230."
+   },
+   "24": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated blue pulses have the recurring narrow pulse shape, and their deviations tie rather than exceed the grey-to-grey maximum."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 146,
+      "end": 230
+     }
+    ],
+    "reason": "A deep drop around indices 152–154 is followed by a lower plateau that persists below the grey traces until the step up near index 230."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 992,
+  "prompt_tokens": 4556,
+  "total_tokens": 5548,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 462,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4553,
+   "cached_tokens": 0
+  }
+ }
+}

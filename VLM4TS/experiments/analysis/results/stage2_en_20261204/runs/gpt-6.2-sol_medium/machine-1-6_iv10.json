@@ -1,0 +1,141 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 10,
+  "start": 5691,
+  "end": 5721,
+  "lo": 5591,
+  "step": 1,
+  "n": 230,
+  "candidates": [
+   0,
+   8,
+   9,
+   10,
+   11,
+   12,
+   29
+  ],
+  "neighbours": {
+   "0": [
+    7510,
+    11350,
+    13212,
+    16081,
+    14620
+   ],
+   "8": [
+    4629,
+    16600,
+    17289,
+    12943,
+    15280
+   ],
+   "9": [
+    130,
+    15684,
+    18999,
+    4629,
+    16600
+   ],
+   "10": [
+    9923,
+    130,
+    18999,
+    12579,
+    8996
+   ],
+   "11": [
+    18173,
+    15460,
+    17476,
+    15154,
+    6174
+   ],
+   "12": [
+    9655,
+    16600,
+    17289,
+    12943,
+    10420
+   ],
+   "29": [
+    6070,
+    16150,
+    10390,
+    19992,
+    8960
+   ]
+  },
+  "images": [
+   "machine-1-6_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show a comparable narrow spike near index 118, and the later rise stays within usual variation."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 116,
+      "end": 120
+     }
+    ],
+    "reason": "A narrow upward spike peaks at index 118 above the usual grey variation, then quickly returns to baseline."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near index 118 recurs in the grey traces, and its lower peak is within usual variation."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same narrow spike near index 118 against an otherwise flat baseline."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief spike and dip around indices 117–118 stay within the variation seen among the grey traces."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 116,
+      "end": 120
+     }
+    ],
+    "reason": "A sharp upward spike at index 118 rises well beyond the usual grey variation before returning to baseline."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show a similar elevated, oscillating stretch around indices 102–127, and the blue peak stays within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 528,
+  "prompt_tokens": 3704,
+  "total_tokens": 4232,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 155,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3701,
+   "cached_tokens": 0
+  }
+ }
+}

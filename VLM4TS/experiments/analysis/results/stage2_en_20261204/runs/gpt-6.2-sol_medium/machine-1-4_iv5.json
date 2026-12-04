@@ -1,0 +1,299 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 5,
+  "start": 13275,
+  "end": 13398,
+  "lo": 13175,
+  "step": 2,
+  "n": 162,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   11,
+   14,
+   15,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   27,
+   29,
+   30
+  ],
+  "neighbours": {
+   "0": [
+    16059,
+    18932,
+    4529,
+    5946,
+    6987
+   ],
+   "1": [
+    16060,
+    18932,
+    1666,
+    6994,
+    5951
+   ],
+   "2": [
+    16060,
+    18932,
+    6993,
+    1666,
+    4539
+   ],
+   "3": [
+    16061,
+    6988,
+    18932,
+    4538,
+    5953
+   ],
+   "11": [
+    21313,
+    2375,
+    18485,
+    1715,
+    14065
+   ],
+   "14": [
+    10329,
+    2740,
+    21313,
+    4385,
+    6275
+   ],
+   "15": [
+    20535,
+    5995,
+    4965,
+    22245,
+    9655
+   ],
+   "18": [
+    16059,
+    4535,
+    7415,
+    5975,
+    3095
+   ],
+   "19": [
+    16059,
+    1665,
+    18932,
+    8851,
+    4535
+   ],
+   "20": [
+    16059,
+    7415,
+    17510,
+    14616,
+    5975
+   ],
+   "21": [
+    16059,
+    17510,
+    7415,
+    14616,
+    5948
+   ],
+   "22": [
+    16059,
+    7415,
+    14616,
+    17495,
+    21784
+   ],
+   "24": [
+    16059,
+    7415,
+    17495,
+    14616,
+    11239
+   ],
+   "27": [
+    16059,
+    7415,
+    17496,
+    14616,
+    5948
+   ],
+   "29": [
+    13605,
+    14840,
+    11749,
+    9889,
+    15188
+   ],
+   "30": [
+    16059,
+    7415,
+    17496,
+    14616,
+    21783
+   ]
+  },
+  "images": [
+   "machine-1-4_iv5_p1.png",
+   "machine-1-4_iv5_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 91,
+      "end": 98
+     }
+    ],
+    "reason": "Blue rises to a sharp peak above the grey peaks, then drops back to its prior level."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The cluster of narrow peaks near indices 93–98 has a counterpart in the grey traces and stays within usual variation."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peak and subsequent decline near indices 93–100 are also seen in the grey traces."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The rise to a peak near index 98 and the gradual decline stay within the grey traces' usual variation."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike at index 53 is large relative to the baseline but does not exceed the variation among grey spikes."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's small recurring spikes stay within the grey variation, and the tall spike near index 53 is grey, not blue."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 53,
+      "end": 53
+     }
+    ],
+    "reason": "Blue has a tall isolated spike at index 53 without a matching grey spike within the alignment tolerance, though a similar grey spike appears earlier."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 91,
+      "end": 98
+     }
+    ],
+    "reason": "Blue climbs above the grey traces to a short high peak before dropping sharply back."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 92,
+      "end": 98
+     }
+    ],
+    "reason": "Blue rises to a brief peak higher than the grey peaks and then drops abruptly."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 91,
+      "end": 98
+     }
+    ],
+    "reason": "Blue makes a steep upward excursion above the grey traces, followed by a sharp return."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 91,
+      "end": 98
+     }
+    ],
+    "reason": "Blue rises sharply to a short peak above the grey traces and then falls back."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 92,
+      "end": 98
+     }
+    ],
+    "reason": "Blue forms a distinct upward peak above the grey traces before returning to their range."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 91,
+      "end": 98
+     }
+    ],
+    "reason": "Blue ramps up to a brief peak above the grey traces and then drops sharply."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 91,
+      "end": 98
+     }
+    ],
+    "reason": "Blue rises to a short peak well above the grey traces before dropping back abruptly."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Both narrow pulses have nearby grey counterparts, and the small timing differences stay within usual variation."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 91,
+      "end": 98
+     }
+    ],
+    "reason": "Blue climbs to a brief peak above the grey traces, then drops quickly back to their range."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1442,
+  "prompt_tokens": 7383,
+  "total_tokens": 8825,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 591,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

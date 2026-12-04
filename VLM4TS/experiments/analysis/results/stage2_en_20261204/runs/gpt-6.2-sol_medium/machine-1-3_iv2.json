@@ -1,0 +1,167 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 2,
+  "start": 1235,
+  "end": 1286,
+  "lo": 1135,
+  "step": 1,
+  "n": 251,
+  "candidates": [
+   6,
+   8,
+   11,
+   12,
+   13,
+   14,
+   15,
+   29,
+   35
+  ],
+  "neighbours": {
+   "6": [
+    1435,
+    150,
+    1709,
+    401,
+    16674
+   ],
+   "8": [
+    12317,
+    11807,
+    7029,
+    19781,
+    13309
+   ],
+   "11": [
+    23093,
+    12317,
+    13039,
+    21242,
+    19782
+   ],
+   "12": [
+    12317,
+    23093,
+    21233,
+    19771,
+    7040
+   ],
+   "13": [
+    3125,
+    2605,
+    20364,
+    9894,
+    4105
+   ],
+   "14": [
+    12317,
+    19782,
+    21242,
+    7040,
+    11818
+   ],
+   "15": [
+    12317,
+    1535,
+    2605,
+    7614,
+    6084
+   ],
+   "29": [
+    2545,
+    0,
+    709,
+    278,
+    1777
+   ],
+   "35": [
+    11222,
+    7411,
+    21759,
+    14625,
+    10167
+   ]
+  },
+  "images": [
+   "machine-1-3_iv2_p1.png",
+   "machine-1-3_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp drop near 110 and the lower level that follows are also present in the grey traces."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall spikes near 121 and 130–132 overlap recurring grey spikes, and the rest of the trace stays near the same baseline."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue spikes differ in height and timing from some grey spikes, but their deviations stay within the range seen among the grey traces."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief spikes interrupt an otherwise flat baseline, but their deviations do not exceed those of the grey spikes."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace follows the recurring grey spike pattern without an unusual spike height or baseline shift."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 123
+     },
+     {
+      "start": 129,
+      "end": 133
+     }
+    ],
+    "reason": "The upward spike near 121 and the larger spike cluster near 130–132 exceed the variation seen among the grey traces before returning to baseline."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief tall spikes stand out from the smaller periodic pulses, but comparable tall spikes occur in the grey traces."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The upward shifts into flat plateaus resemble the grey step patterns, and the sustained offset remains within the grey-to-grey variation."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace follows the same gradual rise as the grey traces, with short dips that stay within their usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1381,
+  "prompt_tokens": 4556,
+  "total_tokens": 5937,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 886,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4553,
+   "cached_tokens": 0
+  }
+ }
+}

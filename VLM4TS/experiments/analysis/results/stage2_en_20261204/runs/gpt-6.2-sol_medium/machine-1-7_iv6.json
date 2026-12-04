@@ -1,0 +1,239 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 6,
+  "start": 7317,
+  "end": 7583,
+  "lo": 7184,
+  "step": 2,
+  "n": 266,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   8,
+   11,
+   12,
+   13,
+   16,
+   17
+  ],
+  "neighbours": {
+   "0": [
+    18715,
+    14412,
+    23084,
+    8621,
+    15834
+   ],
+   "1": [
+    4187,
+    12947,
+    20075,
+    17324,
+    15700
+   ],
+   "2": [
+    12947,
+    4187,
+    14396,
+    18785,
+    20075
+   ],
+   "3": [
+    12948,
+    4187,
+    15809,
+    14397,
+    18785
+   ],
+   "4": [
+    23018,
+    17975,
+    21384,
+    18792,
+    19378
+   ],
+   "8": [
+    5875,
+    8621,
+    38,
+    18715,
+    22702
+   ],
+   "11": [
+    5492,
+    22751,
+    2957,
+    4089,
+    17016
+   ],
+   "12": [
+    38,
+    5875,
+    18715,
+    8621,
+    4262
+   ],
+   "13": [
+    15831,
+    14405,
+    5696,
+    10088,
+    17283
+   ],
+   "16": [
+    17967,
+    23142,
+    8709,
+    12615,
+    15814
+   ],
+   "17": [
+    11492,
+    105,
+    1125,
+    2211,
+    2786
+   ]
+  },
+  "images": [
+   "machine-1-7_iv6_p1.png",
+   "machine-1-7_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace has several brief upward spikes, but even its largest departures stay within the grey traces’ usual variation."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 39,
+      "end": 42
+     },
+     {
+      "start": 83,
+      "end": 139
+     }
+    ],
+    "reason": "Blue has a sharp spike near 40 and two separated spikes near 84 and 137 that exceed the grey traces’ usual variation."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 136,
+      "end": 140
+     }
+    ],
+    "reason": "The upward spike at 137–138 is taller than the corresponding grey peaks, while the other blue peaks stay within usual variation."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 136,
+      "end": 144
+     }
+    ],
+    "reason": "Blue rises into a substantially taller peak near 138 than the grey traces and stays elevated through the first part of the decay."
+   },
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same staircase decline, and the differences in step timing and level stay within usual variation."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 11,
+      "end": 140
+     },
+     {
+      "start": 202,
+      "end": 245
+     }
+    ],
+    "reason": "Blue has separated tall spikes near 12, 97, and 138, followed by another burst after 199, with peaks beyond the grey traces’ usual variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 11,
+      "end": 104
+     },
+     {
+      "start": 202,
+      "end": 226
+     }
+    ],
+    "reason": "Blue has isolated spikes near 12 and 97 and a later burst near 203–225, with the peaks near 12, 97, and 204 exceeding usual grey variation."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 11,
+      "end": 140
+     },
+     {
+      "start": 202,
+      "end": 245
+     }
+    ],
+    "reason": "Blue shows several unusually tall, narrow spikes separated by quiet stretches, including a cluster from about 203 to 243 after the flagged interval."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 11,
+      "end": 140
+     },
+     {
+      "start": 187,
+      "end": 245
+     }
+    ],
+    "reason": "Blue repeatedly produces narrow upward spikes much taller than the grey traces, with a later series beginning near 188 and continuing past 199."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief pulses on an otherwise flat baseline do not depart from the grey traces more than the grey traces depart from one another."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The three narrow pulses on the flat baseline reach but do not exceed the largest pulse deviation seen among the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1540,
+  "prompt_tokens": 5409,
+  "total_tokens": 6949,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 800,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5406,
+   "cached_tokens": 0
+  }
+ }
+}

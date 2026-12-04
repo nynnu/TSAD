@@ -1,0 +1,323 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 13,
+  "start": 20013,
+  "end": 20118,
+  "lo": 19913,
+  "step": 2,
+  "n": 153,
+  "candidates": [
+   1,
+   2,
+   3,
+   18,
+   19,
+   20,
+   21,
+   24,
+   27,
+   28,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "neighbours": {
+   "1": [
+    15109,
+    18360,
+    16224,
+    12403,
+    13693
+   ],
+   "2": [
+    18360,
+    15109,
+    16225,
+    12395,
+    13689
+   ],
+   "3": [
+    18362,
+    15109,
+    16226,
+    12391,
+    13693
+   ],
+   "18": [
+    15109,
+    18356,
+    13819,
+    12400,
+    16224
+   ],
+   "19": [
+    18363,
+    15109,
+    16225,
+    12395,
+    13702
+   ],
+   "20": [
+    15110,
+    18356,
+    16223,
+    12399,
+    13696
+   ],
+   "21": [
+    15110,
+    18356,
+    16224,
+    12399,
+    13696
+   ],
+   "24": [
+    15110,
+    18356,
+    16223,
+    13685,
+    12399
+   ],
+   "27": [
+    15110,
+    18356,
+    16224,
+    12399,
+    13696
+   ],
+   "28": [
+    25033,
+    16118,
+    22163,
+    15015,
+    13702
+   ],
+   "30": [
+    15110,
+    18356,
+    16224,
+    12399,
+    13695
+   ],
+   "31": [
+    16219,
+    18356,
+    15110,
+    13684,
+    22301
+   ],
+   "32": [
+    25033,
+    6676,
+    23811,
+    14418,
+    21070
+   ],
+   "33": [
+    13702,
+    25033,
+    23668,
+    9514,
+    21682
+   ],
+   "34": [
+    12399,
+    18356,
+    16220,
+    15110,
+    13695
+   ],
+   "35": [
+    12399,
+    18356,
+    16220,
+    15110,
+    13695
+   ]
+  },
+  "images": [
+   "machine-1-1_iv13_p1.png",
+   "machine-1-1_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 84
+     }
+    ],
+    "reason": "Blue sustains a higher, jagged level with repeated peaks, whereas grey shows isolated peaks but no comparably long elevated stretch."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 90
+     }
+    ],
+    "reason": "Blue rises to a sustained high plateau that grey does not reproduce, then drops back into the grey band."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 97
+     }
+    ],
+    "reason": "Blue climbs into a broad, rounded plateau and stays above the grey traces well into its descent."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 86
+     }
+    ],
+    "reason": "Blue forms an elevated, uneven hump with repeated peaks, unlike the isolated spikes in grey."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 88
+     }
+    ],
+    "reason": "Blue ramps into a sustained high level with repeated peaks before dropping back into the grey band."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 86
+     }
+    ],
+    "reason": "Three sharp peaks rise from an elevated blue level that none of the grey traces sustains."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 86
+     }
+    ],
+    "reason": "Blue holds an elevated level with three prominent peaks, a pattern not reproduced by the grey traces."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 86
+     }
+    ],
+    "reason": "Blue forms a sustained raised band with three sharp peaks, whereas the grey traces show only isolated peaks of comparable height."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 86
+     }
+    ],
+    "reason": "Blue stays elevated through three peaks before dropping back, while grey does not sustain the same raised level."
+   },
+   "28": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief blue spikes interrupt an otherwise flat baseline, but grey also shows sharp spikes and the deviations stay within usual variation."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 86
+     }
+    ],
+    "reason": "Blue shows a sustained upward level shift with three pronounced peaks not reproduced as a sequence in grey."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 53,
+      "end": 86
+     }
+    ],
+    "reason": "Blue develops a raised, jagged stretch with three prominent peaks, whereas comparable grey peaks are isolated."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 62
+     },
+     {
+      "start": 71,
+      "end": 71
+     }
+    ],
+    "reason": "Two narrow upward spikes exceed the usual grey variation, with the taller spike at index 71."
+   },
+   "33": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's narrow spikes on a flat baseline are consistent with the spike shape seen in grey and remain within usual variation."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 86
+     }
+    ],
+    "reason": "Blue rises into a broad elevated plateau that grey does not sustain, then drops back toward the grey traces."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 50,
+      "end": 86
+     }
+    ],
+    "reason": "Blue rises into a broad elevated plateau that grey does not sustain, then drops back toward the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1427,
+  "prompt_tokens": 7383,
+  "total_tokens": 8810,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 508,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

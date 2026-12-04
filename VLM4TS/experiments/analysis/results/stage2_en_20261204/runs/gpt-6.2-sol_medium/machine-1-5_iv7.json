@@ -1,0 +1,288 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 7,
+  "start": 14346,
+  "end": 14579,
+  "lo": 14230,
+  "step": 2,
+  "n": 233,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   9,
+   10,
+   18,
+   22,
+   23,
+   24,
+   25,
+   29,
+   32,
+   33
+  ],
+  "neighbours": {
+   "0": [
+    12479,
+    21000,
+    10333,
+    21781,
+    15656
+   ],
+   "1": [
+    12478,
+    21000,
+    10333,
+    21781,
+    3881
+   ],
+   "2": [
+    12478,
+    21000,
+    10333,
+    15354,
+    8247
+   ],
+   "3": [
+    12478,
+    21000,
+    10333,
+    2404,
+    15355
+   ],
+   "5": [
+    14773,
+    21001,
+    11722,
+    15238,
+    20533
+   ],
+   "6": [
+    12478,
+    21000,
+    10333,
+    21828,
+    16766
+   ],
+   "9": [
+    20530,
+    17650,
+    19090,
+    16210,
+    21970
+   ],
+   "10": [
+    20753,
+    17650,
+    19090,
+    19783,
+    16210
+   ],
+   "18": [
+    8470,
+    22875,
+    12785,
+    4145,
+    2695
+   ],
+   "22": [
+    8470,
+    22870,
+    4145,
+    5580,
+    15670
+   ],
+   "23": [
+    12478,
+    7033,
+    2713,
+    4153,
+    5593
+   ],
+   "24": [
+    8470,
+    7025,
+    4145,
+    22875,
+    12785
+   ],
+   "25": [
+    12478,
+    16146,
+    7033,
+    2713,
+    8473
+   ],
+   "29": [
+    19042,
+    21430,
+    16390,
+    19762,
+    20710
+   ],
+   "32": [
+    11920,
+    13060,
+    4510,
+    5050,
+    5980
+   ],
+   "33": [
+    11140,
+    1690,
+    17350,
+    21070,
+    22570
+   ]
+  },
+  "images": [
+   "machine-1-5_iv7_p1.png",
+   "machine-1-5_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near index 146 also appears in the grey traces, and the brief differences around it stay within their usual variation."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike and quick return to baseline near index 146 match the shape of the grey spikes."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue spike is shorter than some grey spikes, but it has the same rise and decay and stays within the usual variation."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace repeats the grey traces' sharp rise and long decay, with a lower peak that remains within their usual variation."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The gradual rise, abrupt drop near index 147, and slower recovery also appear in the grey traces."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near index 146 is large relative to the local baseline, but its deviation does not exceed the largest spike deviation among the grey traces."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 147,
+      "end": 149
+     }
+    ],
+    "reason": "A narrow upward spike at index 148 breaks from the near-flat grey traces and immediately returns to baseline."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 147,
+      "end": 149
+     }
+    ],
+    "reason": "The blue trace makes an isolated upward spike at index 148 that is much larger than any nearby grey fluctuation."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 144,
+      "end": 146
+     }
+    ],
+    "reason": "A sharp upward spike at index 145 rises far above the grey oscillations before the blue trace returns to its usual pattern."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 146,
+      "end": 148
+     }
+    ],
+    "reason": "The blue trace drops abruptly below the grey oscillations at index 146 and then rebounds."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The steep upward spike near indices 145–147 has a counterpart in the grey traces and stays within their usual variation."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 145,
+      "end": 147
+     }
+    ],
+    "reason": "A narrow downward spike at index 146 falls well below the grey oscillations before the blue trace rejoins them."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief upward spike near indices 145–147 repeats the shape of the grey spike without exceeding the usual variation."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The pulse near index 138 has the same shape and height as the recurring narrow pulse, and its deviation matches the grey-to-grey maximum."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 127,
+      "end": 129
+     },
+     {
+      "start": 137,
+      "end": 139
+     }
+    ],
+    "reason": "The blue trace adds two taller spikes near indices 128 and 138 that are absent from the regular grey pulse pattern."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 137,
+      "end": 139
+     }
+    ],
+    "reason": "The spike near index 138 rises well above the recurring grey peaks before the blue trace returns to its usual oscillations."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1731,
+  "prompt_tokens": 7383,
+  "total_tokens": 9114,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 832,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

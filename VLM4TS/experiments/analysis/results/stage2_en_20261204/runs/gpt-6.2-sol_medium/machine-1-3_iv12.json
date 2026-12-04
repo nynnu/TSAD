@@ -1,0 +1,136 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 12,
+  "start": 19880,
+  "end": 19924,
+  "lo": 19780,
+  "step": 1,
+  "n": 244,
+  "candidates": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15
+  ],
+  "neighbours": {
+   "8": [
+    21240,
+    7038,
+    13499,
+    11816,
+    2971
+   ],
+   "9": [
+    14722,
+    15877,
+    15597,
+    21935,
+    16326
+   ],
+   "10": [
+    21136,
+    14503,
+    14208,
+    22386,
+    21392
+   ],
+   "11": [
+    21240,
+    13499,
+    11816,
+    7038,
+    17586
+   ],
+   "12": [
+    7038,
+    13499,
+    11816,
+    21240,
+    2971
+   ],
+   "14": [
+    21240,
+    11816,
+    7038,
+    13499,
+    13048
+   ],
+   "15": [
+    21240,
+    2971,
+    4471,
+    10240,
+    18720
+   ]
+  },
+  "images": [
+   "machine-1-3_iv12_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 123 is also present in the grey references, and the rest of the trace stays within usual variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated spike near index 81 has a grey counterpart, and the trace stays flat through the flagged interval."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief spike near index 81 and the otherwise flat trace match the grey references."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near index 123 matches the reference pattern, and the smaller oscillations before and after it stay within usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 123 recurs in the grey references, with no unusual shift in the surrounding flat baseline."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The spike near index 123 has a grey counterpart, and its deviation is well within the reference variation."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 124
+     }
+    ],
+    "reason": "The blue trace shows an extra tall, narrow spike at index 123 that interrupts the regular pattern of smaller pulses without a comparable grey spike there."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 530,
+  "prompt_tokens": 3334,
+  "total_tokens": 3864,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 146,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3331,
+   "cached_tokens": 0
+  }
+ }
+}

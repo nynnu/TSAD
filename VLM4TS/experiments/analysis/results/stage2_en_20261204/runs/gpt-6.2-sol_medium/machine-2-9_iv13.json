@@ -1,0 +1,177 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 13,
+  "start": 19714,
+  "end": 19926,
+  "lo": 19608,
+  "step": 2,
+  "n": 212,
+  "candidates": [
+   9,
+   10,
+   14,
+   15,
+   24,
+   29,
+   31,
+   32,
+   33
+  ],
+  "neighbours": {
+   "9": [
+    8833,
+    18487,
+    22253,
+    9352,
+    11757
+   ],
+   "10": [
+    7937,
+    5957,
+    7217,
+    9497,
+    5237
+   ],
+   "14": [
+    12894,
+    11630,
+    46,
+    4229,
+    1482
+   ],
+   "15": [
+    7937,
+    5957,
+    7217,
+    9497,
+    5237
+   ],
+   "24": [
+    1419,
+    4142,
+    5192,
+    5672,
+    6122
+   ],
+   "29": [
+    3481,
+    6212,
+    20661,
+    2221,
+    15844
+   ],
+   "31": [
+    26233,
+    18050,
+    21982,
+    26900,
+    23367
+   ],
+   "32": [
+    25266,
+    17120,
+    13776,
+    2760,
+    7122
+   ],
+   "33": [
+    25266,
+    8691,
+    23507,
+    16813,
+    7396
+   ]
+  },
+  "images": [
+   "machine-2-9_iv13_p1.png",
+   "machine-2-9_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The mostly flat trace and brief spikes match the references under the allowed timing offsets."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace has the same irregular spike pattern as the grey traces, and even its largest deviation is within reference variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short peaks and dips in blue resemble the grey fluctuations and stay within reference variation."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue spikes recur in the grey traces, and none exceeds the largest reference deviation."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 83
+     },
+     {
+      "start": 111,
+      "end": 113
+     }
+    ],
+    "reason": "The blue trace shows a burst of four sharp spikes followed by an isolated spike near 112, while the grey traces stay flat at those times."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and single late spike match the grey references."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad rise and subsequent drop toward zero recur in the grey traces, with differences within reference variation."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 62
+     }
+    ],
+    "reason": "The narrow blue spike near 61 rises much higher than the visible grey pulses before immediately returning to baseline."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 62
+     }
+    ],
+    "reason": "A sharp blue spike near 61 exceeds the largest reference deviation and quickly returns to the usual small fluctuations."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 837,
+  "prompt_tokens": 4186,
+  "total_tokens": 5023,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 353,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4183,
+   "cached_tokens": 0
+  }
+ }
+}

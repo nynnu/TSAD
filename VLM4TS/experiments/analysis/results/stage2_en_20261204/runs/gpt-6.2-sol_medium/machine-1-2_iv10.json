@@ -1,0 +1,134 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 10,
+  "start": 22255,
+  "end": 22336,
+  "lo": 22155,
+  "step": 1,
+  "n": 281,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   14
+  ],
+  "neighbours": {
+   "0": [
+    557,
+    1999,
+    14071,
+    15482,
+    11939
+   ],
+   "1": [
+    14071,
+    15470,
+    557,
+    10639,
+    2004
+   ],
+   "2": [
+    15471,
+    14072,
+    557,
+    10637,
+    2009
+   ],
+   "3": [
+    15467,
+    14069,
+    558,
+    2009,
+    22934
+   ],
+   "14": [
+    15189,
+    13534,
+    15485,
+    1996,
+    997
+   ]
+  },
+  "images": [
+   "machine-1-2_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 170
+     }
+    ],
+    "reason": "Blue jumps to a nearly flat high plateau and then drops abruptly, while the grey traces show humps and spikes but no sustained plateau at that level."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 174
+     }
+    ],
+    "reason": "Blue rises to a sustained, jagged high plateau before dropping back, whereas the grey traces show shorter peaks at lower levels."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 180
+     }
+    ],
+    "reason": "Blue climbs steeply to a broad plateau well above the grey traces, then falls back into their range."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 185
+     }
+    ],
+    "reason": "Blue makes a smooth, rounded rise to a peak far above the grey traces, then falls back into their range shortly after index 180."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 130
+     },
+     {
+      "start": 153,
+      "end": 168
+     }
+    ],
+    "reason": "Blue shows a dense early burst of sharp spikes and a shorter later burst with a tall peak near index 166, unlike the mostly isolated spikes in the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 842,
+  "prompt_tokens": 2851,
+  "total_tokens": 3693,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 489,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2848,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 1,
+  "start": 2121,
+  "end": 2227,
+  "lo": 2021,
+  "step": 2,
+  "n": 153,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   14
+  ],
+  "neighbours": {
+   "0": [
+    2870,
+    23030,
+    22594,
+    4301,
+    0
+   ],
+   "8": [
+    583,
+    2582,
+    2925,
+    3452,
+    18843
+   ],
+   "9": [
+    8827,
+    2640,
+    3747,
+    2328,
+    958
+   ],
+   "11": [
+    8554,
+    19476,
+    885,
+    9411,
+    3509
+   ],
+   "12": [
+    2640,
+    641,
+    2983,
+    8572,
+    3510
+   ],
+   "14": [
+    1494,
+    112,
+    9359,
+    13703,
+    12263
+   ]
+  },
+  "images": [
+   "machine-1-8_iv1_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 71,
+      "end": 152
+     }
+    ],
+    "reason": "Blue jumps into large swings around index 71, briefly holds at a high level, then makes repeated drops and rebounds that remain larger than the grey traces through the end of the window."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The main spike near index 71 recurs in the grey traces, and the other brief spikes stay within the channel's usual deviation range."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 38,
+      "end": 52
+     }
+    ],
+    "reason": "Blue shows a burst of sharp upward spikes, with peaks near indices 42 and 51 that exceed the grey traces' usual variation before blue returns to baseline."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "A grey trace shows a taller spike near index 51, and none of the blue spikes in the burst exceeds the grey-to-grey deviation maximum."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 38,
+      "end": 52
+     }
+    ],
+    "reason": "Blue briefly breaks from its near-flat baseline into a train of upward spikes, several of which exceed the grey traces' usual variation."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 38,
+      "end": 52
+     },
+     {
+      "start": 70,
+      "end": 95
+     }
+    ],
+    "reason": "Blue shows two bursts of upward spikes above the grey traces, with a return to its usual low-amplitude fluctuations between them."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 684,
+  "prompt_tokens": 3119,
+  "total_tokens": 3803,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 277,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3116,
+   "cached_tokens": 0
+  }
+ }
+}

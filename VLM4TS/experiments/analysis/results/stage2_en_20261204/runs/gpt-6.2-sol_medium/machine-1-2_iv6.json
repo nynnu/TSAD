@@ -1,0 +1,231 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 6,
+  "start": 15538,
+  "end": 15632,
+  "lo": 15438,
+  "step": 1,
+  "n": 294,
+  "candidates": [
+   1,
+   4,
+   8,
+   9,
+   10,
+   13,
+   17,
+   19,
+   32,
+   34,
+   35
+  ],
+  "neighbours": {
+   "1": [
+    1999,
+    22846,
+    11928,
+    556,
+    15132
+   ],
+   "4": [
+    5738,
+    11616,
+    12579,
+    18598,
+    1493
+   ],
+   "8": [
+    10589,
+    13486,
+    10001,
+    15141,
+    21501
+   ],
+   "9": [
+    11119,
+    18318,
+    6476,
+    5006,
+    20856
+   ],
+   "10": [
+    19758,
+    11119,
+    21198,
+    16878,
+    9679
+   ],
+   "13": [
+    13998,
+    11436,
+    18316,
+    10039,
+    13013
+   ],
+   "17": [
+    1894,
+    8283,
+    4528,
+    12434,
+    17123
+   ],
+   "19": [
+    6798,
+    3918,
+    18316,
+    1709,
+    13999
+   ],
+   "32": [
+    10519,
+    779,
+    10099,
+    18518,
+    2669
+   ],
+   "34": [
+    20177,
+    138,
+    619,
+    1758,
+    2405
+   ],
+   "35": [
+    138,
+    2238,
+    5118,
+    8898,
+    14465
+   ]
+  },
+  "images": [
+   "machine-1-2_iv6_p1.png",
+   "machine-1-2_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 224
+     }
+    ],
+    "reason": "The blue trace rises into a sustained, spiky plateau with several peaks above the grey traces and remains elevated past index 193 before dropping back."
+   },
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue plateaus and the downward step near index 147 are comparable to the levels and steps in the grey traces."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 118,
+      "end": 120
+     }
+    ],
+    "reason": "A narrow blue spike near index 119 is unmatched by the grey traces, whereas the larger burst near index 159 recurs in grey."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The main spike near index 161 and the later burst near indices 218–220 have comparable spikes in the grey traces."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 156,
+      "end": 162
+     },
+     {
+      "start": 217,
+      "end": 220
+     }
+    ],
+    "reason": "The blue spike near index 159 is much taller than the grey spikes, and the later spike near index 218 also exceeds the usual variation."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sustained burst of oscillations recurs in the grey traces, and the later isolated spikes stay within the channel's usual variation."
+   },
+   "17": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 146,
+      "end": 151
+     }
+    ],
+    "reason": "The blue trace shows a sharp spike near index 147 followed by a smaller pulse, unlike the grey traces there."
+   },
+   "19": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The oscillating burst and its tall peaks recur in the grey traces, and the late spike remains within the channel's usual variation."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 157,
+      "end": 157
+     }
+    ],
+    "reason": "A single blue spike rises above the upper level of the otherwise recurring two-level oscillation."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     },
+     {
+      "start": 159,
+      "end": 161
+     }
+    ],
+    "reason": "The blue trace adds two isolated spikes near indices 120 and 160 where the aligned grey traces remain flat."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 131
+     },
+     {
+      "start": 159,
+      "end": 161
+     }
+    ],
+    "reason": "The blue trace shows an unmatched pair of narrow spikes near indices 120 and 130 and a separate unmatched spike near index 160."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1201,
+  "prompt_tokens": 5409,
+  "total_tokens": 6610,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 512,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5406,
+   "cached_tokens": 0
+  }
+ }
+}

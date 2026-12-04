@@ -1,0 +1,195 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-3-2",
+  "interval": 4,
+  "start": 21348,
+  "end": 21405,
+  "lo": 21248,
+  "step": 1,
+  "n": 257,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   12,
+   13,
+   18,
+   20
+  ],
+  "neighbours": {
+   "0": [
+    20393,
+    6835,
+    5420,
+    8606,
+    5689
+   ],
+   "1": [
+    20383,
+    4430,
+    5890,
+    5580,
+    4756
+   ],
+   "2": [
+    20386,
+    4481,
+    23432,
+    5919,
+    20645
+   ],
+   "3": [
+    20389,
+    4478,
+    5916,
+    23446,
+    20646
+   ],
+   "8": [
+    14048,
+    7330,
+    22447,
+    17228,
+    2710
+   ],
+   "9": [
+    19831,
+    1293,
+    17332,
+    1771,
+    2791
+   ],
+   "12": [
+    22447,
+    20107,
+    2650,
+    17228,
+    14168
+   ],
+   "13": [
+    13029,
+    4930,
+    12669,
+    17228,
+    970
+   ],
+   "18": [
+    8278,
+    2534,
+    1079,
+    15477,
+    19797
+   ],
+   "20": [
+    23169,
+    4378,
+    15488,
+    8276,
+    15889
+   ]
+  },
+  "images": [
+   "machine-3-2_iv4_p1.png",
+   "machine-3-2_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 7,
+      "end": 20
+     },
+     {
+      "start": 106,
+      "end": 162
+     }
+    ],
+    "reason": "Blue briefly drops to a low plateau early on, then makes a longer series of deep drops and sharp rebounds that exceed the grey traces’ usual variation."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 94,
+      "end": 109
+     }
+    ],
+    "reason": "A sharp upward spike near 96 exceeds the grey reference variation and is followed by a short raised plateau and an abrupt drop."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad rises and dips, including those in the flagged interval, stay within the variation seen among the grey traces."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The gradual level swings and shallow dips remain within the grey traces’ usual variation."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near 130 is prominent, but its deviation stays within the variation observed among the grey traces."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 108
+     }
+    ],
+    "reason": "The plot shows a sharp blue spike near 107 with no comparable grey spike there, although the deviation table reports no difference."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline is interrupted by narrow spikes, including one near 130, whose deviations remain within the grey traces’ usual variation."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow spike near 130 stands out visually but does not exceed the grey-to-grey deviation maximum."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 161
+     }
+    ],
+    "reason": "Blue makes a deep drop, rebounds sharply, and later drops again near 155, with both troughs exceeding the grey traces’ usual variation."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The downward dips and brief rebounds in the flagged interval stay within the variation observed among the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1485,
+  "prompt_tokens": 4639,
+  "total_tokens": 6124,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 905,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4636,
+   "cached_tokens": 0
+  }
+ }
+}

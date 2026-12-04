@@ -1,0 +1,186 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 7,
+  "start": 14923,
+  "end": 14965,
+  "lo": 14823,
+  "step": 1,
+  "n": 242,
+  "candidates": [
+   1,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   29,
+   33
+  ],
+  "neighbours": {
+   "1": [
+    17706,
+    20630,
+    16285,
+    497,
+    13386
+   ],
+   "8": [
+    13463,
+    4023,
+    15663,
+    18743,
+    18333
+   ],
+   "9": [
+    20685,
+    15617,
+    17927,
+    16215,
+    21078
+   ],
+   "10": [
+    16410,
+    17657,
+    19662,
+    17947,
+    21054
+   ],
+   "11": [
+    13463,
+    14463,
+    15663,
+    19623,
+    21783
+   ],
+   "12": [
+    15683,
+    2223,
+    8243,
+    5333,
+    3193
+   ],
+   "14": [
+    13463,
+    2729,
+    10318,
+    21302,
+    13164
+   ],
+   "15": [
+    433,
+    5923,
+    7143,
+    4093,
+    17933
+   ],
+   "29": [
+    11734,
+    9924,
+    15117,
+    12037,
+    9029
+   ],
+   "33": [
+    8433,
+    6785,
+    11975,
+    10640,
+    4916
+   ]
+  },
+  "images": [
+   "machine-1-4_iv7_p1.png",
+   "machine-1-4_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 121 is comparable to a spike in the grey traces, and its deviation stays within the grey-to-grey maximum."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 116,
+      "end": 118
+     }
+    ],
+    "reason": "The sharp upward spike at index 117 exceeds the grey traces' usual spike variation, then quickly returns to the recurring pattern."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and brief spikes match the grey traces."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and isolated spikes match the recurring pattern in the grey traces."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike at index 117 reaches, but does not exceed, the largest spike deviation seen among the grey traces."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 116,
+      "end": 118
+     }
+    ],
+    "reason": "The spike at index 117 rises well above the usual pulses before dropping back to baseline."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show a tall spike near index 117, and the surrounding pulses stay within their usual variation."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 116,
+      "end": 118
+     }
+    ],
+    "reason": "The narrow spike at index 117 is much taller than the recurring grey pulses, and the regular pattern resumes immediately afterward."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated spike near index 123 reaches the grey-to-grey deviation maximum without exceeding it, and the rest of the trace is flat."
+   },
+   "33": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show a comparable sharp spike near index 123 and similar fluctuations on either side."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1234,
+  "prompt_tokens": 4454,
+  "total_tokens": 5688,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 707,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4451,
+   "cached_tokens": 0
+  }
+ }
+}

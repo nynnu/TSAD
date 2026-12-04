@@ -1,0 +1,277 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 5,
+  "start": 15547,
+  "end": 15773,
+  "lo": 15434,
+  "step": 2,
+  "n": 226,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   10,
+   12,
+   15,
+   18,
+   21,
+   24,
+   25,
+   27,
+   30
+  ],
+  "neighbours": {
+   "0": [
+    18448,
+    13382,
+    11984,
+    4380,
+    2942
+   ],
+   "1": [
+    18447,
+    4379,
+    13394,
+    11987,
+    14898
+   ],
+   "2": [
+    18454,
+    13394,
+    4378,
+    11985,
+    14878
+   ],
+   "3": [
+    18460,
+    13398,
+    11983,
+    14884,
+    2943
+   ],
+   "5": [
+    18442,
+    4380,
+    8414,
+    10574,
+    9614
+   ],
+   "6": [
+    4380,
+    18442,
+    22214,
+    22754,
+    20654
+   ],
+   "8": [
+    22637,
+    8395,
+    16906,
+    11128,
+    21159
+   ],
+   "10": [
+    22694,
+    12554,
+    20174,
+    21494,
+    11774
+   ],
+   "12": [
+    16906,
+    22637,
+    8395,
+    19317,
+    18724
+   ],
+   "15": [
+    4380,
+    16908,
+    7265,
+    2249,
+    12089
+   ],
+   "18": [
+    6794,
+    13994,
+    8234,
+    5354,
+    16874
+   ],
+   "21": [
+    6794,
+    16874,
+    13994,
+    8234,
+    12554
+   ],
+   "24": [
+    16873,
+    22638,
+    6794,
+    13994,
+    12556
+   ],
+   "25": [
+    14000,
+    12568,
+    3919,
+    16875,
+    6794
+   ],
+   "27": [
+    6794,
+    13994,
+    8234,
+    16874,
+    5354
+   ],
+   "30": [
+    6794,
+    16874,
+    13994,
+    8234,
+    22634
+   ]
+  },
+  "images": [
+   "machine-1-8_iv5_p1.png",
+   "machine-1-8_iv5_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue runs high early, then drops sharply near 104 to a low level; a grey trace shows a similar drop, and the level differences stay within usual variation."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue rises into a noisy plateau and drops near 104, but the grey traces show a similar drop and the deviations stay within usual variation."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "A grey trace also shows the high crest and steep drop near 104, and blue's differences in level and timing stay within usual variation."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue reaches a broad high plateau and declines later than the closest grey trace, but the deviation stays within usual variation."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The step-like fluctuations and sharp drop near 104 have grey counterparts, and the level differences stay within usual variation."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's stepped oscillations before and after the sharp drop near 104 differ in level from most grey traces but stay within usual variation."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near 131 has a grey counterpart, and the rest of the trace stays near the same low baseline."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 103,
+      "end": 105
+     },
+     {
+      "start": 146,
+      "end": 160
+     }
+    ],
+    "reason": "Three narrow upward spikes near 104, 147, and 159 exceed usual variation, with blue returning toward baseline between the two late spikes."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue is flat except for a narrow spike near 131 that also appears in the grey traces."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 146,
+      "end": 148
+     },
+     {
+      "start": 159,
+      "end": 161
+     }
+    ],
+    "reason": "Blue has two narrow upward spikes near 147 and 160 that exceed usual variation."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the grey traces' broad rise and decline, with brief upward peaks that stay within usual variation."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad crest and gradual decline match the grey traces, and the small upward peaks stay within usual variation."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 77,
+      "end": 91
+     }
+    ],
+    "reason": "Blue follows the usual broad rise but forms a higher crest, with the upward departure near 80 just exceeding usual variation."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 73,
+      "end": 104
+     }
+    ],
+    "reason": "Blue develops a higher, more jagged crest than the grey traces, with upward spikes near 85 and 93 exceeding usual variation."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the grey traces' broad crest and decline, and its brief upward peaks stay within usual variation."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad rise, crest, and decline match the grey pattern, and the small upward peaks stay within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1595,
+  "prompt_tokens": 7383,
+  "total_tokens": 8978,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 691,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

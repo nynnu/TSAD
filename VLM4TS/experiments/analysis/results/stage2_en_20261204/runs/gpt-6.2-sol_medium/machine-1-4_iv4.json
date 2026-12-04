@@ -1,0 +1,236 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 4,
+  "start": 11915,
+  "end": 11972,
+  "lo": 11815,
+  "step": 1,
+  "n": 257,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   11,
+   12,
+   14,
+   15,
+   19,
+   25,
+   33
+  ],
+  "neighbours": {
+   "0": [
+    11419,
+    335,
+    1736,
+    8970,
+    10410
+   ],
+   "1": [
+    11405,
+    1766,
+    331,
+    8968,
+    19040
+   ],
+   "2": [
+    11376,
+    326,
+    1766,
+    8967,
+    19043
+   ],
+   "3": [
+    11380,
+    326,
+    1767,
+    8967,
+    16180
+   ],
+   "8": [
+    7675,
+    21305,
+    9655,
+    18325,
+    18915
+   ],
+   "11": [
+    21305,
+    7675,
+    13167,
+    10307,
+    16171
+   ],
+   "12": [
+    8255,
+    7675,
+    3225,
+    18935,
+    2275
+   ],
+   "14": [
+    21305,
+    7675,
+    2718,
+    10321,
+    13466
+   ],
+   "15": [
+    21305,
+    7675,
+    13465,
+    9655,
+    6095
+   ],
+   "19": [
+    11420,
+    297,
+    8968,
+    7092,
+    1735
+   ],
+   "25": [
+    16300,
+    14943,
+    18467,
+    17740,
+    17208
+   ],
+   "33": [
+    4897,
+    12334,
+    10738,
+    14098,
+    9442
+   ]
+  },
+  "images": [
+   "machine-1-4_iv4_p1.png",
+   "machine-1-4_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 135
+     }
+    ],
+    "reason": "The blue trace sits on a sustained elevated plateau above the grey traces, then drops back into their range near 135."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 138
+     }
+    ],
+    "reason": "The blue trace repeatedly reaches higher peaks than the grey traces before settling into their lower range near 138."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 145
+     }
+    ],
+    "reason": "The blue trace has two broad elevated humps above the grey traces before descending into their range near 145."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 155
+     }
+    ],
+    "reason": "The blue trace forms a broad elevated crest and a second hump that are not matched by the grey traces before converging near 155."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The regular narrow spikes recur in the grey traces, and the two taller spikes do not exceed the reference deviation limit."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The two sharp spikes stand out from the local baseline, but their deviations remain within the range seen among the grey traces."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The trace retains its recurring pulse pattern, and even the two tallest pulses stay within the reference deviation limit."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Tall narrow spikes also appear in the grey references, and neither blue spike exceeds the reference deviation limit."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace follows the recurring narrow-pulse pattern, and the two taller pulses remain within the reference deviation limit."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 135
+     }
+    ],
+    "reason": "The blue trace holds an elevated level with a sharp peak near 113, then drops back into the grey range near 135."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 3,
+      "end": 7
+     },
+     {
+      "start": 100,
+      "end": 106
+     }
+    ],
+    "reason": "Several isolated upward spikes exceed the grey reference limit, with a prominent burst near 4 and a close pair near 101 and 105."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 132,
+      "end": 134
+     }
+    ],
+    "reason": "A single narrow upward spike near 133 breaks the otherwise recurring oscillation and rises above the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1470,
+  "prompt_tokens": 5677,
+  "total_tokens": 7147,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 771,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5674,
+   "cached_tokens": 0
+  }
+ }
+}

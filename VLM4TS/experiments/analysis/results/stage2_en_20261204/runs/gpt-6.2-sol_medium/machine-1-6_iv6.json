@@ -1,0 +1,261 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 6,
+  "start": 3521,
+  "end": 3563,
+  "lo": 3421,
+  "step": 1,
+  "n": 242,
+  "candidates": [
+   0,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   17,
+   25,
+   29
+  ],
+  "neighbours": {
+   "0": [
+    541,
+    22139,
+    1981,
+    5055,
+    1739
+   ],
+   "2": [
+    1831,
+    5150,
+    540,
+    2127,
+    6615
+   ],
+   "3": [
+    1831,
+    5150,
+    22277,
+    540,
+    2128
+   ],
+   "4": [
+    3665,
+    3930,
+    22534,
+    22214,
+    21921
+   ],
+   "8": [
+    541,
+    22140,
+    1981,
+    134,
+    5055
+   ],
+   "9": [
+    20700,
+    7739,
+    121,
+    5582,
+    12059
+   ],
+   "10": [
+    16603,
+    12570,
+    15675,
+    121,
+    11341
+   ],
+   "11": [
+    540,
+    1031,
+    1371,
+    3891,
+    22711
+   ],
+   "12": [
+    541,
+    134,
+    1981,
+    22140,
+    23159
+   ],
+   "13": [
+    22381,
+    3671,
+    22139,
+    541,
+    22630
+   ],
+   "14": [
+    541,
+    22140,
+    1031,
+    22860,
+    22385
+   ],
+   "15": [
+    1981,
+    541,
+    2231,
+    3671,
+    791
+   ],
+   "17": [
+    3858,
+    20351,
+    49,
+    1210,
+    15923
+   ],
+   "25": [
+    21795,
+    22877,
+    22038,
+    3663,
+    22635
+   ],
+   "29": [
+    1981,
+    5099,
+    540,
+    1731,
+    782
+   ]
+  },
+  "images": [
+   "machine-1-6_iv6_p1.png",
+   "machine-1-6_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 125,
+      "end": 128
+     }
+    ],
+    "reason": "The grey traces reproduce the first spike, but not the narrow second spike that peaks at 127."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp rise near 115 and subsequent decay recur in the grey traces, and the later bump stays within usual variation."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The main peak and gradual decay recur in the grey traces, and the later rise near 191 stays within usual variation."
+   },
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The small downward step near 49 leads to a flat level within the grey traces' usual variation."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 125,
+      "end": 128
+     }
+    ],
+    "reason": "The first spike recurs in grey, but the isolated second spike at 127 rises above usual variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same pair of narrow spikes near 115 and 127 against a flat baseline."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The two sharp bursts near 115 and 127 have grey counterparts, and their differences stay within usual variation."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief spikes near 30 and 112–116 are within the variation of the spikes and fluctuations in the grey traces."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 125,
+      "end": 128
+     }
+    ],
+    "reason": "The grey traces share the first burst, but the second spike at 127 towers above the usual variation."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 125,
+      "end": 128
+     }
+    ],
+    "reason": "The earlier burst has grey counterparts, but the sharp second spike at 127 exceeds usual variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp rise near 113 and quick drop back toward baseline recur in the grey traces."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The regular spike train and the more closely spaced peaks inside the flagged band have grey counterparts."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The scattered spikes and the brief cluster near 109–115 stay within the usual variation of the grey traces."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 115
+     }
+    ],
+    "reason": "The narrow spike at 114 briefly exceeds usual grey variation before blue returns to its prior fluctuations."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad rise and fall around the flagged interval recur in grey, and the crest near 130 stays within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 946,
+  "prompt_tokens": 7115,
+  "total_tokens": 8061,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 174,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7112,
+   "cached_tokens": 0
+  }
+ }
+}

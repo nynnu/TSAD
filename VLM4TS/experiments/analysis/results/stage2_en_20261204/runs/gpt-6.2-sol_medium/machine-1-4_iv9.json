@@ -1,0 +1,203 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 9,
+  "start": 17044,
+  "end": 17085,
+  "lo": 16944,
+  "step": 1,
+  "n": 241,
+  "candidates": [
+   3,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   15,
+   29
+  ],
+  "neighbours": {
+   "3": [
+    3953,
+    2494,
+    12575,
+    15531,
+    22671
+   ],
+   "8": [
+    17587,
+    14814,
+    20401,
+    21304,
+    10309
+   ],
+   "9": [
+    13970,
+    14282,
+    14712,
+    15146,
+    15387
+   ],
+   "11": [
+    20401,
+    17485,
+    2623,
+    21304,
+    14814
+   ],
+   "12": [
+    17587,
+    2623,
+    10309,
+    20401,
+    2971
+   ],
+   "13": [
+    3924,
+    15024,
+    7264,
+    2594,
+    14054
+   ],
+   "14": [
+    20401,
+    17485,
+    21304,
+    14814,
+    19875
+   ],
+   "15": [
+    17587,
+    21304,
+    14814,
+    13464,
+    2874
+   ],
+   "29": [
+    17267,
+    22730,
+    12626,
+    10091,
+    21615
+   ]
+  },
+  "images": [
+   "machine-1-4_iv9_p1.png",
+   "machine-1-4_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The gradual rise and brief dips stay within the variation of the grey traces."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 127
+     },
+     {
+      "start": 189,
+      "end": 240
+     }
+    ],
+    "reason": "Several narrow upward spikes rise above the usual grey spikes, most clearly near 115 and 223."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace remains flat and identical to the grey traces throughout."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 127
+     },
+     {
+      "start": 189,
+      "end": 240
+     }
+    ],
+    "reason": "Repeated sharp upward spikes exceed the usual grey variation, while the baseline between them remains typical."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 127
+     },
+     {
+      "start": 189,
+      "end": 240
+     }
+    ],
+    "reason": "Tall, narrow upward spikes interrupt the flat baseline and exceed the smaller spikes seen in the grey traces."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace's recurring upward spikes match the grey traces in shape and stay within their usual variation."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 127
+     },
+     {
+      "start": 189,
+      "end": 240
+     }
+    ],
+    "reason": "Sharp upward spikes exceed the usual grey variation, most clearly near 115, 126, and 231."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 106,
+      "end": 127
+     },
+     {
+      "start": 189,
+      "end": 240
+     }
+    ],
+    "reason": "The blue trace shows unusually tall upward spikes, especially near 115, 126, 223, and 228."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The late step down and two deeper dips are visible, but their deviations remain within the grey traces' usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 811,
+  "prompt_tokens": 4371,
+  "total_tokens": 5182,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 272,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4368,
+   "cached_tokens": 0
+  }
+ }
+}

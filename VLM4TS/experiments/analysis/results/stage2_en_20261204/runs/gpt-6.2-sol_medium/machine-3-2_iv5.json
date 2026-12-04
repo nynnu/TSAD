@@ -1,0 +1,173 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-3-2",
+  "interval": 5,
+  "start": 21510,
+  "end": 21561,
+  "lo": 21410,
+  "step": 1,
+  "n": 251,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   11,
+   12,
+   14,
+   31
+  ],
+  "neighbours": {
+   "0": [
+    20491,
+    8698,
+    5888,
+    4765,
+    5572
+   ],
+   "1": [
+    20474,
+    23423,
+    21725,
+    4470,
+    22533
+   ],
+   "2": [
+    20475,
+    21728,
+    23405,
+    22534,
+    4455
+   ],
+   "3": [
+    20474,
+    22539,
+    21723,
+    23415,
+    4469
+   ],
+   "8": [
+    10833,
+    22674,
+    7770,
+    5454,
+    3592
+   ],
+   "11": [
+    22674,
+    5454,
+    7770,
+    16249,
+    9321
+   ],
+   "12": [
+    10833,
+    7770,
+    22674,
+    5454,
+    9321
+   ],
+   "14": [
+    22674,
+    7770,
+    5467,
+    9321,
+    17954
+   ],
+   "31": [
+    7611,
+    4012,
+    7251,
+    412,
+    2692
+   ]
+  },
+  "images": [
+   "machine-3-2_iv5_p1.png",
+   "machine-3-2_iv5_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 148
+     }
+    ],
+    "reason": "Blue drops sharply near 102 and enters a burst of large up-and-down swings, with the initial drop and the peak near 120 exceeding the usual variation."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The dip near 127 and the higher, choppy level after 150 stay within the variation shown by the grey traces."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The mid-window dip and subsequent rise resemble swings in the grey traces, and the later peaks remain within usual variation."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The smooth rise into a higher plateau is also present in the grey traces."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 130
+     }
+    ],
+    "reason": "Blue shows a burst of narrow upward spikes, with the peak at 111 exceeding the usual variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 118
+     }
+    ],
+    "reason": "Several narrow spikes interrupt the near-flat baseline, and the peak at 111 is unusually tall compared with the grey traces."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow upward spikes resemble recurring grey spikes, and none exceeds the usual variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show tall, narrow spikes in the flagged interval, and the blue peaks remain within usual variation."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flagged pulses have the same brief, fixed-height shape as recurring pulses, and their deviations reach but do not exceed the grey-to-grey maximum."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 910,
+  "prompt_tokens": 4556,
+  "total_tokens": 5466,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 421,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4553,
+   "cached_tokens": 0
+  }
+ }
+}

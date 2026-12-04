@@ -1,0 +1,161 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 1,
+  "start": 376,
+  "end": 420,
+  "lo": 276,
+  "step": 1,
+  "n": 244,
+  "candidates": [
+   1,
+   5,
+   8,
+   11,
+   12,
+   14,
+   15
+  ],
+  "neighbours": {
+   "1": [
+    1715,
+    10363,
+    19020,
+    20459,
+    8937
+   ],
+   "5": [
+    720,
+    3013,
+    964,
+    32,
+    2738
+   ],
+   "8": [
+    12317,
+    11815,
+    13154,
+    10308,
+    21292
+   ],
+   "11": [
+    12317,
+    17586,
+    11815,
+    23091,
+    14813
+   ],
+   "12": [
+    12317,
+    23091,
+    13154,
+    10308,
+    2983
+   ],
+   "14": [
+    12317,
+    11815,
+    17586,
+    13154,
+    13453
+   ],
+   "15": [
+    11815,
+    12317,
+    14826,
+    17586,
+    7676
+   ]
+  },
+  "images": [
+   "machine-1-4_iv1_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace’s irregular oscillations and short peaks are comparable to those in the grey traces, including within the flagged interval."
+   },
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 125,
+      "end": 134
+     }
+    ],
+    "reason": "The blue trace rises into a sharp upward spike that peaks at index 131, well above the grey traces, then falls back into their range."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 107,
+      "end": 141
+     }
+    ],
+    "reason": "The blue trace breaks from its low, regularly pulsing baseline with a cluster of tall spikes that the grey traces do not show."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 107,
+      "end": 141
+     }
+    ],
+    "reason": "The blue trace shows a tight cluster of tall upward spikes, including peaks at 108 and 114 that exceed the grey traces’ usual variation."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 107,
+      "end": 141
+     }
+    ],
+    "reason": "The blue trace shifts from occasional small pulses to a burst of tall, closely spaced spikes absent from the grey traces."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 107,
+      "end": 141
+     }
+    ],
+    "reason": "The blue trace departs from its low baseline in a burst of tall spikes, with a peak at 114 beyond the grey traces’ usual variation."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 107,
+      "end": 141
+     }
+    ],
+    "reason": "The blue trace’s regular small pulses give way to a cluster of much taller spikes, with the spike at 114 exceeding the grey traces’ usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 653,
+  "prompt_tokens": 3704,
+  "total_tokens": 4357,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 195,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3701,
+   "cached_tokens": 0
+  }
+ }
+}

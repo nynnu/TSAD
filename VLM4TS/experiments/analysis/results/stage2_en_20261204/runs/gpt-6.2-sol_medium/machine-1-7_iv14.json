@@ -1,0 +1,200 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 14,
+  "start": 23285,
+  "end": 23360,
+  "lo": 23185,
+  "step": 1,
+  "n": 275,
+  "candidates": [
+   1,
+   4,
+   11,
+   12,
+   16,
+   17,
+   20,
+   21,
+   27,
+   30
+  ],
+  "neighbours": {
+   "1": [
+    10210,
+    17067,
+    4363,
+    21636,
+    17501
+   ],
+   "4": [
+    7347,
+    20193,
+    21017,
+    18141,
+    18417
+   ],
+   "11": [
+    14918,
+    14526,
+    15692,
+    4849,
+    5739
+   ],
+   "12": [
+    14527,
+    13042,
+    11515,
+    4058,
+    4382
+   ],
+   "16": [
+    18010,
+    8580,
+    12658,
+    22577,
+    13913
+   ],
+   "17": [
+    7467,
+    11720,
+    8157,
+    1327,
+    2397
+   ],
+   "20": [
+    7315,
+    17425,
+    14514,
+    18865,
+    20275
+   ],
+   "21": [
+    7315,
+    17425,
+    14514,
+    18865,
+    20275
+   ],
+   "27": [
+    7315,
+    17425,
+    14514,
+    18865,
+    20275
+   ],
+   "30": [
+    7315,
+    17425,
+    18865,
+    14514,
+    20275
+   ]
+  },
+  "images": [
+   "machine-1-7_iv14_p1.png",
+   "machine-1-7_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief spikes remain within the variation of the grey traces."
+   },
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same downward staircase, with some variation in when each step occurs."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show an elevated, oscillating stretch, and the blue peaks stay within the observed reference variation."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 3,
+      "end": 5
+     },
+     {
+      "start": 156,
+      "end": 160
+     }
+    ],
+    "reason": "Two sharp upward spikes, near indices 4 and 158, rise well above the grey traces."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and the single narrow spike match the grey traces."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated narrow spikes stay within the variation seen among the grey traces."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 257,
+      "end": 260
+     }
+    ],
+    "reason": "A narrow upward spike near index 258 exceeds the variation seen among the grey traces."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 257,
+      "end": 260
+     }
+    ],
+    "reason": "A narrow upward spike near index 258 exceeds the variation seen among the grey traces."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 257,
+      "end": 260
+     }
+    ],
+    "reason": "A narrow upward spike near index 258 exceeds the variation seen among the grey traces."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 257,
+      "end": 260
+     }
+    ],
+    "reason": "A narrow upward spike near index 258 exceeds the variation seen among the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 765,
+  "prompt_tokens": 4639,
+  "total_tokens": 5404,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 256,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4636,
+   "cached_tokens": 0
+  }
+ }
+}

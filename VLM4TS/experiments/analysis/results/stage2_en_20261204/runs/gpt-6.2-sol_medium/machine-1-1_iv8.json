@@ -1,0 +1,149 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 8,
+  "start": 16939,
+  "end": 16995,
+  "lo": 16839,
+  "step": 1,
+  "n": 256,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "neighbours": {
+   "0": [
+    17946,
+    15723,
+    20661,
+    19243,
+    15015
+   ],
+   "8": [
+    24555,
+    27429,
+    17946,
+    25989,
+    20661
+   ],
+   "9": [
+    18168,
+    19559,
+    7506,
+    15698,
+    26078
+   ],
+   "11": [
+    629,
+    25461,
+    4869,
+    2695,
+    16311
+   ],
+   "12": [
+    24555,
+    25982,
+    20655,
+    27429,
+    18168
+   ],
+   "13": [
+    24555,
+    27429,
+    17946,
+    25989,
+    20661
+   ],
+   "14": [
+    27429,
+    24555,
+    4441,
+    25989,
+    8766
+   ]
+  },
+  "images": [
+   "machine-1-1_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The gradual decline and sharp upward level shift near 125 also appear in the grey traces."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near 125 recurs in the grey traces, and the smaller later spikes stay within usual variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall spikes near 131 and 178 have counterparts in the grey traces."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 135
+     },
+     {
+      "start": 177,
+      "end": 244
+     }
+    ],
+    "reason": "The sharp peak at 131–132 and the later burst of repeated upward spikes rise well above the grey traces."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 135
+     },
+     {
+      "start": 177,
+      "end": 186
+     }
+    ],
+    "reason": "The closely spaced spikes near 125 and 131 and the later pair near 178 and 184 stand out from the grey traces."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near 125 also appears in the grey traces, and the later small fluctuations stay within usual variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall spike near 125 recurs in the grey traces, and the later oscillations are within their usual spread."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 576,
+  "prompt_tokens": 3704,
+  "total_tokens": 4280,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 167,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3701,
+   "cached_tokens": 0
+  }
+ }
+}

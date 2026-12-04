@@ -1,0 +1,248 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 6,
+  "start": 14202,
+  "end": 14294,
+  "lo": 14102,
+  "step": 1,
+  "n": 292,
+  "candidates": [
+   0,
+   1,
+   2,
+   6,
+   11,
+   12,
+   18,
+   19,
+   22,
+   24,
+   29,
+   32,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    8342,
+    15542,
+    4022,
+    6902,
+    5462
+   ],
+   "1": [
+    22734,
+    17204,
+    5719,
+    15783,
+    8346
+   ],
+   "2": [
+    22750,
+    5463,
+    8361,
+    6904,
+    3996
+   ],
+   "6": [
+    21493,
+    16982,
+    15248,
+    20927,
+    8439
+   ],
+   "11": [
+    7092,
+    8332,
+    10392,
+    12178,
+    12851
+   ],
+   "12": [
+    15262,
+    21032,
+    22862,
+    21972,
+    12612
+   ],
+   "18": [
+    6897,
+    8342,
+    22747,
+    4017,
+    15547
+   ],
+   "19": [
+    15547,
+    6897,
+    4017,
+    12907,
+    8342
+   ],
+   "22": [
+    8342,
+    15542,
+    22742,
+    4022,
+    12662
+   ],
+   "24": [
+    8342,
+    6902,
+    4022,
+    22742,
+    15542
+   ],
+   "29": [
+    16262,
+    17702,
+    19142,
+    19862,
+    20582
+   ],
+   "32": [
+    6032,
+    7802,
+    8912,
+    10682,
+    11792
+   ],
+   "34": [
+    12662,
+    22742,
+    15542,
+    8342,
+    6902
+   ],
+   "35": [
+    12662,
+    22742,
+    15542,
+    8342,
+    6902
+   ]
+  },
+  "images": [
+   "machine-1-5_iv6_p1.png",
+   "machine-1-5_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 174,
+      "end": 183
+     }
+    ],
+    "reason": "Blue briefly steps above the recurring oscillations into a short, flat-topped spike that the grey traces do not show."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 174,
+      "end": 182
+     }
+    ],
+    "reason": "Blue makes a sharp upward spike above the grey fluctuations before returning to their usual range."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 174,
+      "end": 185
+     }
+    ],
+    "reason": "Blue forms a distinct narrow spike with no comparable grey peak at that point, though its deviation only reaches the reference maximum."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 175,
+      "end": 185
+     }
+    ],
+    "reason": "Blue jumps to a short, elevated plateau well above all five grey traces and then drops back."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The burst of upward spikes around 134–136 is prominent, but its deviations stay within the variation among the grey traces."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 122
+     }
+    ],
+    "reason": "Blue shows an extra isolated pulse at 122 on an otherwise flat baseline, while the later pulse matches the grey reference."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the recurring grey oscillations, with only small differences in individual peak and trough heights."
+   },
+   "19": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The upward spike near 178 stands out locally, but isolated spikes occur in the grey traces and this one stays within their usual variation."
+   },
+   "22": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the grey traces' broad rise and fall and their repeated short oscillations."
+   },
+   "24": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's repeated peaks and gradual level changes track the grey pattern, with peak-height differences within the reference variation."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated spike and surrounding flat level match the grey traces."
+   },
+   "32": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The repeated narrow pulses, including the closely spaced pair, match the grey traces."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the recurring grey oscillations through the level rise and subsequent decline."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The repeated peaks and broad level changes match the grey pattern, with no sustained departure."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1508,
+  "prompt_tokens": 6160,
+  "total_tokens": 7668,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 795,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6157,
+   "cached_tokens": 0
+  }
+ }
+}

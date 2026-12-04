@@ -1,0 +1,125 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 16,
+  "start": 13271,
+  "end": 13304,
+  "lo": 13171,
+  "step": 1,
+  "n": 233,
+  "candidates": [
+   4,
+   16,
+   17,
+   34,
+   35
+  ],
+  "neighbours": {
+   "4": [
+    14212,
+    13685,
+    13926,
+    14457,
+    14690
+   ],
+   "16": [
+    2869,
+    4693,
+    7534,
+    3214,
+    14401
+   ],
+   "17": [
+    4802,
+    2759,
+    20274,
+    3542,
+    5267
+   ],
+   "34": [
+    11602,
+    16020,
+    17440,
+    5939,
+    20351
+   ],
+   "35": [
+    11602,
+    16020,
+    17440,
+    5939,
+    20351
+   ]
+  },
+  "images": [
+   "machine-1-6_iv16_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 232
+     }
+    ],
+    "reason": "Blue starts on a plateau below the grey traces, then steps up near index 106 to a plateau above them that lasts through the end of the window."
+   },
+   "16": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 105,
+      "end": 107
+     }
+    ],
+    "reason": "A narrow upward spike peaks at index 106, exceeds the usual grey-trace variation, and quickly returns to baseline."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated upward spikes recur in the grey traces, and none of the blue deviations exceeds the grey-to-grey maximum."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     }
+    ],
+    "reason": "Blue makes a sharp downward dip at index 120 that exceeds the usual grey-trace variation, then quickly rejoins the recurring fluctuations."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     }
+    ],
+    "reason": "Blue makes a sharp downward dip at index 120 that exceeds the usual grey-trace variation, then quickly rejoins the recurring fluctuations."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 427,
+  "prompt_tokens": 2851,
+  "total_tokens": 3278,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 102,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2848,
+   "cached_tokens": 0
+  }
+ }
+}

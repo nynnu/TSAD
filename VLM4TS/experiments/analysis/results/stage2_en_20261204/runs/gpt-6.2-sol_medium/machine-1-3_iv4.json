@@ -1,0 +1,143 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 4,
+  "start": 5604,
+  "end": 5667,
+  "lo": 5504,
+  "step": 1,
+  "n": 263,
+  "candidates": [
+   8,
+   11,
+   12,
+   14,
+   15,
+   32
+  ],
+  "neighbours": {
+   "8": [
+    13066,
+    17604,
+    4767,
+    11834,
+    13517
+   ],
+   "11": [
+    19798,
+    4767,
+    21258,
+    13517,
+    17604
+   ],
+   "12": [
+    4767,
+    17604,
+    13026,
+    11834,
+    19798
+   ],
+   "14": [
+    13066,
+    4767,
+    17604,
+    21258,
+    19798
+   ],
+   "15": [
+    11794,
+    17604,
+    13066,
+    4767,
+    1134
+   ],
+   "32": [
+    22984,
+    23401,
+    8014,
+    6164,
+    7273
+   ]
+  },
+  "images": [
+   "machine-1-3_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 157
+     }
+    ],
+    "reason": "Blue leaves its near-flat baseline in a train of upward spikes that the grey traces do not reproduce."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 157
+     }
+    ],
+    "reason": "Blue shows a burst of tall upward spikes, many exceeding the usual grey variation, before returning to baseline."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 157
+     }
+    ],
+    "reason": "Although no individual deviation exceeds the grey-to-grey maximum, blue alone shows a dense train of tall spikes rather than isolated small pulses."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 157
+     }
+    ],
+    "reason": "Blue shows repeated sharp upward spikes while the grey traces remain near baseline."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 157
+     }
+    ],
+    "reason": "A train of tall upward spikes interrupts blue's usual small periodic pulses and has no counterpart in the grey traces."
+   },
+   "32": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flagged interval contains short pulses comparable in height and shape to recurring grey pulses, with no sustained level shift."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 806,
+  "prompt_tokens": 3119,
+  "total_tokens": 3925,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 452,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3116,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 6,
+  "start": 15826,
+  "end": 15895,
+  "lo": 15726,
+  "step": 1,
+  "n": 269,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "neighbours": {
+   "0": [
+    19246,
+    20664,
+    17949,
+    16842,
+    13562
+   ],
+   "8": [
+    21243,
+    6134,
+    12556,
+    1101,
+    13961
+   ],
+   "9": [
+    16726,
+    20736,
+    17889,
+    17046,
+    19357
+   ],
+   "11": [
+    20632,
+    22682,
+    24198,
+    10645,
+    13499
+   ],
+   "12": [
+    19124,
+    24436,
+    17827,
+    20542,
+    25870
+   ],
+   "13": [
+    1870,
+    17539,
+    13379,
+    21781,
+    3635
+   ],
+   "14": [
+    6009,
+    1101,
+    27306,
+    26746,
+    7389
+   ]
+  },
+  "images": [
+   "machine-1-1_iv6_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp upward step near index 122 and the high plateau that follows also appear in the grey traces."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 124
+     },
+     {
+      "start": 244,
+      "end": 258
+     }
+    ],
+    "reason": "Blue has a narrow upward spike near 122 and a later burst dominated by a spike at 248, both larger than the usual grey variation."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 148,
+      "end": 156
+     }
+    ],
+    "reason": "The sharp upward spike at 150 exceeds the grey variation, while the later spikes remain within it."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 148,
+      "end": 176
+     },
+     {
+      "start": 230,
+      "end": 254
+     }
+    ],
+    "reason": "Blue shows two bursts of upward spikes that exceed the grey variation, one led by the peak at 150 and the other by several peaks from 231 to 251."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 156
+     },
+     {
+      "start": 242,
+      "end": 254
+     }
+    ],
+    "reason": "Blue shows unusually sharp upward spikes near 122 and 150–155, followed by a separate late burst that exceeds the grey variation at 244."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 141
+     },
+     {
+      "start": 214,
+      "end": 268
+     }
+    ],
+    "reason": "A tall, narrow spike at 122 is followed by smaller peaks, and a later series of intermittent upward spikes again exceeds the grey variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The upward spikes, including the large late peak near 248, stay within the variation seen among the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 869,
+  "prompt_tokens": 3704,
+  "total_tokens": 4573,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 382,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3701,
+   "cached_tokens": 0
+  }
+ }
+}

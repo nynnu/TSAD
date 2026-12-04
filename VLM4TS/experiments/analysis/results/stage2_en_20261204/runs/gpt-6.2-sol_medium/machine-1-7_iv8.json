@@ -1,0 +1,97 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 8,
+  "start": 8283,
+  "end": 8338,
+  "lo": 8183,
+  "step": 1,
+  "n": 255,
+  "candidates": [
+   4,
+   16,
+   17,
+   31
+  ],
+  "neighbours": {
+   "4": [
+    15364,
+    11548,
+    7549,
+    7851,
+    23442
+   ],
+   "16": [
+    11580,
+    15839,
+    18016,
+    23191,
+    8586
+   ],
+   "17": [
+    11746,
+    7801,
+    7325,
+    23156,
+    226
+   ],
+   "31": [
+    22586,
+    6743,
+    19703,
+    15379,
+    5298
+   ]
+  },
+  "images": [
+   "machine-1-7_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 121
+     }
+    ],
+    "reason": "Blue makes a sharp two-tick drop and rebounds, with the deepest point just beyond the largest grey-to-grey deviation."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief upward spike near index 121 matches the grey spike pattern and does not exceed the largest grey-to-grey deviation."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief upward spike near index 121 has the same shape as spikes in the grey traces, and its deviation does not exceed their usual variation."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the grey traces through the shallow dip and later sustained rise, with only small fluctuations within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 328,
+  "prompt_tokens": 2266,
+  "total_tokens": 2594,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 94,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2263,
+   "cached_tokens": 0
+  }
+ }
+}

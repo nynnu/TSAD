@@ -1,0 +1,199 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 18,
+  "start": 26094,
+  "end": 26363,
+  "lo": 25960,
+  "step": 2,
+  "n": 269,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   18,
+   22
+  ],
+  "neighbours": {
+   "0": [
+    23452,
+    21991,
+    3449,
+    6331,
+    12078
+   ],
+   "8": [
+    27400,
+    24526,
+    16810,
+    17917,
+    20632
+   ],
+   "9": [
+    17248,
+    8241,
+    65,
+    24327,
+    12949
+   ],
+   "11": [
+    27400,
+    7388,
+    13147,
+    25203,
+    2313
+   ],
+   "12": [
+    27400,
+    24526,
+    7484,
+    653,
+    5077
+   ],
+   "13": [
+    27400,
+    24526,
+    16810,
+    17917,
+    20632
+   ],
+   "14": [
+    27400,
+    26506,
+    24526,
+    23814,
+    14496
+   ],
+   "18": [
+    5942,
+    11689,
+    23075,
+    27385,
+    24518
+   ],
+   "22": [
+    4494,
+    13128,
+    11691,
+    7394,
+    19204
+   ]
+  },
+  "images": [
+   "machine-1-1_iv18_p1.png",
+   "machine-1-1_iv18_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 77,
+      "end": 266
+     }
+    ],
+    "reason": "Blue repeatedly jumps between high plateaus and near-bottom levels while the grey traces change more gradually, then drops below them before converging near the end."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near 77 recurs in grey, and the later small peaks are within the usual variation."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 123,
+      "end": 137
+     },
+     {
+      "start": 167,
+      "end": 200
+     }
+    ],
+    "reason": "Blue has two tall, narrow spikes near 124 and 135 and a later cluster with a prominent spike near 188 that the grey traces do not match."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 148
+     },
+     {
+      "start": 168,
+      "end": 214
+     }
+    ],
+    "reason": "Blue shows repeated sharp upward spikes, especially near 124 and 135, and a later burst of peaks that are much taller than the nearby grey fluctuations."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The dominant narrow spike near 77 is also present in grey, and the subsequent smaller peaks stay within the channel's usual variation."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall spike near 77 has a grey counterpart, and the remaining low-level fluctuations are comparable to those in the grey traces."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 145
+     },
+     {
+      "start": 180,
+      "end": 232
+     }
+    ],
+    "reason": "Blue shows two bursts of sharp upward peaks, including prominent spikes near 77, 95, 141, and 196, while the grey traces stay much lower at those times."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the same gradual decline, low trough, and late rise as the grey traces, with comparable short-term fluctuations."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 87,
+      "end": 105
+     },
+     {
+      "start": 164,
+      "end": 167
+     }
+    ],
+    "reason": "Blue briefly rises above the shared downward trend and later makes a narrow upward spike near 165 that the aligned grey traces do not reproduce."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1571,
+  "prompt_tokens": 4556,
+  "total_tokens": 6127,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 958,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4553,
+   "cached_tokens": 0
+  }
+ }
+}

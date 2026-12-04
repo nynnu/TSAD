@@ -1,0 +1,263 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 9,
+  "start": 16218,
+  "end": 16277,
+  "lo": 16118,
+  "step": 1,
+  "n": 259,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   9,
+   18,
+   19,
+   20,
+   21,
+   22,
+   25,
+   27,
+   30,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    13233,
+    1726,
+    20483,
+    4596,
+    18991
+   ],
+   "1": [
+    13234,
+    1730,
+    3155,
+    18991,
+    20481
+   ],
+   "2": [
+    13235,
+    1726,
+    7037,
+    20483,
+    3155
+   ],
+   "3": [
+    13235,
+    7039,
+    3129,
+    1725,
+    6015
+   ],
+   "9": [
+    17544,
+    18934,
+    22456,
+    19373,
+    14278
+   ],
+   "18": [
+    13233,
+    4596,
+    7476,
+    6038,
+    14675
+   ],
+   "19": [
+    13233,
+    1726,
+    20484,
+    18991,
+    4594
+   ],
+   "20": [
+    13235,
+    7476,
+    14675,
+    17569,
+    6038
+   ],
+   "21": [
+    13233,
+    7474,
+    14675,
+    6038,
+    17569
+   ],
+   "22": [
+    14676,
+    6040,
+    17567,
+    4597,
+    8939
+   ],
+   "25": [
+    19394,
+    19658,
+    12071,
+    18579,
+    21878
+   ],
+   "27": [
+    13235,
+    7476,
+    14675,
+    17569,
+    21884
+   ],
+   "30": [
+    13235,
+    7476,
+    14675,
+    17569,
+    21882
+   ],
+   "31": [
+    13235,
+    7474,
+    14675,
+    17569,
+    21882
+   ],
+   "34": [
+    13235,
+    7478,
+    14675,
+    17564,
+    21876
+   ],
+   "35": [
+    13235,
+    7478,
+    14675,
+    17564,
+    21876
+   ]
+  },
+  "images": [
+   "machine-1-3_iv9_p1.png",
+   "machine-1-3_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad spike around 119–134 and its abrupt drop recur in the grey traces."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The jagged spike around 121–135 has a counterpart in the grey traces, and its deviations stay within usual variation."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp rise and fall around 121–138 match peaks in the grey traces."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The pronounced peak near 134 and the gradual decline afterward are both visible in the grey traces."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The trace is flat apart from brief spikes of a shape also seen in the grey traces, and the table reports no deviation."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The rise to a short plateau and the abrupt drop near 135 recur in the grey traces."
+   },
+   "19": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad spike around 119–134 and the smaller rebound near 150 have counterparts in the grey traces."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The stepped rise and sharp drop around 116–135 recur in the grey traces."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The elevated plateau around 119–134 and its abrupt drop match a pattern in the grey traces."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 116,
+      "end": 136
+     }
+    ],
+    "reason": "Blue rises to a short plateau not matched by the grey traces, exceeds the usual deviation at several points, then drops back."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 85,
+      "end": 98
+     },
+     {
+      "start": 126,
+      "end": 130
+     }
+    ],
+    "reason": "Narrow spikes near 86, 97, 127, and 129 exceed the usual variation, with the tallest at 129."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short plateau and abrupt drop around 119–135 are also present in the grey traces."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad spike around 119–134 has a counterpart in the grey traces and stays within usual variation."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short elevated plateau and subsequent drop near 135 recur in the grey traces."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The jagged rise around 119–134 is also visible in the grey traces, and its deviations remain within usual variation."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief jagged plateau around 119–134 recurs in the grey traces and does not exceed usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 982,
+  "prompt_tokens": 7198,
+  "total_tokens": 8180,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 161,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7195,
+   "cached_tokens": 0
+  }
+ }
+}

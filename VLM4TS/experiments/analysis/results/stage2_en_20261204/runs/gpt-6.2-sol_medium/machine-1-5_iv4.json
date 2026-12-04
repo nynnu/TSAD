@@ -1,0 +1,158 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 4,
+  "start": 13602,
+  "end": 13642,
+  "lo": 13502,
+  "step": 1,
+  "n": 240,
+  "candidates": [
+   0,
+   5,
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "neighbours": {
+   "0": [
+    9090,
+    20707,
+    19145,
+    10000,
+    6241
+   ],
+   "5": [
+    7742,
+    9182,
+    22142,
+    12062,
+    10622
+   ],
+   "9": [
+    14865,
+    13803,
+    14541,
+    23025,
+    20160
+   ],
+   "10": [
+    13803,
+    16905,
+    21571,
+    23025,
+    9106
+   ],
+   "11": [
+    3342,
+    14942,
+    9182,
+    17702,
+    6612
+   ],
+   "12": [
+    9952,
+    7129,
+    14942,
+    22652,
+    11572
+   ],
+   "23": [
+    10313,
+    21955,
+    21312,
+    14844,
+    13233
+   ],
+   "25": [
+    21955,
+    10313,
+    21312,
+    1987,
+    7747
+   ]
+  },
+  "images": [
+   "machine-1-5_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 118,
+      "end": 122
+     }
+    ],
+    "reason": "A brief upward spike rises above the recurring pulses and exceeds the grey-to-grey variation at indices 119–121."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp downward level shift near index 125 and the gradual rise afterward are both present in the grey traces."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace has brief upward spikes, but even its largest departure near index 125 stays within the usual grey-to-grey variation."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 124,
+      "end": 127
+     },
+     {
+      "start": 201,
+      "end": 203
+     }
+    ],
+    "reason": "Two narrow upward spikes, peaking at indices 125 and 202, exceed the usual grey-to-grey variation before returning to baseline."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The prominent spike near index 125 has a grey counterpart, and the surrounding fluctuations stay within the usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace shows recurring narrow pulses, and even the taller pulse at index 125 only matches the grey-to-grey maximum."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp upward spike near index 120 also appears in the grey traces, and its deviation stays within their usual variation."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow spike near index 120 has a grey counterpart, and neither it nor the smaller bumps exceed the usual grey-to-grey variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 530,
+  "prompt_tokens": 3972,
+  "total_tokens": 4502,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 74,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3969,
+   "cached_tokens": 0
+  }
+ }
+}

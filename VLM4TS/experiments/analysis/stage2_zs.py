@@ -13,8 +13,8 @@ invariances cannot give: whether the difference is abnormal (or a pattern that r
   question    per channel: is_anomaly + up to 2 anomalous index ranges + one-line reason. No scores, no ranking, one call per interval, temperature 0.
 Known limit: a fault that recurs (twin freak) finds its twin as reference - the price of any nearest-neighbour reference. Labels only in 'eval'.
   python stage2_zs.py prepare                     Stage1, candidates, neighbours, images, prompts, cost (no API)
-  python stage2_zs.py run --execute [--pilot 20]  GPT-4o (paid); --pilot = a seeded random sample of intervals
-  python stage2_zs.py eval [--pilot 20]           channel metrics on TP ticks + detection (tick F1 / interval F1) + per-interval table"""
+  python stage2_zs.py run --execute [--pilot 20] [--model gpt-6.2-sol] [--effort medium]   VLM call (paid); --pilot = a seeded random sample of intervals
+  python stage2_zs.py eval [--pilot 20] [--model ...] [--effort ...]                       channel metrics on TP ticks + detection (tick F1 / interval F1) + per-interval table"""
 import torch  # noqa: F401  (torch DLLs before scipy on Windows)
 import sys, json, math, base64
 from pathlib import Path
@@ -29,7 +29,11 @@ from pvalue_bh_v2 import rz
 from pvalue_bh_threshold import dl
 from segment_pooling import runs
 from paper_stage2 import decide_incidents
-DATA = RR.MV/"SMD"; OUT = HERE/"results/stage2_ref_20261130"; ST1 = HERE/"results/stage2_zs_20261130/stage1"; IMG, RUNS = OUT/"images", OUT/"runs"
+# English prompt (12-04). The Korean GPT-4o run stays in results/stage2_ref_20261130 (its prompts are in its windows.json).
+MODEL = ARGS[ARGS.index("--model")+1] if "--model" in ARGS else "gpt-6.2-sol"; EFFORT = ARGS[ARGS.index("--effort")+1] if "--effort" in ARGS else "medium"
+PRICE = {"gpt-4o": (2.5e-6, 1e-5), "gpt-6.2-sol": (2e-6, 1e-5), "gpt-6.2-astra": (8e-6, 4e-5), "gpt-6.1-terra": (1e-6, 5e-6)}  # USD per token (in, out)
+DATA = RR.MV/"SMD"; OUT = HERE/"results/stage2_en_20261204"; ST1 = HERE/"results/stage2_zs_20261130/stage1"; IMG = OUT/"images"
+RUNS = OUT/"runs"/(MODEL if MODEL.startswith("gpt-4") else f"{MODEL}_{EFFORT}")
 MACHINES = sorted(f.stem for f in (DATA/"interpretation_label").glob("*.txt"))
 Z_IN, MAX_CH, MIN_CH, PER_PAGE, MAX_PTS, TOP_DEV, K = 2.33, 16, 3, 8, 300, 25, 5
 H = RR.PW//2  # time-shift tolerance: half of Stage1's 14-tick column, below the resolution Stage1 can localise
@@ -107,25 +111,28 @@ def draw_page(items, ia, ib, n, path):
 
 
 def prompt(ids, dev_txt, n, step, ia, ib, npages):
-    return f"""당신은 다변량 시계열 이상 탐지 전문가입니다. 채널 역할과 원인은 추측하지 마세요. 답변은 한국어로 쓰세요.
+    return f"""You are assisting an operator who must decide which channels of a server behaved abnormally.
+Anomaly analysis of one server's multivariate time series. Judge each candidate channel from the figures and the deviation table below. Do not guess what a channel measures or why it changed.
 
-# 그림
-한 서버의 후보 채널 {len(ids)}개가 그림 {npages}장에 패널 하나씩 그려져 있습니다(패널 제목 = 채널 번호). 가로축은 인덱스이고 0부터 {n-1}까지입니다(인덱스 1칸 = {step}틱). 세로축은 원래 값(0–1 정규화)이며 패널 왼쪽 위·아래 숫자가 그 패널의 최대·최소입니다.
-- 파란 선: 이 채널의 지금 창.
-- 회색 선 {K}개: 같은 test 시계열의 다른 시점에서, 이 창과 길이가 같고 모양과 값이 가장 비슷한 구간 {K}개를 같은 인덱스에 맞춰 겹친 것. 이 채널이 평소에 보이는 가장 가까운 모습입니다. 학습용 정상 데이터는 쓰지 않습니다.
-- 주황 영역(인덱스 {ia}–{ib-1}): 자동 탐지기가 표시한 구간. 탐지기는 사건의 시작이나 튐만 표시하는 경우가 많아 실제 사건이 주황 영역 앞뒤로 더 길 수 있고, 거짓 경보일 수도 있습니다.
-장 배치는 순위나 이상 여부와 무관합니다.
+## Figures
+{npages} figure(s), one panel per candidate channel ({len(ids)} channels; panel title = channel id). Panel order carries no information.
+- x axis: window index 0–{n-1} (1 index = {step} tick(s)). y axis: raw value, min–max scaled to [0, 1]; the numbers at the top-left and bottom-left are the panel's max and min.
+- Blue: the channel in the current window.
+- Grey ({K} lines): the {K} stretches of the same channel, elsewhere in the same test series, closest to the blue window in shape and level, aligned by index. They show how this channel usually looks. No training data is used.
+- Orange band (indices {ia}–{ib-1}): the interval flagged by an automatic detector. It often marks only the onset or a spike, so an event may extend beyond it; it may also be a false alarm.
 
-# 채널별 편차 (index, 편차)
-편차 = 그 인덱스에서 파란 선이 회색 선들과 떨어진 거리(앞뒤 {H}틱 어긋남은 같은 모양으로 봄) ÷ 회색 선들끼리의 전형적인 거리. 1이면 이 채널의 평소 모습들끼리 다른 만큼만 다르다는 뜻입니다. 부호는 회색 선들보다 위(+)/아래(−).
-채널 이름 옆 괄호는 회색 선들을 서로 같은 방식으로 비교했을 때의 최대 편차입니다. 파란 선의 편차가 이 값을 넘지 않으면 평소 모습들끼리의 차이 안에 있습니다.
-채널마다 가장 크게 벗어난 {TOP_DEV}개 인덱스만 인덱스 순으로 적었습니다.
+## Deviation table: (index, deviation)
+Deviation = distance of blue from the grey lines at that index (offsets of up to ±{H} ticks count as the same shape), divided by the typical distance between the grey lines themselves. 1 means blue differs from the grey lines as much as they differ from each other. Sign: + above, − below the grey lines.
+The value in parentheses after each channel is the largest deviation found when each grey line is compared with the others in the same way; blue values below it are within the channel's usual variation.
+For each channel, the {TOP_DEV} largest deviations, in index order:
 {dev_txt}
 
-# 판정
-채널마다 파란 선이 회색 선들과 어디서 어떻게 다른지 보세요. 회색 선들도 같은 모양(같은 spike, 같은 수준, 같은 진동)을 보이면 이 채널에서 반복되는 평소 모습이므로 이상이 아닙니다. 파란 선만 다르면 이상입니다.
-후보 채널마다 이상 여부(is_anomaly)를 정하고, 이상이면 ranges에 파란 선이 평소 모습에서 벗어나기 시작해 돌아오기까지의 인덱스 범위를 최대 2개 쓰세요(start ≤ end, 0–{n-1}). 벗어남이 주황 영역 밖으로 이어지면 범위도 그 끝까지 쓰세요. 정상이면 ranges는 빈 목록입니다. reason은 모양을 포함해 한 줄로 쓰세요.
-후보 채널: {ids}"""
+## Task
+For each channel, compare blue with the grey lines: where they differ, and how. If the grey lines show the same shape (the same spike, level or oscillation), it is a recurring pattern of this channel, not an anomaly. If only blue shows it, it is an anomaly.
+- is_anomaly: true or false.
+- ranges: if anomalous, up to 2 index ranges from where blue leaves its usual behaviour to where it returns (start ≤ end, within 0–{n-1}). If the departure continues past the orange band, extend the range to its end. Empty list if normal.
+- reason: one sentence in English that names the shape (e.g. spike, level shift, drop, oscillation).
+Candidate channels: {ids}"""
 
 
 def schema(ids):
@@ -151,7 +158,7 @@ def prepare():
             for c in cand:
                 x = te[:, c]; st = neighbours(x, lo, hi); R = np.stack([x[s:s+hi-lo] for s in st]); med = np.median(R, 0)
                 dz, rmax = deviation(x[lo:hi], R); dzs = blocks(dz, np.zeros_like(dz), step); top = np.sort(np.argsort(-np.abs(dzs))[:TOP_DEV])
-                dev.append(f"ch{c} (회색 선끼리 최대 {rmax:.1f}): "+(", ".join(f"({k}, {dzs[k]:.1f})" for k in top) if np.abs(dzs).max() >= .05 else "모든 인덱스에서 0.0 (회색 선과 같음)"))
+                dev.append(f"ch{c} (grey-to-grey max {rmax:.1f}): "+(", ".join(f"({k}, {dzs[k]:.1f})" for k in top) if np.abs(dzs).max() >= .05 else "0.0 at every index (identical to the grey lines)"))
                 items.append((c, blocks(x[lo:hi], med, step), np.stack([blocks(rr, med, step) for rr in R]))); nbs[c] = st
             pages = [items[k:k+PER_PAGE] for k in range(0, len(items), PER_PAGE)]; paths = []
             for p, it in enumerate(pages, 1):
@@ -177,9 +184,11 @@ def run():
         tgt = RUNS/f"{w['entity']}_iv{w['interval']}.json"
         if tgt.exists(): continue
         content = [{"type": "text", "text": w["prompt"]}]+[{"type": "image_url", "image_url": {"url": "data:image/png;base64,"+base64.b64encode((IMG/p).read_bytes()).decode(), "detail": "high"}} for p in w["images"]]
-        r = client.chat.completions.create(model="gpt-4o", temperature=0, max_tokens=4000, response_format=schema(w["candidates"]), messages=[{"role": "user", "content": content}])
-        d = json.loads(r.choices[0].message.content); u = r.usage; cost += u.prompt_tokens*2.5e-6+u.completion_tokens*1e-5
-        json.dump(dict(window={k: v for k, v in w.items() if k != "prompt"}, response=d, usage=u.model_dump()), open(tgt, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        kw = dict(temperature=0, max_tokens=4000) if MODEL.startswith("gpt-4") else dict(reasoning_effort=EFFORT, max_completion_tokens=32000)  # reasoning models: no temperature
+        r = client.chat.completions.create(model=MODEL, response_format=schema(w["candidates"]), messages=[{"role": "user", "content": content}], **kw)
+        d = json.loads(r.choices[0].message.content); u = r.usage; pin, pout = PRICE[MODEL]; cost += u.prompt_tokens*pin+u.completion_tokens*pout
+        json.dump(dict(model=r.model, effort=None if MODEL.startswith("gpt-4") else EFFORT, window={k: v for k, v in w.items() if k != "prompt"}, response=d, usage=u.model_dump()),
+                  open(tgt, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(w["entity"], w["interval"], "anomalous", sum(v["is_anomaly"] for v in d["channel_judgments"].values()), "/", len(w["candidates"]), f"${cost:.2f}", flush=True)
 
 

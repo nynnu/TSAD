@@ -1,0 +1,195 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 14,
+  "start": 20761,
+  "end": 20884,
+  "lo": 20661,
+  "step": 2,
+  "n": 162,
+  "candidates": [
+   0,
+   3,
+   6,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "neighbours": {
+   "0": [
+    15723,
+    17946,
+    19243,
+    16839,
+    13557
+   ],
+   "3": [
+    15710,
+    19209,
+    25910,
+    265,
+    3025
+   ],
+   "6": [
+    10323,
+    10646,
+    8429,
+    7774,
+    9344
+   ],
+   "8": [
+    27429,
+    17946,
+    16839,
+    25989,
+    24555
+   ],
+   "9": [
+    16651,
+    15557,
+    17814,
+    19371,
+    7318
+   ],
+   "11": [
+    22586,
+    963,
+    10630,
+    24123,
+    20302
+   ],
+   "12": [
+    16645,
+    24361,
+    25795,
+    19049,
+    15557
+   ],
+   "13": [
+    27429,
+    16839,
+    17946,
+    25989,
+    24555
+   ],
+   "14": [
+    26535,
+    22837,
+    4362,
+    27339,
+    18986
+   ]
+  },
+  "images": [
+   "machine-1-1_iv14_p1.png",
+   "machine-1-1_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 108
+     },
+     {
+      "start": 154,
+      "end": 157
+     }
+    ],
+    "reason": "The upward step near 62 recurs in the grey traces, but blue makes two unusually deep, brief drops from the upper plateau."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the same overall decline and small oscillations as the grey traces, with no departure beyond usual variation."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue shows a gradual rise with a few brief bumps, all within the variation of the grey traces."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near 62 also appears in the grey traces, and the later isolated spikes do not exceed usual variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue stays near baseline between isolated spikes, and the grey traces show comparable spikes, including near the end."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 61,
+      "end": 161
+     }
+    ],
+    "reason": "Blue begins making repeated upward bursts near 62, with peaks well above the grey traces around 106–119, at 131, and again through the end of the window."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 61,
+      "end": 64
+     },
+     {
+      "start": 104,
+      "end": 143
+     }
+    ],
+    "reason": "Blue has a tall, narrow spike near 62 that is absent from the grey traces, followed later by a cluster of elevated peaks that includes a distinct spike at 131."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 109
+     }
+    ],
+    "reason": "The spike near 62 recurs in the grey traces, but the sharp blue peak at 107 exceeds their usual variation."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 61,
+      "end": 64
+     },
+     {
+      "start": 86,
+      "end": 161
+     }
+    ],
+    "reason": "Blue shows a sharp spike near 62 and then a series of upward bursts from about 87 through the end that the grey traces do not reproduce as a sequence."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1223,
+  "prompt_tokens": 4556,
+  "total_tokens": 5779,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 634,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4553,
+   "cached_tokens": 0
+  }
+ }
+}

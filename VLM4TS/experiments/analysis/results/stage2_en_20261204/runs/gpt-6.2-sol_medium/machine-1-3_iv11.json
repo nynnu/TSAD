@@ -1,0 +1,345 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 11,
+  "start": 18441,
+  "end": 18498,
+  "lo": 18341,
+  "step": 1,
+  "n": 257,
+  "candidates": [
+   0,
+   1,
+   2,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   27,
+   30,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    8261,
+    15645,
+    17047,
+    22695,
+    3952
+   ],
+   "1": [
+    15489,
+    2505,
+    16954,
+    3957,
+    8261
+   ],
+   "2": [
+    15488,
+    8262,
+    3957,
+    2503,
+    16953
+   ],
+   "18": [
+    8261,
+    13994,
+    15489,
+    3952,
+    2495
+   ],
+   "19": [
+    8261,
+    17047,
+    15645,
+    12772,
+    22694
+   ],
+   "20": [
+    8261,
+    15489,
+    22695,
+    13988,
+    3934
+   ],
+   "21": [
+    8261,
+    15489,
+    22695,
+    3934,
+    13986
+   ],
+   "22": [
+    8261,
+    15487,
+    22675,
+    3931,
+    16902
+   ],
+   "23": [
+    22627,
+    22231,
+    2483,
+    15662,
+    2755
+   ],
+   "24": [
+    15489,
+    12588,
+    16901,
+    22674,
+    14032
+   ],
+   "25": [
+    22620,
+    22231,
+    15662,
+    10688,
+    2755
+   ],
+   "27": [
+    8261,
+    15489,
+    22695,
+    3934,
+    12609
+   ],
+   "30": [
+    8261,
+    15489,
+    13991,
+    22695,
+    12588
+   ],
+   "31": [
+    15489,
+    12577,
+    22659,
+    16903,
+    3900
+   ],
+   "34": [
+    22659,
+    12577,
+    15457,
+    16903,
+    3900
+   ],
+   "35": [
+    22659,
+    12577,
+    15457,
+    16903,
+    3900
+   ]
+  },
+  "images": [
+   "machine-1-3_iv11_p1.png",
+   "machine-1-3_iv11_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 129
+     }
+    ],
+    "reason": "Blue rises into a sharp peak at 127 that overtops every grey trace, then drops back abruptly."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 131
+     }
+    ],
+    "reason": "Blue forms a cluster of upward spikes, with the peaks at 122 and 127 exceeding the grey traces’ usual variation."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 149
+     }
+    ],
+    "reason": "Blue rises to a taller peak than the grey traces at 127 and then tapers gradually back into their band."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 129
+     }
+    ],
+    "reason": "Blue climbs in steps to a sharp peak at 127 well above the grey traces, then falls back abruptly."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 129
+     }
+    ],
+    "reason": "Blue climbs into a narrow peak at 127 far above the grey traces and returns abruptly to its prior level."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 129
+     }
+    ],
+    "reason": "Blue rises unevenly to a spike at 127 much taller than the grey bumps, then quickly returns to the grey band."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 129
+     }
+    ],
+    "reason": "Blue makes a stepped climb to a tall peak at 127 that the grey traces do not match, followed by a sharp drop."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 130
+     }
+    ],
+    "reason": "Blue rises steadily into a narrow peak at 127 well above the grey traces, then quickly rejoins them."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 129
+     },
+     {
+      "start": 190,
+      "end": 192
+     }
+    ],
+    "reason": "Blue shows a tall, narrow spike at 126 and a smaller isolated spike at 191, both beyond usual grey variation."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 129
+     },
+     {
+      "start": 172,
+      "end": 182
+     }
+    ],
+    "reason": "Blue shows a steep spike at 127 and a smaller raised cluster around 175–179 that also exceeds usual grey variation."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 129
+     },
+     {
+      "start": 190,
+      "end": 192
+     }
+    ],
+    "reason": "Blue shows a very narrow spike at 126 and a smaller spike at 191 that just exceeds the grey-to-grey maximum."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 129
+     }
+    ],
+    "reason": "Blue climbs to a sharp peak at 127 well above the grey traces, while its later bumps stay within usual variation."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 114,
+      "end": 129
+     }
+    ],
+    "reason": "Blue ramps up to a short, sharp spike at 127 that exceeds the grey peaks and then drops back into their band."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 129
+     },
+     {
+      "start": 173,
+      "end": 181
+     }
+    ],
+    "reason": "Blue forms a tall spike at 127 and a smaller cluster of peaks around 175–179 that briefly exceeds usual grey variation."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 115,
+      "end": 129
+     }
+    ],
+    "reason": "Blue rises steeply to a narrow peak at 127 far above the grey traces, then immediately returns to their band."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 115,
+      "end": 129
+     }
+    ],
+    "reason": "Blue rises steeply into a narrow spike at 127 that the grey traces do not match, then drops back into their band."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1285,
+  "prompt_tokens": 7383,
+  "total_tokens": 8668,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 251,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

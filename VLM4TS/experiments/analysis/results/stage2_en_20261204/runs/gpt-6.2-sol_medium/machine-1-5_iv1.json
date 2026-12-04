@@ -1,0 +1,238 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 1,
+  "start": 10542,
+  "end": 10757,
+  "lo": 10435,
+  "step": 2,
+  "n": 215,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   9,
+   10,
+   11,
+   18,
+   23,
+   25,
+   29,
+   31
+  ],
+  "neighbours": {
+   "0": [
+    21102,
+    12581,
+    14332,
+    21882,
+    13878
+   ],
+   "1": [
+    21102,
+    12581,
+    14332,
+    13878,
+    21882
+   ],
+   "2": [
+    21102,
+    12581,
+    14332,
+    15457,
+    8350
+   ],
+   "3": [
+    21102,
+    12581,
+    14332,
+    2507,
+    15458
+   ],
+   "5": [
+    11875,
+    6115,
+    355,
+    8995,
+    7555
+   ],
+   "6": [
+    13356,
+    14700,
+    12173,
+    18569,
+    9603
+   ],
+   "9": [
+    21461,
+    11649,
+    7933,
+    485,
+    9809
+   ],
+   "10": [
+    5941,
+    11649,
+    2568,
+    9809,
+    12361
+   ],
+   "11": [
+    4025,
+    2352,
+    5875,
+    3155,
+    11645
+   ],
+   "18": [
+    11324,
+    17635,
+    21572,
+    20326,
+    12038
+   ],
+   "23": [
+    20944,
+    14600,
+    16249,
+    13433,
+    21886
+   ],
+   "25": [
+    20944,
+    14600,
+    16249,
+    13433,
+    12581
+   ],
+   "29": [
+    14035,
+    17635,
+    19075,
+    19795,
+    20515
+   ],
+   "31": [
+    15945,
+    5502,
+    6927,
+    8401,
+    4092
+   ]
+  },
+  "images": [
+   "machine-1-5_iv1_p1.png",
+   "machine-1-5_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same narrow spike near index 95, and the rest of the blue trace stays near the usual low baseline."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show a similarly tall, narrow spike around indices 93–98 and the same flat baseline on either side."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peak near index 96 and its quick decay also appear in the grey traces, with differences within usual variation."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same steep rise near index 96 followed by a gradual decay, with the blue peak and tail within usual variation."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The abrupt step down near index 156 also occurs in the grey traces, and the lower blue level stays within their spread."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 93,
+      "end": 98
+     }
+    ],
+    "reason": "Blue briefly spikes far above the grey traces, then drops back into their usual range."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 156 also appears in the grey traces, and blue otherwise stays near the same flat baseline."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the main spike near index 156, and the smaller blue blip near index 186 is within usual variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 155,
+      "end": 157
+     }
+    ],
+    "reason": "A sharp, isolated blue spike at index 156 rises above the grey fluctuations before quickly returning to their usual range."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue has the same repeated spiky oscillations as the grey traces, and its taller crest near index 96 stays within usual variation."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief cluster of peaks around indices 93–96 also appears in the grey traces, with differences within usual variation."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same brief burst around indices 93–96, and the differences in peak and dip heights stay within usual variation."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue line is flat and identical to the grey traces throughout the window."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 93,
+      "end": 97
+     }
+    ],
+    "reason": "Blue forms a brief double spike near indices 94 and 96 that rises well above the grey oscillations before returning to its usual pattern."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 881,
+  "prompt_tokens": 6345,
+  "total_tokens": 7226,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 132,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6342,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 18,
+  "start": 14564,
+  "end": 14630,
+  "lo": 14464,
+  "step": 1,
+  "n": 266,
+  "candidates": [
+   2,
+   8,
+   9,
+   10,
+   12,
+   16,
+   17,
+   18,
+   19,
+   21,
+   27,
+   31,
+   36
+  ],
+  "neighbours": {
+   "2": [
+    17077,
+    10117,
+    12978,
+    8385,
+    7229
+   ],
+   "8": [
+    5570,
+    15259,
+    14914,
+    16579,
+    4835
+   ],
+   "9": [
+    5029,
+    16579,
+    10593,
+    11329,
+    8582
+   ],
+   "10": [
+    11329,
+    4834,
+    17793,
+    15151,
+    6510
+   ],
+   "12": [
+    5570,
+    15259,
+    9371,
+    14131,
+    16579
+   ],
+   "16": [
+    3277,
+    6324,
+    12143,
+    5037,
+    20458
+   ],
+   "17": [
+    5621,
+    8739,
+    9865,
+    6955,
+    7292
+   ],
+   "18": [
+    12994,
+    15907,
+    7264,
+    10148,
+    18855
+   ],
+   "19": [
+    15905,
+    12994,
+    18855,
+    10148,
+    7264
+   ],
+   "21": [
+    13021,
+    15905,
+    8690,
+    10145,
+    7347
+   ],
+   "27": [
+    13021,
+    15905,
+    10145,
+    8674,
+    7347
+   ],
+   "31": [
+    15904,
+    7560,
+    13060,
+    19356,
+    20250
+   ],
+   "36": [
+    9664,
+    2944,
+    1984,
+    4864,
+    6784
+   ]
+  },
+  "images": [
+   "machine-1-6_iv18_p1.png",
+   "machine-1-6_iv18_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue oscillations and brief peaks stay within the variation shown by the grey traces."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show a similar sharp upward spike near index 139, and the surrounding fluctuations are within their usual variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near indices 138–140 recurs in the grey traces, and the rest of the window is nearly flat."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same narrow spike near index 139, with differences in height and timing within their usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall spike near indices 138–140 also appears in the grey traces, and its deviation is within their usual variation."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief pulse near index 43 matches the recurring grey pulse within usual variation, and the rest of the trace is flat."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace, including its isolated pulse near index 87, is identical to the grey traces."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief downward dip near index 140 stays within grey-to-grey variation, and the later decline is shared by the grey traces."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 139,
+      "end": 141
+     }
+    ],
+    "reason": "The blue trace makes a sharp downward dip centered at index 140 that is deeper than usual grey-to-grey variation, then quickly recovers."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief dip near index 140 and the later upward peak near index 198 both stay within grey-to-grey variation."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short dip near index 140 stays within usual grey-to-grey variation, and the decline that follows is shared by the reference traces."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp downward dip near index 140 also appears in the grey traces, and the later peaks stay within their usual variation."
+   },
+   "36": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 140,
+      "end": 140
+     }
+    ],
+    "reason": "The blue trace has an isolated upward spike at index 140 while all five grey traces remain flat."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 812,
+  "prompt_tokens": 6077,
+  "total_tokens": 6889,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 112,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6074,
+   "cached_tokens": 0
+  }
+ }
+}

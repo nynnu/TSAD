@@ -1,0 +1,154 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 2,
+  "start": 5614,
+  "end": 5671,
+  "lo": 5514,
+  "step": 1,
+  "n": 257,
+  "candidates": [
+   8,
+   11,
+   12,
+   13,
+   14,
+   15,
+   29
+  ],
+  "neighbours": {
+   "8": [
+    11815,
+    276,
+    12331,
+    1156,
+    10322
+   ],
+   "11": [
+    23105,
+    11816,
+    12333,
+    8942,
+    2984
+   ],
+   "12": [
+    23105,
+    11815,
+    20091,
+    10307,
+    12331
+   ],
+   "13": [
+    1564,
+    9804,
+    13154,
+    19934,
+    3114
+   ],
+   "14": [
+    11815,
+    12333,
+    13466,
+    276,
+    7689
+   ],
+   "15": [
+    277,
+    12331,
+    11816,
+    2984,
+    13168
+   ],
+   "29": [
+    2994,
+    2724,
+    5257,
+    4798,
+    7312
+   ]
+  },
+  "images": [
+   "machine-1-4_iv2_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue spike cluster is more concentrated than the grey spikes, but even its tallest peak stays within the channel's usual variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 102,
+      "end": 148
+     },
+     {
+      "start": 163,
+      "end": 166
+     }
+    ],
+    "reason": "A burst of tall upward spikes rises well above the grey traces, and one similarly tall spike recurs near 164 before blue returns to baseline."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace has a cluster of narrow upward spikes, but none departs from the grey references by more than their usual variation."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 127,
+      "end": 129
+     }
+    ],
+    "reason": "The regular spikes mostly match the grey pattern, but the spike at 128 is unusually tall."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace shows a burst of upward spikes, but the grey traces also show sharp peaks and the deviations stay within usual variation."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 115
+     },
+     {
+      "start": 127,
+      "end": 130
+     }
+    ],
+    "reason": "Two narrow peaks stand out from the smaller spikes, with the peak at 113 reaching the grey-reference limit and the one at 128 exceeding it."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief upward steps and the later plateau stay at levels already present in the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 878,
+  "prompt_tokens": 3704,
+  "total_tokens": 4582,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 435,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3701,
+   "cached_tokens": 0
+  }
+ }
+}

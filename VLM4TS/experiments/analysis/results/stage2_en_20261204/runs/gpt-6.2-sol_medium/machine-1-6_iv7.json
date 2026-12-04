@@ -1,0 +1,246 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 7,
+  "start": 4188,
+  "end": 4235,
+  "lo": 4088,
+  "step": 1,
+  "n": 247,
+  "candidates": [
+   4,
+   8,
+   13,
+   16,
+   17,
+   21,
+   22,
+   23,
+   24,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "4": [
+    2975,
+    22480,
+    21922,
+    23424,
+    22180
+   ],
+   "8": [
+    4352,
+    5216,
+    2520,
+    3079,
+    23088
+   ],
+   "13": [
+    21492,
+    5216,
+    4345,
+    7500,
+    1248
+   ],
+   "16": [
+    12050,
+    4944,
+    6231,
+    13019,
+    20365
+   ],
+   "17": [
+    488,
+    10340,
+    11550,
+    14195,
+    8677
+   ],
+   "21": [
+    1387,
+    10386,
+    2634,
+    2973,
+    8
+   ],
+   "22": [
+    1091,
+    2143,
+    555,
+    2459,
+    2951
+   ],
+   "23": [
+    13375,
+    10458,
+    6243,
+    8421,
+    11441
+   ],
+   "24": [
+    1091,
+    2464,
+    5330,
+    23038,
+    2948
+   ],
+   "31": [
+    22987,
+    18062,
+    6612,
+    16689,
+    2548
+   ],
+   "34": [
+    21541,
+    1350,
+    2576,
+    2979,
+    22755
+   ],
+   "35": [
+    21541,
+    1350,
+    2576,
+    2979,
+    22755
+   ]
+  },
+  "images": [
+   "machine-1-6_iv7_p1.png",
+   "machine-1-6_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 97,
+      "end": 150
+     }
+    ],
+    "reason": "The blue rise lags the grey ramp and briefly drops back near its starting level before catching up; the high plateau itself also appears in grey."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 123,
+      "end": 150
+     }
+    ],
+    "reason": "A sharp upward spike leads into a sustained burst of high oscillations that the grey traces do not show."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 123,
+      "end": 150
+     }
+    ],
+    "reason": "A tall spike is followed by a cluster of elevated oscillations that the grey traces do not sustain, even though individual deviations stay below the grey-to-grey maximum."
+   },
+   "16": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 35,
+      "end": 35
+     }
+    ],
+    "reason": "The narrow spike near index 35 has a small unmatched deviation, while the later spike matches the grey references."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated narrow spikes do not exceed the variation seen among the grey references, and the baseline stays flat."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief dips and upward spikes are comparable to fluctuations in the grey traces and do not form a sustained departure."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 94
+     },
+     {
+      "start": 121,
+      "end": 150
+     }
+    ],
+    "reason": "Blue starts on a sustained low plateau beneath the grey traces, then later jumps to a high, uneven plateau that the references do not reach."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The abrupt drops and subsequent low plateau recur in the grey traces, though the steps occur at different indices."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 150
+     }
+    ],
+    "reason": "A sharp spike rises above the grey traces and is followed by an elevated, uneven level before blue returns to their range."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 150
+     }
+    ],
+    "reason": "A tall spike leads into a sustained high, oscillating level that is not present in the grey traces."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 147
+     }
+    ],
+    "reason": "Blue shifts abruptly to a sustained band of high oscillations that no grey trace maintains, despite the individual deviations staying below the grey-to-grey maximum."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 147
+     }
+    ],
+    "reason": "Blue shows an abrupt jump into a sustained burst of high oscillations, while the grey traces show only shorter excursions to comparable levels."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1920,
+  "prompt_tokens": 5677,
+  "total_tokens": 7597,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1177,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5674,
+   "cached_tokens": 0
+  }
+ }
+}

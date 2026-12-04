@@ -1,0 +1,191 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 3,
+  "start": 3695,
+  "end": 3756,
+  "lo": 3595,
+  "step": 1,
+  "n": 261,
+  "candidates": [
+   0,
+   5,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   15,
+   32
+  ],
+  "neighbours": {
+   "0": [
+    9355,
+    21922,
+    20516,
+    13327,
+    20841
+   ],
+   "5": [
+    13684,
+    12245,
+    19446,
+    21862,
+    13422
+   ],
+   "8": [
+    9355,
+    12246,
+    13675,
+    21780,
+    22175
+   ],
+   "9": [
+    10774,
+    5396,
+    15897,
+    16525,
+    2132
+   ],
+   "11": [
+    12241,
+    18611,
+    17511,
+    21605,
+    22817
+   ],
+   "12": [
+    9355,
+    12246,
+    13675,
+    22175,
+    21780
+   ],
+   "13": [
+    12246,
+    23351,
+    21780,
+    22175,
+    2154
+   ],
+   "14": [
+    9352,
+    12241,
+    21871,
+    3288,
+    11741
+   ],
+   "15": [
+    18611,
+    7016,
+    12242,
+    9353,
+    13673
+   ],
+   "32": [
+    3062,
+    3907,
+    3325,
+    2801,
+    4168
+   ]
+  },
+  "images": [
+   "machine-1-7_iv3_p1.png",
+   "machine-1-7_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief burst of upward spikes near 124–131 has counterparts in the grey traces and stays within their usual variation."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp drop to a lower level followed by a gradual rise also appears in the grey traces."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The spike cluster near 124–138 resembles the grey spike clusters after allowing for timing offsets, and its deviations stay within the reference variation."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 190,
+      "end": 193
+     }
+    ],
+    "reason": "The isolated upward spike near 191 exceeds the grey-to-grey deviation maximum, while the other spikes stay within it."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 125,
+      "end": 136
+     }
+    ],
+    "reason": "A short burst of upward spikes, with peaks at 127 and 129, rises above the usual grey variation before settling back."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The burst of upward spikes near 124–138 has similar bursts in the grey traces and stays within their usual variation."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 123,
+      "end": 139
+     }
+    ],
+    "reason": "The sharp upward spike at 125 and a smaller follow-up spike at 138 both exceed the usual grey variation."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 124,
+      "end": 138
+     }
+    ],
+    "reason": "A tight cluster of upward spikes peaks at 127 and 129 above the usual grey variation, then drops back toward the baseline."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief cluster of upward spikes near 127–138 has counterparts in the grey traces and stays within their usual variation."
+   },
+   "32": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace holds a steady upper level with brief downward notches, both of which recur in the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1037,
+  "prompt_tokens": 4824,
+  "total_tokens": 5861,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 479,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4821,
+   "cached_tokens": 0
+  }
+ }
+}

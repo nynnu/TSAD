@@ -1,0 +1,341 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 8,
+  "start": 17029,
+  "end": 17323,
+  "lo": 16882,
+  "step": 2,
+  "n": 294,
+  "candidates": [
+   0,
+   2,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   25,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "neighbours": {
+   "0": [
+    14905,
+    11943,
+    13220,
+    15722,
+    21832
+   ],
+   "2": [
+    14902,
+    11945,
+    13223,
+    15692,
+    21825
+   ],
+   "18": [
+    14878,
+    11928,
+    13221,
+    15691,
+    21834
+   ],
+   "19": [
+    14879,
+    11942,
+    13221,
+    15724,
+    21838
+   ],
+   "20": [
+    14904,
+    11942,
+    13221,
+    15722,
+    21835
+   ],
+   "21": [
+    14904,
+    11942,
+    13221,
+    15723,
+    21837
+   ],
+   "22": [
+    20861,
+    26313,
+    4432,
+    7756,
+    14458
+   ],
+   "23": [
+    14923,
+    15807,
+    10995,
+    11978,
+    21920
+   ],
+   "25": [
+    14923,
+    15807,
+    10995,
+    11978,
+    21920
+   ],
+   "27": [
+    14904,
+    11942,
+    13221,
+    15722,
+    21835
+   ],
+   "28": [
+    4882,
+    82,
+    1762,
+    2962,
+    8242
+   ],
+   "29": [
+    5336,
+    12506,
+    13556,
+    14285,
+    19844
+   ],
+   "30": [
+    14905,
+    11942,
+    13221,
+    15723,
+    21837
+   ],
+   "31": [
+    15717,
+    11940,
+    13241,
+    14658,
+    21859
+   ],
+   "32": [
+    25035,
+    19383,
+    22882,
+    1035,
+    2002
+   ],
+   "33": [
+    19383,
+    25035,
+    23277,
+    22377,
+    926
+   ]
+  },
+  "images": [
+   "machine-3-8_iv8_p1.png",
+   "machine-3-8_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 195
+     }
+    ],
+    "reason": "The blue line makes a broad, jagged rise with two peaks well above the grey lines before returning to their range."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 97,
+      "end": 198
+     }
+    ],
+    "reason": "The blue line rises into a sustained double peak that is much higher than the broader humps in the grey lines."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 195
+     }
+    ],
+    "reason": "The blue line forms a broad rise with two high peaks and a sharp dip between them, while the grey lines stay much lower."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 195
+     }
+    ],
+    "reason": "The blue line climbs into a jagged crest with two peaks above the grey lines, then drops back into their range."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 195
+     }
+    ],
+    "reason": "The blue line rises well above the grey lines and forms two tall peaks separated by a sharp drop."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 195
+     }
+    ],
+    "reason": "The blue line shows a sustained, uneven rise with two peaks much higher than the grey lines reach."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 151,
+      "end": 155
+     },
+     {
+      "start": 167,
+      "end": 168
+     }
+    ],
+    "reason": "Two brief upward bursts, the second taller than the first, stand well above the small bumps in the grey lines."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 150,
+      "end": 156
+     },
+     {
+      "start": 166,
+      "end": 170
+     }
+    ],
+    "reason": "The blue line has two sharp upward spikes followed by brief dips below its baseline, unlike the nearly flat grey lines."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 150,
+      "end": 156
+     },
+     {
+      "start": 166,
+      "end": 170
+     }
+    ],
+    "reason": "Two sharp blue spikes and their brief downward overshoots stand out against the nearly flat grey lines."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 195
+     }
+    ],
+    "reason": "The blue line makes a broad, jagged rise with two peaks that extend well above the grey lines."
+   },
+   "28": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 167,
+      "end": 167
+     }
+    ],
+    "reason": "The blue line has a single upward spike while all five grey lines remain flat."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 168,
+      "end": 168
+     }
+    ],
+    "reason": "The blue line briefly spikes above zero while the grey lines stay flat."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 195
+     }
+    ],
+    "reason": "The blue line stays elevated through a jagged double peak that rises well above the grey lines."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 195
+     }
+    ],
+    "reason": "The blue line shifts to a higher level and produces two sharp spikes before returning to the grey lines' baseline."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 167,
+      "end": 167
+     }
+    ],
+    "reason": "The tall spike at 167 exceeds the grey lines' usual variation, while the smaller nearby pulses do not."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 167,
+      "end": 167
+     }
+    ],
+    "reason": "A single tall blue spike stands out from the small fluctuations shared with the grey lines."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1272,
+  "prompt_tokens": 7383,
+  "total_tokens": 8655,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 302,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

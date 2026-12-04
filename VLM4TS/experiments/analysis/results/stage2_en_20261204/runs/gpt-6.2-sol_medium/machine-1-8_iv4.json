@@ -1,0 +1,225 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 4,
+  "start": 8801,
+  "end": 8931,
+  "lo": 8701,
+  "step": 2,
+  "n": 165,
+  "candidates": [
+   1,
+   2,
+   8,
+   9,
+   12,
+   18,
+   19,
+   20,
+   21,
+   27,
+   30,
+   31,
+   35
+  ],
+  "neighbours": {
+   "1": [
+    5822,
+    7263,
+    15900,
+    17347,
+    6807
+   ],
+   "2": [
+    5822,
+    7263,
+    15904,
+    17347,
+    6808
+   ],
+   "8": [
+    15484,
+    22687,
+    16956,
+    8105,
+    11549
+   ],
+   "9": [
+    2514,
+    643,
+    3504,
+    18678,
+    4762
+   ],
+   "12": [
+    15484,
+    16956,
+    22687,
+    19367,
+    18774
+   ],
+   "18": [
+    2941,
+    7261,
+    5821,
+    17341,
+    15901
+   ],
+   "19": [
+    5821,
+    14461,
+    7261,
+    23101,
+    2941
+   ],
+   "20": [
+    7261,
+    2941,
+    5821,
+    17341,
+    14461
+   ],
+   "21": [
+    5821,
+    7261,
+    17341,
+    2941,
+    14461
+   ],
+   "27": [
+    7261,
+    2941,
+    5821,
+    17341,
+    14461
+   ],
+   "30": [
+    7261,
+    5821,
+    17341,
+    2941,
+    14461
+   ],
+   "31": [
+    14461,
+    4380,
+    7260,
+    5822,
+    2938
+   ],
+   "35": [
+    14461,
+    4379,
+    7258,
+    5822,
+    2935
+   ]
+  },
+  "images": [
+   "machine-1-8_iv4_p1.png",
+   "machine-1-8_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace shows the same rise, jagged peaks, and return to baseline as the grey traces."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad hump and its local dips are consistent with the shape and spread of the grey traces."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near index 106 is visually prominent, but a grey trace shows a comparable spike."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 104,
+      "end": 106
+     }
+    ],
+    "reason": "Blue briefly spikes far above the otherwise flat baseline, with no grey spike of comparable height."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow blue spike near index 106 has a comparable counterpart among the grey traces."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The step up, uneven plateau, and sharp drop all recur in the grey traces."
+   },
+   "19": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue runs near the low side of the grey plateau but follows the same step up and subsequent decline."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The elevated plateau and sharp drop match the grey traces, with only brief local differences."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The rise, slightly uneven plateau, and drop follow the recurring grey pattern."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue step up, plateau, and return toward baseline track the grey traces."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue plateau has small dips but otherwise follows the same rise and fall as the grey traces."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 71,
+      "end": 82
+     }
+    ],
+    "reason": "Blue briefly flattens below the grey traces midway through the rise, then catches up near the crest."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 72,
+      "end": 82
+     }
+    ],
+    "reason": "The blue climb stalls below the grey traces for several indices before resuming toward the crest."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1301,
+  "prompt_tokens": 6262,
+  "total_tokens": 7563,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 675,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6259,
+   "cached_tokens": 0
+  }
+ }
+}

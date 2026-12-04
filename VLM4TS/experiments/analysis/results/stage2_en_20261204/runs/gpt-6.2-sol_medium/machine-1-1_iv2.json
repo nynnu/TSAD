@@ -1,0 +1,169 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 2,
+  "start": 7616,
+  "end": 7663,
+  "lo": 7516,
+  "step": 1,
+  "n": 247,
+  "candidates": [
+   1,
+   6,
+   8,
+   9,
+   11,
+   12,
+   14,
+   32
+  ],
+  "neighbours": {
+   "1": [
+    9016,
+    26102,
+    10463,
+    1822,
+    23232
+   ],
+   "6": [
+    8275,
+    9969,
+    9250,
+    7763,
+    20434
+   ],
+   "8": [
+    11829,
+    13243,
+    8945,
+    10377,
+    4603
+   ],
+   "9": [
+    17375,
+    16172,
+    8368,
+    192,
+    13076
+   ],
+   "11": [
+    11805,
+    14667,
+    10357,
+    23166,
+    21830
+   ],
+   "12": [
+    8918,
+    11805,
+    21830,
+    399,
+    10367
+   ],
+   "14": [
+    11829,
+    13243,
+    8935,
+    10375,
+    4631
+   ],
+   "32": [
+    20767,
+    21886,
+    19309,
+    3184,
+    10429
+   ]
+  },
+  "images": [
+   "machine-1-1_iv2_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The irregular fluctuations and brief peaks are similar to those in the grey traces and stay within usual variation."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace rises more gently than the grey traces and ends below them, but the separation stays within their usual variation."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 121
+     }
+    ],
+    "reason": "A sharp upward spike at 121 exceeds the grey traces' usual variation, and the trace returns to its usual level at the next tick."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 122
+     }
+    ],
+    "reason": "The two-tick upward spike is much taller than the small spikes in the grey traces."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 122
+     }
+    ],
+    "reason": "A tall two-tick upward spike stands well above the low-level fluctuations in the grey traces."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 122
+     }
+    ],
+    "reason": "A sharp two-tick upward spike interrupts the small level changes shared by the blue and grey traces."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 121
+     }
+    ],
+    "reason": "An isolated upward spike at 121 rises far above the grey traces, with a return to usual variation at the next tick."
+   },
+   "32": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow pulses match the recurring pulse pattern in the grey traces under the allowed timing offsets."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 445,
+  "prompt_tokens": 3787,
+  "total_tokens": 4232,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3784,
+   "cached_tokens": 0
+  }
+ }
+}

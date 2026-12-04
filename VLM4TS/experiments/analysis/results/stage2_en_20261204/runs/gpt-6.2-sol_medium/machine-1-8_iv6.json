@@ -1,0 +1,264 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 6,
+  "start": 16985,
+  "end": 17207,
+  "lo": 16874,
+  "step": 2,
+  "n": 222,
+  "candidates": [
+   3,
+   5,
+   6,
+   8,
+   10,
+   12,
+   15,
+   18,
+   21,
+   24,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "3": [
+    6791,
+    5358,
+    8232,
+    9675,
+    17333
+   ],
+   "5": [
+    6134,
+    2534,
+    20534,
+    21374,
+    19814
+   ],
+   "6": [
+    5054,
+    6854,
+    2174,
+    5534,
+    16394
+   ],
+   "8": [
+    15402,
+    14010,
+    18307,
+    21194,
+    6787
+   ],
+   "10": [
+    11234,
+    21494,
+    19814,
+    8414,
+    20654
+   ],
+   "12": [
+    15402,
+    22605,
+    8363,
+    19285,
+    18692
+   ],
+   "15": [
+    4346,
+    7231,
+    9672,
+    5098,
+    1392
+   ],
+   "18": [
+    12554,
+    13994,
+    5354,
+    8234,
+    3912
+   ],
+   "21": [
+    8234,
+    13994,
+    5354,
+    12556,
+    6794
+   ],
+   "24": [
+    15435,
+    22639,
+    6794,
+    13994,
+    12557
+   ],
+   "29": [
+    6795,
+    15435,
+    13996,
+    22640,
+    5353
+   ],
+   "30": [
+    8234,
+    13994,
+    5354,
+    12556,
+    6794
+   ],
+   "31": [
+    15433,
+    18313,
+    22639,
+    6795,
+    13994
+   ],
+   "34": [
+    15434,
+    18313,
+    22639,
+    6795,
+    13995
+   ],
+   "35": [
+    15434,
+    18313,
+    22638,
+    6795,
+    13995
+   ]
+  },
+  "images": [
+   "machine-1-8_iv6_p1.png",
+   "machine-1-8_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad rise and fall recur in the grey traces, and the lower blue tail stays within the channel’s usual variation."
+   },
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 126
+     }
+    ],
+    "reason": "A sharp upward spike is immediately followed by a low, flat trough that the grey traces do not show."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 127
+     }
+    ],
+    "reason": "The grey traces show a nearby upward spike, but only blue follows it with a deep, flat-bottomed drop."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 147 also appears in the grey traces."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 117
+     },
+     {
+      "start": 121,
+      "end": 121
+     }
+    ],
+    "reason": "The upward spikes at indices 117 and 121 exceed the usual spike variation, especially the much taller second spike."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and isolated spike near index 147 both recur in the grey traces."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow spike near index 122 has a grey counterpart and stays within the channel’s usual spike variation."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the same broad rise, decline, and small oscillations as the grey traces."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad peak, gradual decline, and late drop all recur in the grey traces."
+   },
+   "24": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The rounded peak and later step down match the grey traces, with only modest level differences."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 75,
+      "end": 97
+     },
+     {
+      "start": 176,
+      "end": 221
+     }
+    ],
+    "reason": "Blue rises to a broader, higher crest than the grey traces and later settles onto a lower plateau that persists to the end of the window."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The rise, broad peak, and uneven decline follow the same shape and level as the grey traces."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The rounded crest and late step down recur in the grey traces, and the slightly higher blue crest is within usual variation."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad peak, tapering decline, and later step down are all present in the grey traces."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue tracks the grey traces through the broad peak, gradual decline, and late step down."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1246,
+  "prompt_tokens": 7115,
+  "total_tokens": 8361,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 471,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7112,
+   "cached_tokens": 0
+  }
+ }
+}

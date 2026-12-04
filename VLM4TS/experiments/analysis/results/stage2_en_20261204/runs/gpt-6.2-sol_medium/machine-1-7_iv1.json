@@ -1,0 +1,252 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 1,
+  "start": 815,
+  "end": 893,
+  "lo": 715,
+  "step": 1,
+  "n": 278,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "neighbours": {
+   "0": [
+    15118,
+    19438,
+    7824,
+    5722,
+    8438
+   ],
+   "1": [
+    15116,
+    19436,
+    7326,
+    18606,
+    14539
+   ],
+   "2": [
+    19436,
+    15117,
+    8684,
+    7012,
+    7326
+   ],
+   "3": [
+    19436,
+    15117,
+    8684,
+    7012,
+    7326
+   ],
+   "5": [
+    18005,
+    15118,
+    19440,
+    3588,
+    13679
+   ],
+   "6": [
+    8667,
+    18007,
+    15115,
+    5751,
+    14793
+   ],
+   "8": [
+    15116,
+    19436,
+    7825,
+    8436,
+    5720
+   ],
+   "9": [
+    19436,
+    14578,
+    5138,
+    8676,
+    5471
+   ],
+   "10": [
+    22361,
+    16600,
+    12290,
+    2207,
+    7968
+   ],
+   "11": [
+    13672,
+    15114,
+    19433,
+    17998,
+    3594
+   ],
+   "12": [
+    7824,
+    15116,
+    19436,
+    17996,
+    8435
+   ],
+   "13": [
+    19438,
+    3595,
+    15118,
+    12246,
+    13675
+   ],
+   "14": [
+    7824,
+    15117,
+    19437,
+    13672,
+    17998
+   ],
+   "15": [
+    15116,
+    19437,
+    17995,
+    13672,
+    3595
+   ]
+  },
+  "images": [
+   "machine-1-7_iv1_p1.png",
+   "machine-1-7_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 124,
+      "end": 137
+     }
+    ],
+    "reason": "Blue shows a cluster of sharp peaks that repeatedly rise above the comparable grey peaks before dropping back to baseline."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The burst of narrow blue peaks is comparable in shape and height to bursts in the grey traces."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp rise and gradual decay recur in the grey traces with comparable peak heights."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 133,
+      "end": 162
+     }
+    ],
+    "reason": "The blue peak rises distinctly above the grey peaks and stays elevated through much of the decay."
+   },
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 146,
+      "end": 277
+     }
+    ],
+    "reason": "The grey traces also step down, but blue drops to a distinctly lower level and stays below them through the end of the window."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The downward step and subsequent flat level are both represented in the grey traces."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 124,
+      "end": 139
+     }
+    ],
+    "reason": "Blue jumps early into a nearly flat high plateau, whereas the comparable grey bursts rise later or fluctuate more."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The main narrow spike and smaller surrounding pulses remain within the variation shown by the grey traces."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 124,
+      "end": 146
+     },
+     {
+      "start": 189,
+      "end": 205
+     }
+    ],
+    "reason": "Blue shows two groups of spikes that stand out from the nearly flat grey traces, with the largest around indices 139 and 189."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad, jagged burst recurs in the grey traces, and the earlier elevated wiggles stay within the observed variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The abrupt rise to a high plateau and subsequent drop also appear in the grey traces, with differing plateau lengths."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The initial sharp spike and the smaller peaks that follow are comparable to the grey bursts."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The cluster of tall peaks and rapid return to a low level recur in the grey traces."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief burst with multiple peaks falls within the grey traces' variation in timing and height."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1029,
+  "prompt_tokens": 6530,
+  "total_tokens": 7559,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 307,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6527,
+   "cached_tokens": 0
+  }
+ }
+}

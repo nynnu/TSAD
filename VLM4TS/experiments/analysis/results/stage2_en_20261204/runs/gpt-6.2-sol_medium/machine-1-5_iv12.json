@@ -1,0 +1,248 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 12,
+  "start": 21118,
+  "end": 21149,
+  "lo": 21018,
+  "step": 1,
+  "n": 231,
+  "candidates": [
+   6,
+   9,
+   10,
+   12,
+   18,
+   19,
+   20,
+   23,
+   24,
+   25,
+   34,
+   35
+  ],
+  "neighbours": {
+   "6": [
+    15175,
+    12832,
+    17068,
+    14787,
+    21651
+   ],
+   "9": [
+    8213,
+    11929,
+    10920,
+    765,
+    10089
+   ],
+   "10": [
+    17915,
+    19355,
+    20048,
+    16475,
+    22235
+   ],
+   "12": [
+    15248,
+    18908,
+    20216,
+    21948,
+    22428
+   ],
+   "18": [
+    22417,
+    1620,
+    8109,
+    1161,
+    12373
+   ],
+   "19": [
+    1263,
+    1620,
+    9801,
+    18021,
+    15268
+   ],
+   "20": [
+    22417,
+    1467,
+    1212,
+    13772,
+    18021
+   ],
+   "23": [
+    10871,
+    10318,
+    13506,
+    14673,
+    21959
+   ],
+   "24": [
+    8058,
+    19619,
+    17766,
+    8896,
+    7548
+   ],
+   "25": [
+    10871,
+    10318,
+    13506,
+    14673,
+    21959
+   ],
+   "34": [
+    22366,
+    13818,
+    10974,
+    19619,
+    12317
+   ],
+   "35": [
+    22366,
+    13818,
+    10974,
+    19619,
+    12317
+   ]
+  },
+  "images": [
+   "machine-1-5_iv12_p1.png",
+   "machine-1-5_iv12_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The peaks near 117 and 183 stand out visually, but neither exceeds the variation seen among the grey traces."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near 32 and the small bump near 120 both fall within the grey traces' usual variation."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 31,
+      "end": 33
+     }
+    ],
+    "reason": "The narrow spike centered at 32 rises above the grey traces' usual spike variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and the isolated spike near 146 match the grey traces exactly."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     },
+     {
+      "start": 195,
+      "end": 197
+     }
+    ],
+    "reason": "The regular oscillation is interrupted by unusually tall spikes at 120 and 196."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     },
+     {
+      "start": 195,
+      "end": 197
+     }
+    ],
+    "reason": "The peaks at 120 and 196 rise above the grey traces' usual oscillation."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     },
+     {
+      "start": 219,
+      "end": 224
+     }
+    ],
+    "reason": "The oscillation shows a brief dip followed by a sharp spike at 120 and a later stretch of raised troughs around 219–224."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad spike around 112–120 also appears in the grey traces, and its deviation is within their usual variation."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     },
+     {
+      "start": 219,
+      "end": 224
+     }
+    ],
+    "reason": "An unusually tall spike at 120 and a later stretch of raised troughs around 219–224 break the recurring oscillation."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad spike around 112–120 matches a recurring grey-trace shape and stays within its usual variation."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     }
+    ],
+    "reason": "A narrow spike at 120 exceeds the usual height of the recurring oscillation."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     }
+    ],
+    "reason": "A narrow spike at 120 rises above the grey traces' usual oscillation before the pattern resumes."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1029,
+  "prompt_tokens": 5492,
+  "total_tokens": 6521,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 329,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5489,
+   "cached_tokens": 0
+  }
+ }
+}

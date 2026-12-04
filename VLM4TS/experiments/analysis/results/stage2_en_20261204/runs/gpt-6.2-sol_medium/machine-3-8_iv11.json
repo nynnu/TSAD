@@ -1,0 +1,243 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 11,
+  "start": 22873,
+  "end": 23068,
+  "lo": 22773,
+  "step": 2,
+  "n": 198,
+  "candidates": [
+   5,
+   6,
+   9,
+   10,
+   11,
+   12,
+   15,
+   20,
+   21,
+   24,
+   27,
+   29,
+   30
+  ],
+  "neighbours": {
+   "5": [
+    23249,
+    23644,
+    27931,
+    24237,
+    27536
+   ],
+   "6": [
+    19833,
+    18048,
+    19173,
+    21918,
+    18445
+   ],
+   "9": [
+    25711,
+    27283,
+    21764,
+    26294,
+    23627
+   ],
+   "10": [
+    9735,
+    13335,
+    10575,
+    12795,
+    30
+   ],
+   "11": [
+    7330,
+    13930,
+    5921,
+    25982,
+    20820
+   ],
+   "12": [
+    8905,
+    13170,
+    19253,
+    5400,
+    7500
+   ],
+   "15": [
+    9735,
+    13335,
+    12795,
+    10575,
+    30
+   ],
+   "20": [
+    20355,
+    11382,
+    17645,
+    20962,
+    19827
+   ],
+   "21": [
+    20354,
+    11382,
+    17645,
+    20961,
+    19824
+   ],
+   "24": [
+    13935,
+    4544,
+    4964,
+    10634,
+    27453
+   ],
+   "27": [
+    20355,
+    11382,
+    17645,
+    20962,
+    19827
+   ],
+   "29": [
+    8685,
+    11385,
+    16321,
+    15605,
+    5279
+   ],
+   "30": [
+    20354,
+    11382,
+    17645,
+    20961,
+    19824
+   ]
+  },
+  "images": [
+   "machine-3-8_iv11_p1.png",
+   "machine-3-8_iv11_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 101,
+      "end": 197
+     }
+    ],
+    "reason": "Blue steps sharply upward near index 101 and stays above the grey traces through the end of the window."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's brief spikes stand out locally, but the grey traces show similar sharp excursions and the deviations stay within reference variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's narrow spikes and short flat-topped pulses recur in the grey traces at comparable heights."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 103
+     },
+     {
+      "start": 108,
+      "end": 110
+     }
+    ],
+    "reason": "A very tall spike at index 101 and a smaller spike near 109 both exceed the usual grey-trace variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 13,
+      "end": 15
+     }
+    ],
+    "reason": "The narrow spike near index 14 rises much higher than the nearby grey peaks."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 197
+     }
+    ],
+    "reason": "Blue repeatedly produces higher pulses than the grey traces from the start to the end of the window, with the largest peaks near indices 14, 66, 69, and 105."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 103
+     },
+     {
+      "start": 108,
+      "end": 110
+     }
+    ],
+    "reason": "Blue has a dominant spike at index 101 and a smaller spike near 109, both outside the usual grey-trace variation."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The early drop and subsequent low, flat stretch follow the same shape as the grey traces."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue follows the recurring steep initial drop and gradual flattening seen in the grey traces."
+   },
+   "24": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief, fixed-height pulses return immediately to baseline and do not exceed the largest differences among the grey traces."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The initial drop and long, nearly flat tail match the grey pattern, and the small bump near index 101 stays within usual variation."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated, equal-height pulses reach but do not exceed the reference variation, with no sustained change in the baseline."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's steep early drop and subsequent flattening track the shape of the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1727,
+  "prompt_tokens": 6262,
+  "total_tokens": 7989,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1001,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6259,
+   "cached_tokens": 0
+  }
+ }
+}

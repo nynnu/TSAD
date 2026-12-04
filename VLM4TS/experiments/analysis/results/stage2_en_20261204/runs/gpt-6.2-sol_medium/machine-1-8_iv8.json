@@ -1,0 +1,348 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 8,
+  "start": 18847,
+  "end": 19003,
+  "lo": 18747,
+  "step": 2,
+  "n": 178,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   12,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25,
+   27,
+   30,
+   31
+  ],
+  "neighbours": {
+   "0": [
+    15891,
+    5811,
+    7246,
+    8689,
+    4369
+   ],
+   "1": [
+    15890,
+    7242,
+    5804,
+    8687,
+    4367
+   ],
+   "2": [
+    7242,
+    15890,
+    5806,
+    8686,
+    4364
+   ],
+   "3": [
+    15887,
+    7242,
+    5805,
+    8683,
+    4362
+   ],
+   "6": [
+    7347,
+    2906,
+    2486,
+    18147,
+    6086
+   ],
+   "12": [
+    22660,
+    15457,
+    16929,
+    8418,
+    19340
+   ],
+   "18": [
+    23071,
+    2910,
+    12989,
+    15872,
+    8670
+   ],
+   "19": [
+    15893,
+    13008,
+    23091,
+    17333,
+    2927
+   ],
+   "20": [
+    23073,
+    2910,
+    12993,
+    15875,
+    8670
+   ],
+   "21": [
+    15887,
+    23084,
+    12997,
+    2914,
+    17329
+   ],
+   "22": [
+    23092,
+    17340,
+    22653,
+    14462,
+    15446
+   ],
+   "24": [
+    17326,
+    23085,
+    13007,
+    15890,
+    2926
+   ],
+   "25": [
+    22595,
+    19707,
+    21153,
+    23068,
+    14427
+   ],
+   "27": [
+    23073,
+    12993,
+    2910,
+    15875,
+    8670
+   ],
+   "30": [
+    15887,
+    23085,
+    12997,
+    2914,
+    17329
+   ],
+   "31": [
+    2909,
+    7234,
+    23072,
+    12994,
+    17315
+   ]
+  },
+  "images": [
+   "machine-1-8_iv8_p1.png",
+   "machine-1-8_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 75,
+      "end": 94
+     }
+    ],
+    "reason": "Blue jumps into a jagged rise and a high plateau well above the grey traces, then drops abruptly."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 79,
+      "end": 94
+     }
+    ],
+    "reason": "Blue rises to a much higher, more jagged peak than the grey traces before dropping back into their range."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 81,
+      "end": 95
+     }
+    ],
+    "reason": "Blue climbs much more steeply than the grey traces to a sharp, unusually high peak, then falls rapidly."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 100
+     }
+    ],
+    "reason": "Blue forms a tall, pointed hump with a steep rise and fall, while the grey humps are lower and broader."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 76,
+      "end": 96
+     },
+     {
+      "start": 102,
+      "end": 107
+     }
+    ],
+    "reason": "Although individual deviations stay below the grey-to-grey maximum, the sustained stair-step rise to a flat top and the shorter elevated rebound are not reproduced by the grey oscillations."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue stays near zero apart from isolated narrow spikes comparable to those in the grey traces, and its largest deviation only ties the grey-to-grey maximum."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 60
+     },
+     {
+      "start": 75,
+      "end": 98
+     }
+    ],
+    "reason": "Blue begins at a sustained higher level than the grey traces and later makes a much taller jagged jump to a plateau, followed by a brief undershoot."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 118
+     }
+    ],
+    "reason": "Blue is already well above the grey traces at the start, surges to a jagged high plateau, then drops sharply and gradually converges with them."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 60
+     },
+     {
+      "start": 75,
+      "end": 98
+     }
+    ],
+    "reason": "Blue starts above the grey baseline and later jumps to a jagged high plateau that ends in a sharp drop and brief undershoot."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 75,
+      "end": 110
+     }
+    ],
+    "reason": "Blue spikes into a jagged plateau far above the grey traces, drops abruptly, and briefly rebounds before settling."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 110
+     }
+    ],
+    "reason": "Blue starts on an elevated shelf, surges into a tall spike with a stepped descent, and then settles back near the grey baseline."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 76,
+      "end": 94
+     },
+     {
+      "start": 96,
+      "end": 121
+     }
+    ],
+    "reason": "Blue shows a tall spike and jagged step-down, followed by a rebound and a slower decline than the grey traces."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 76,
+      "end": 93
+     }
+    ],
+    "reason": "Blue adds a narrow spike and several elevated oscillations to a rise that is otherwise shared by the grey traces."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 60
+     },
+     {
+      "start": 75,
+      "end": 98
+     }
+    ],
+    "reason": "Blue sits above the early grey baseline, then makes a much taller jagged jump to a plateau before dropping into a brief undershoot."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 75,
+      "end": 110
+     }
+    ],
+    "reason": "Blue makes a jagged surge to a high plateau absent from the grey traces, followed by a sharp drop and a short elevated rebound."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 77,
+      "end": 82
+     },
+     {
+      "start": 93,
+      "end": 99
+     }
+    ],
+    "reason": "The broad rise also appears in the grey traces, but blue overshoots sharply at the start and later dips below them before rejoining."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1895,
+  "prompt_tokens": 7383,
+  "total_tokens": 9278,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 811,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

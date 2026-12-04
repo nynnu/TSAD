@@ -1,0 +1,302 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 14,
+  "start": 22051,
+  "end": 22111,
+  "lo": 21951,
+  "step": 1,
+  "n": 260,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   10,
+   14,
+   18,
+   19,
+   20,
+   21,
+   23,
+   25,
+   27,
+   30
+  ],
+  "neighbours": {
+   "0": [
+    21308,
+    11392,
+    11672,
+    18101,
+    16317
+   ],
+   "1": [
+    181,
+    6128,
+    13502,
+    19181,
+    3327
+   ],
+   "2": [
+    6128,
+    16144,
+    10308,
+    21011,
+    4541
+   ],
+   "3": [
+    10308,
+    3327,
+    11670,
+    13946,
+    6128
+   ],
+   "6": [
+    11120,
+    21451,
+    19986,
+    15251,
+    20858
+   ],
+   "8": [
+    18211,
+    841,
+    6841,
+    9201,
+    7451
+   ],
+   "10": [
+    6237,
+    2864,
+    11945,
+    10105,
+    781
+   ],
+   "14": [
+    841,
+    18211,
+    7451,
+    6741,
+    9221
+   ],
+   "18": [
+    23437,
+    13947,
+    10503,
+    16318,
+    20879
+   ],
+   "19": [
+    23192,
+    20052,
+    17657,
+    16150,
+    19107
+   ],
+   "20": [
+    23437,
+    21645,
+    10503,
+    16318,
+    11397
+   ],
+   "21": [
+    21645,
+    17657,
+    20603,
+    16150,
+    20052
+   ],
+   "23": [
+    21308,
+    1983,
+    13498,
+    17823,
+    12063
+   ],
+   "25": [
+    21308,
+    13498,
+    1983,
+    17823,
+    12063
+   ],
+   "27": [
+    21645,
+    10508,
+    17708,
+    1766,
+    16150
+   ],
+   "30": [
+    21645,
+    19311,
+    17708,
+    20654,
+    10253
+   ]
+  },
+  "images": [
+   "machine-1-5_iv14_p1.png",
+   "machine-1-5_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike around 124 has a comparable grey counterpart, and the smaller pulses stay within usual variation."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 250,
+      "end": 253
+     }
+    ],
+    "reason": "The spike around 251 rises above the nearby grey fluctuations, whereas the earlier spike around 124 has a grey counterpart."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The peak around 124 and the late rise both stay within the variation of the grey traces."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The rise to a peak around 124, its gradual decay, and the late uptick are all comparable to patterns in the grey traces."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The dip and subsequent rise differ in timing from the grey traces, but neither departure exceeds the channel's usual variation."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 142,
+      "end": 145
+     }
+    ],
+    "reason": "The spike at 143 is unusually tall for the recurring pulse pattern and exceeds the grey-to-grey maximum."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 90,
+      "end": 93
+     }
+    ],
+    "reason": "The narrow spike around 91 has no comparable grey spike within the allowed timing offset."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 142,
+      "end": 145
+     }
+    ],
+    "reason": "The spike at 143 stands out in height from the recurring pulses and exceeds the grey-to-grey maximum."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The burst around 120–124 has a comparable grey peak, and its deviations remain within usual variation."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 124,
+      "end": 125
+     }
+    ],
+    "reason": "The narrow spike at 124 towers over the grey pulses, while the later bumps stay within usual variation."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 125
+     }
+    ],
+    "reason": "A short burst of high peaks around 121–124 rises well above the recurring grey pulses before returning to the usual pattern."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 125
+     },
+     {
+      "start": 157,
+      "end": 160
+     }
+    ],
+    "reason": "The sharp peaks at 121 and 124 clearly exceed the grey pulses, followed by a smaller departure around 157–160."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike around 124 has a comparable grey counterpart, and its deviation stays within usual variation."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike around 124 repeats a shape seen in the grey traces and does not exceed their usual variation."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 118,
+      "end": 125
+     },
+     {
+      "start": 157,
+      "end": 170
+     }
+    ],
+    "reason": "A tall burst around 118–125 breaks the recurring pulse pattern, with smaller above-usual pulses around 158–159 and 168–170."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 118,
+      "end": 125
+     }
+    ],
+    "reason": "The burst peaks at 121 and 124 well above the grey pulses, then drops back into the recurring pattern."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1567,
+  "prompt_tokens": 7383,
+  "total_tokens": 8950,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 651,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

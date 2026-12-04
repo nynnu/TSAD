@@ -1,0 +1,185 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 13,
+  "start": 20613,
+  "end": 20664,
+  "lo": 20513,
+  "step": 1,
+  "n": 251,
+  "candidates": [
+   1,
+   8,
+   9,
+   11,
+   12,
+   14,
+   15,
+   25,
+   34,
+   35
+  ],
+  "neighbours": {
+   "1": [
+    3226,
+    6103,
+    21937,
+    4646,
+    10465
+   ],
+   "8": [
+    11983,
+    10324,
+    2735,
+    21291,
+    13153
+   ],
+   "9": [
+    13970,
+    14282,
+    14712,
+    15146,
+    15397
+   ],
+   "11": [
+    11983,
+    21308,
+    16174,
+    13469,
+    13153
+   ],
+   "12": [
+    21291,
+    13469,
+    2735,
+    17821,
+    6661
+   ],
+   "14": [
+    11983,
+    10324,
+    2735,
+    8944,
+    21308
+   ],
+   "15": [
+    13153,
+    11983,
+    5973,
+    6243,
+    7393
+   ],
+   "25": [
+    13427,
+    14220,
+    13967,
+    21337,
+    13680
+   ],
+   "34": [
+    19072,
+    10436,
+    6090,
+    4659,
+    8999
+   ],
+   "35": [
+    19072,
+    10436,
+    6090,
+    4659,
+    8999
+   ]
+  },
+  "images": [
+   "machine-1-4_iv13_p1.png",
+   "machine-1-4_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue fluctuations and gradual decline stay within the variation shown by the grey traces."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same repeating pulses and tall spikes near 111 and 128, with differences within usual variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat blue trace is identical to the grey traces throughout the window."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show comparable narrow spikes near 111 and 128, and neither blue spike exceeds the grey-to-grey deviation maximum."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The two blue spikes rise from a flat baseline but have counterparts in the grey traces and remain within usual variation."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 127,
+      "end": 129
+     }
+    ],
+    "reason": "The narrow upward spike at 128 far exceeds the grey traces' usual variation, while the earlier spike near 111 does not."
+   },
+   "15": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The repeating pulses match the grey pattern, and even the two taller spikes stay within the grey-to-grey deviation maximum."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 14,
+      "end": 16
+     },
+     {
+      "start": 31,
+      "end": 33
+     }
+    ],
+    "reason": "Several narrow upward spikes exceed the usual grey variation, including one at 120, with the two largest deviations at 15 and 32."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace follows the same sustained decline as the grey traces, with brief dips within usual variation."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace shares the grey traces' downward trend, and its short dips and rebounds stay within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 783,
+  "prompt_tokens": 4639,
+  "total_tokens": 5422,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 254,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4636,
+   "cached_tokens": 0
+  }
+ }
+}

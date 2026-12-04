@@ -1,0 +1,217 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 2,
+  "start": 3035,
+  "end": 3120,
+  "lo": 2935,
+  "step": 1,
+  "n": 285,
+  "candidates": [
+   1,
+   2,
+   3,
+   8,
+   12,
+   18,
+   19,
+   20,
+   21,
+   27,
+   30,
+   31
+  ],
+  "neighbours": {
+   "1": [
+    23099,
+    2497,
+    4372,
+    22646,
+    53
+   ],
+   "2": [
+    23099,
+    2478,
+    4372,
+    53,
+    3916
+   ],
+   "3": [
+    2493,
+    23099,
+    4367,
+    11086,
+    50
+   ],
+   "8": [
+    22766,
+    2592,
+    8780,
+    15563,
+    18853
+   ],
+   "12": [
+    8524,
+    22766,
+    8942,
+    17035,
+    15563
+   ],
+   "18": [
+    8695,
+    5815,
+    7255,
+    15895,
+    23095
+   ],
+   "19": [
+    23095,
+    7255,
+    8695,
+    14455,
+    13015
+   ],
+   "20": [
+    8695,
+    7255,
+    5815,
+    23095,
+    17335
+   ],
+   "21": [
+    7255,
+    8695,
+    23095,
+    5815,
+    17335
+   ],
+   "27": [
+    8695,
+    7255,
+    5815,
+    23095,
+    17335
+   ],
+   "30": [
+    7255,
+    8695,
+    23095,
+    5815,
+    17335
+   ],
+   "31": [
+    7257,
+    14458,
+    4377,
+    8698,
+    23098
+   ]
+  },
+  "images": [
+   "machine-1-8_iv2_p1.png",
+   "machine-1-8_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 126,
+      "end": 185
+     }
+    ],
+    "reason": "Blue shows a sustained burst of taller, sharper spikes than the grey traces during the rise."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 126,
+      "end": 192
+     }
+    ],
+    "reason": "Blue rises to a much higher, jagged plateau than the grey traces before dropping back toward them."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 127,
+      "end": 192
+     }
+    ],
+    "reason": "Blue climbs more steeply into a broad crest that stays above the grey traces for much of the interval."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 133 also appears in the grey traces, and blue otherwise stays near the same baseline."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow spike near index 133 has a grey counterpart and does not exceed the usual spike variation."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces reproduce blue's sharp rise, elevated plateau, and drop."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 140,
+      "end": 142
+     }
+    ],
+    "reason": "Blue follows the usual plateau except for a narrow upward spike at index 141 that exceeds the grey-to-grey variation."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's step up, slightly rising plateau, and subsequent drop track the grey traces."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue shares the grey traces' sharp rise and fall, with only small fluctuations around the elevated plateau."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The steep rise, rounded plateau, and stepped decline all recur in the grey traces."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue matches the recurring rise, elevated plateau, and drop, with brief wiggles within usual variation."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue crests earlier and runs lower late in the plateau, but the broad rise-and-fall shape recurs in grey and the departures stay within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1237,
+  "prompt_tokens": 5677,
+  "total_tokens": 6914,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 615,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5674,
+   "cached_tokens": 0
+  }
+ }
+}

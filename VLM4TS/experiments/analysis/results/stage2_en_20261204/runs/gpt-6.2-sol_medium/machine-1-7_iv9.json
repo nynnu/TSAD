@@ -1,0 +1,276 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 9,
+  "start": 8540,
+  "end": 8608,
+  "lo": 8440,
+  "step": 1,
+  "n": 268,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   9,
+   10,
+   12,
+   16,
+   18,
+   23,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    5724,
+    18608,
+    7247,
+    15635,
+    4088
+   ],
+   "1": [
+    7013,
+    5725,
+    19436,
+    716,
+    15119
+   ],
+   "2": [
+    5725,
+    7823,
+    716,
+    19436,
+    7013
+   ],
+   "3": [
+    7823,
+    5725,
+    716,
+    7013,
+    19436
+   ],
+   "6": [
+    15805,
+    16885,
+    1480,
+    11155,
+    12541
+   ],
+   "8": [
+    5724,
+    12239,
+    18608,
+    3589,
+    7013
+   ],
+   "9": [
+    5724,
+    7829,
+    15116,
+    724,
+    17994
+   ],
+   "10": [
+    5724,
+    724,
+    19445,
+    17994,
+    7819
+   ],
+   "12": [
+    5724,
+    12239,
+    18608,
+    3590,
+    7013
+   ],
+   "16": [
+    17870,
+    23045,
+    7063,
+    12518,
+    20517
+   ],
+   "18": [
+    18549,
+    4124,
+    14200,
+    9908,
+    5587
+   ],
+   "23": [
+    11437,
+    10567,
+    11169,
+    10119,
+    7220
+   ],
+   "31": [
+    18547,
+    14224,
+    4134,
+    15843,
+    5580
+   ],
+   "34": [
+    15789,
+    18612,
+    14210,
+    4182,
+    20004
+   ],
+   "35": [
+    15789,
+    18612,
+    14210,
+    4182,
+    20004
+   ]
+  },
+  "images": [
+   "machine-1-7_iv9_p1.png",
+   "machine-1-7_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow upward spike near 131 has counterparts in the grey traces, and its deviation is within their usual variation."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near 130 and its quick decay also appear in the grey traces."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same sharp rise near 130 and gradual decay, including a higher peak."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The peak near 133 and its long, smooth decay match the shape of the grey peaks."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 176
+     }
+    ],
+    "reason": "Blue stays low while the grey traces rise, then jumps sharply above them near 132 and gradually converges with them after the flagged interval."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow spike near 130 has a similarly tall counterpart in the grey traces."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 129,
+      "end": 133
+     }
+    ],
+    "reason": "Blue makes a tall, jagged upward spike from a nearly flat baseline, while the grey traces stay near baseline."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 129,
+      "end": 133
+     }
+    ],
+    "reason": "Blue shows a tall, multi-tick upward spike that is absent from the grey traces around the same indices."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short upward burst near 130 is comparable in height and shape to narrow spikes in the grey traces."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue matches the grey traces throughout, including the final rise."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 141
+     }
+    ],
+    "reason": "Blue rises while the grey traces are dipping, then makes a cluster of sharp drops and rebounds rather than following their broader trough."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 130,
+      "end": 137
+     }
+    ],
+    "reason": "Blue plunges sharply below the grey traces near 131–135 and then rebounds into their range."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 129,
+      "end": 137
+     }
+    ],
+    "reason": "Blue makes several closely spaced deep drops that interrupt the broader trough seen in the grey traces."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 129,
+      "end": 137
+     }
+    ],
+    "reason": "A cluster of sharp downward spikes takes blue well below the grey traces before it rebounds."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 129,
+      "end": 137
+     }
+    ],
+    "reason": "Blue plunges repeatedly below the grey traces, with the deepest departures near 132 and 134."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1409,
+  "prompt_tokens": 6930,
+  "total_tokens": 8339,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 613,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6927,
+   "cached_tokens": 0
+  }
+ }
+}

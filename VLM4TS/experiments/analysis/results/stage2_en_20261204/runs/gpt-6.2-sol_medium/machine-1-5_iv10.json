@@ -1,0 +1,118 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 10,
+  "start": 17938,
+  "end": 17959,
+  "lo": 17838,
+  "step": 1,
+  "n": 221,
+  "candidates": [
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "neighbours": {
+   "9": [
+    20718,
+    19278,
+    16398,
+    22158,
+    18738
+   ],
+   "10": [
+    20718,
+    19278,
+    19971,
+    20941,
+    16398
+   ],
+   "11": [
+    20718,
+    19278,
+    22158,
+    16398,
+    14958
+   ],
+   "12": [
+    20718,
+    19278,
+    16398,
+    22158,
+    14418
+   ],
+   "23": [
+    11923,
+    2258,
+    892,
+    1998,
+    9553
+   ],
+   "25": [
+    11923,
+    2258,
+    898,
+    1998,
+    9553
+   ]
+  },
+  "images": [
+   "machine-1-5_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike at 109 has a counterpart in the grey traces, and the blue trace otherwise stays near its usual flat baseline."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue spike at 109 is smaller than a grey spike at the same position and returns immediately to the usual flat baseline."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike at 109 and the smaller peaks later in the window are within the variation of the grey traces, with no sustained level shift."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The single-tick spike at 109 matches the largest grey-to-grey deviation, and the rest of the blue trace stays flat like the references."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike at 109, the brief rise around 143–148, and the later peak at 164 all stay below the grey-to-grey deviation maximum."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike at 109 and the later upward excursions around 143–148 and 164 do not exceed the variation seen among the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 987,
+  "prompt_tokens": 3119,
+  "total_tokens": 4106,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 635,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3116,
+   "cached_tokens": 0
+  }
+ }
+}

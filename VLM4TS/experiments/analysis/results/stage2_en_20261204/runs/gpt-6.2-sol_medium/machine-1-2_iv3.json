@@ -1,0 +1,279 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 3,
+  "start": 6857,
+  "end": 7006,
+  "lo": 6757,
+  "step": 2,
+  "n": 175,
+  "candidates": [
+   4,
+   5,
+   13,
+   16,
+   17,
+   18,
+   19,
+   20,
+   27,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "neighbours": {
+   "4": [
+    12297,
+    16289,
+    12845,
+    2728,
+    10112
+   ],
+   "5": [
+    11076,
+    10604,
+    1286,
+    23198,
+    21820
+   ],
+   "13": [
+    8187,
+    18276,
+    5321,
+    9627,
+    3881
+   ],
+   "16": [
+    8178,
+    149,
+    14136,
+    12714,
+    4493
+   ],
+   "17": [
+    19668,
+    6364,
+    22608,
+    8736,
+    817
+   ],
+   "18": [
+    21489,
+    19716,
+    8193,
+    18925,
+    15402
+   ],
+   "19": [
+    3877,
+    15397,
+    12526,
+    13958,
+    1668
+   ],
+   "20": [
+    21489,
+    19716,
+    8193,
+    18925,
+    15402
+   ],
+   "27": [
+    19716,
+    21157,
+    22212,
+    13513,
+    18925
+   ],
+   "30": [
+    19716,
+    21156,
+    3877,
+    5317,
+    13188
+   ],
+   "31": [
+    2437,
+    13166,
+    11375,
+    7307,
+    8007
+   ],
+   "32": [
+    4657,
+    16696,
+    15936,
+    8897,
+    447
+   ],
+   "33": [
+    3097,
+    2437,
+    15396,
+    11077,
+    7307
+   ],
+   "34": [
+    2367,
+    3747,
+    8656,
+    9556,
+    20895
+   ],
+   "35": [
+    18609,
+    457,
+    20306,
+    2367,
+    987
+   ]
+  },
+  "images": [
+   "machine-1-2_iv3_p1.png",
+   "machine-1-2_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same upward step and plateau, and the blue trace’s small later drop stays within their range of levels."
+   },
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 103,
+      "end": 130
+     }
+    ],
+    "reason": "The blue trace drops into a sustained trough below the grey traces and does not recover until after the flagged interval."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 65,
+      "end": 65
+     }
+    ],
+    "reason": "The oscillations recur in the grey traces, but the sharp upward spike at 65 exceeds the grey traces’ usual variation."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace is mostly flat, with brief upward spikes consistent with the sparse spikes in the grey traces."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat blue baseline matches the quiet grey traces throughout the window."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace’s brief upward spikes, including the cluster around 87–90, are consistent with the grey traces’ spike pattern."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 164,
+      "end": 166
+     }
+    ],
+    "reason": "The oscillatory burst inside the flagged interval recurs in grey, but the tall isolated spike near 165 stands out above the otherwise quiet traces."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace’s low baseline and clusters of narrow upward spikes are consistent with the patterns in the grey traces."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The early rounded rise and later narrow spikes are consistent with the shapes and variation in the grey traces."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace’s broad rise and later cluster of sharp spikes have counterparts in the grey traces."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 95,
+      "end": 95
+     }
+    ],
+    "reason": "The blue trace makes a sharp upward excursion at 95 from an otherwise flat baseline, with no comparable excursion apparent in the aligned grey traces."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 99,
+      "end": 99
+     }
+    ],
+    "reason": "At 99 the blue trace briefly spikes above its usual two levels, while the comparable grey spike occurs much earlier in the window."
+   },
+   "33": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace’s oscillations and its sharper peak near 94 have comparable shapes in the grey traces."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 74,
+      "end": 79
+     },
+     {
+      "start": 94,
+      "end": 94
+     }
+    ],
+    "reason": "The blue trace shows three narrow upward spikes from a flat baseline without a matching spike pattern in the aligned grey traces."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 43,
+      "end": 43
+     },
+     {
+      "start": 69,
+      "end": 109
+     }
+    ],
+    "reason": "The blue trace shows an isolated spike at 43 and a later train of spikes, rather than the sparse isolated spikes seen in grey."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1949,
+  "prompt_tokens": 6930,
+  "total_tokens": 8879,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1088,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6927,
+   "cached_tokens": 0
+  }
+ }
+}

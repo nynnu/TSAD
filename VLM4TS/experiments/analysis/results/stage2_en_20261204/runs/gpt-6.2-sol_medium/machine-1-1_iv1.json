@@ -1,0 +1,253 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 1,
+  "start": 3899,
+  "end": 3946,
+  "lo": 3799,
+  "step": 1,
+  "n": 247,
+  "candidates": [
+   0,
+   15,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   25,
+   27,
+   29,
+   30,
+   31,
+   32
+  ],
+  "neighbours": {
+   "0": [
+    17798,
+    16687,
+    6678,
+    23811,
+    25217
+   ],
+   "15": [
+    18886,
+    4340,
+    13925,
+    25558,
+    28047
+   ],
+   "18": [
+    6679,
+    17798,
+    21196,
+    23811,
+    16714
+   ],
+   "19": [
+    17807,
+    16696,
+    6678,
+    25217,
+    21196
+   ],
+   "20": [
+    6679,
+    23811,
+    16686,
+    17793,
+    13883
+   ],
+   "21": [
+    23811,
+    6679,
+    13876,
+    16686,
+    17793
+   ],
+   "23": [
+    19118,
+    16712,
+    25221,
+    20213,
+    23815
+   ],
+   "24": [
+    6679,
+    13876,
+    23811,
+    21195,
+    16686
+   ],
+   "25": [
+    19118,
+    16712,
+    25217,
+    23815,
+    20213
+   ],
+   "27": [
+    6679,
+    16686,
+    23811,
+    17793,
+    13883
+   ],
+   "29": [
+    6678,
+    2166,
+    963,
+    5236,
+    13121
+   ],
+   "30": [
+    23811,
+    6679,
+    16686,
+    13878,
+    17793
+   ],
+   "31": [
+    12453,
+    23811,
+    13883,
+    6679,
+    25215
+   ],
+   "32": [
+    14212,
+    8142,
+    2324,
+    16594,
+    24224
+   ]
+  },
+  "images": [
+   "machine-1-1_iv1_p1.png",
+   "machine-1-1_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The spike near 120 and the decline that follows are also visible in the grey traces."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 30,
+      "end": 33
+     }
+    ],
+    "reason": "The sharp spike near 32 exceeds the usual grey-to-grey variation, while the spikes inside the flagged band do not."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The spike near 120 and subsequent decline recur in the grey traces, and the late rise stays within usual variation."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 131
+     }
+    ],
+    "reason": "The blue trace spikes sharply above the grey traces, then falls back toward them."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peak and trailing decline match a pattern already present in the grey traces."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show a comparable spike near 120 followed by the same gradual decline."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 126
+     }
+    ],
+    "reason": "A narrow upward spike rises well above the grey oscillations before blue returns to its usual range."
+   },
+   "24": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The spike near 120 and the decline that follows have clear counterparts in the grey traces."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 126
+     }
+    ],
+    "reason": "The blue trace briefly spikes far above the grey oscillations before settling back among them."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces contain a comparable spike and taper, and the blue deviations remain within usual variation."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 123
+     }
+    ],
+    "reason": "A narrow upward spike near 120 exceeds the usual variation before blue returns to its stepped decline."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue spike and its gradual decay repeat a shape visible in the grey traces."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The abrupt peak near 120 and the subsequent fall are comparable to those in the grey traces."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 131
+     }
+    ],
+    "reason": "A tall upward spike followed by several smaller pulses forms a burst unlike the isolated pulses in the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1032,
+  "prompt_tokens": 6530,
+  "total_tokens": 7562,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 330,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6527,
+   "cached_tokens": 0
+  }
+ }
+}

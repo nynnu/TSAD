@@ -1,0 +1,163 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 19,
+  "start": 27540,
+  "end": 27586,
+  "lo": 27440,
+  "step": 1,
+  "n": 246,
+  "candidates": [
+   0,
+   1,
+   8,
+   11,
+   12,
+   13,
+   14,
+   22
+  ],
+  "neighbours": {
+   "0": [
+    23068,
+    5939,
+    8803,
+    3040,
+    11694
+   ],
+   "1": [
+    23047,
+    11680,
+    7382,
+    13145,
+    4567
+   ],
+   "8": [
+    26000,
+    17957,
+    16850,
+    24566,
+    20672
+   ],
+   "11": [
+    3083,
+    274,
+    21768,
+    10295,
+    1727
+   ],
+   "12": [
+    24566,
+    26000,
+    7524,
+    6072,
+    20672
+   ],
+   "13": [
+    24566,
+    16850,
+    26000,
+    17957,
+    20672
+   ],
+   "14": [
+    16850,
+    24566,
+    8849,
+    7523,
+    10288
+   ],
+   "22": [
+    11726,
+    3061,
+    24535,
+    15722,
+    19232
+   ]
+  },
+  "images": [
+   "machine-1-1_iv19_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 112,
+      "end": 117
+     },
+     {
+      "start": 121,
+      "end": 123
+     }
+    ],
+    "reason": "Blue shows two narrow upward spikes, the second much taller than the first, that are absent from the grey traces."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's jagged oscillations and occasional peaks are similar to those in the grey traces."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near index 114 also appears in the grey traces, with small differences in timing and height."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 115
+     }
+    ],
+    "reason": "Blue rises sharply to a tall peak near index 114 and drops back, with no comparable spike in the grey traces."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow upward spike near index 114 and the quick return to a low level recur in the grey traces."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's sharp rise and fall around indices 113–114 match a spike seen in the grey traces."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue's tall, brief spike near index 114 has counterparts of similar height in the grey traces."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 138,
+      "end": 144
+     }
+    ],
+    "reason": "Blue briefly spikes upward near index 140 while the grey traces continue their gradual decline."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 477,
+  "prompt_tokens": 3972,
+  "total_tokens": 4449,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 41,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3969,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 11,
+  "start": 20975,
+  "end": 21023,
+  "lo": 20875,
+  "step": 1,
+  "n": 248,
+  "candidates": [
+   0,
+   6,
+   10,
+   18,
+   20,
+   27,
+   30
+  ],
+  "neighbours": {
+   "0": [
+    13496,
+    15076,
+    1278,
+    20411,
+    1579
+   ],
+   "6": [
+    15051,
+    16785,
+    8464,
+    6585,
+    12113
+   ],
+   "10": [
+    17772,
+    19212,
+    19905,
+    16332,
+    22092
+   ],
+   "18": [
+    13943,
+    23432,
+    21947,
+    16314,
+    10500
+   ],
+   "20": [
+    23433,
+    21948,
+    13943,
+    16315,
+    20411
+   ],
+   "27": [
+    1528,
+    445,
+    9811,
+    22376,
+    12128
+   ],
+   "30": [
+    9811,
+    8957,
+    1732,
+    22121,
+    11975
+   ]
+  },
+  "images": [
+   "machine-1-5_iv11_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 126,
+      "end": 127
+     }
+    ],
+    "reason": "The blue trace briefly spikes well above the grey traces before returning to its usual small fluctuations."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same abrupt rise and gradual decline, and the blue trace stays within usual variation."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 175,
+      "end": 175
+     }
+    ],
+    "reason": "The otherwise flat blue trace has a sharp spike at 175 that exceeds the grey traces' usual variation."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 125,
+      "end": 127
+     }
+    ],
+    "reason": "The blue trace rises into a narrow spike that is much taller than the nearby grey peaks, then returns to its usual oscillation."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 126,
+      "end": 127
+     }
+    ],
+    "reason": "The grey traces show a nearby spike, but the blue spike is unusually tall, with its peak at 127 exceeding usual variation."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 114
+     },
+     {
+      "start": 126,
+      "end": 127
+     }
+    ],
+    "reason": "A smaller spike near 113 and a much taller spike near 127 stand out from the recurring oscillations in the grey traces."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 114
+     },
+     {
+      "start": 126,
+      "end": 127
+     }
+    ],
+    "reason": "The blue trace has a slightly unusual spike near 113 and a much larger spike near 127, while its other oscillations stay within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 697,
+  "prompt_tokens": 3704,
+  "total_tokens": 4401,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 240,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3701,
+   "cached_tokens": 0
+  }
+ }
+}

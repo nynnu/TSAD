@@ -1,0 +1,221 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 10,
+  "start": 17141,
+  "end": 17210,
+  "lo": 17041,
+  "step": 1,
+  "n": 269,
+  "candidates": [
+   3,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   23,
+   29
+  ],
+  "neighbours": {
+   "3": [
+    4090,
+    12738,
+    2655,
+    15629,
+    14213
+   ],
+   "8": [
+    258,
+    12299,
+    17684,
+    13136,
+    11798
+   ],
+   "9": [
+    16419,
+    15703,
+    21311,
+    20650,
+    21982
+   ],
+   "10": [
+    17936,
+    21043,
+    14087,
+    18683,
+    16180
+   ],
+   "11": [
+    23073,
+    258,
+    12298,
+    20498,
+    11798
+   ],
+   "12": [
+    23073,
+    12299,
+    13136,
+    258,
+    17684
+   ],
+   "14": [
+    258,
+    12298,
+    20498,
+    13434,
+    13136
+   ],
+   "15": [
+    12299,
+    258,
+    2701,
+    11798,
+    17684
+   ],
+   "23": [
+    15376,
+    18154,
+    15070,
+    16660,
+    17861
+   ],
+   "29": [
+    12723,
+    10188,
+    21927,
+    15214,
+    9462
+   ]
+  },
+  "images": [
+   "machine-1-4_iv10_p1.png",
+   "machine-1-4_iv10_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace follows the same broad rise and fall as the grey traces, with deviations within their usual spread."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 17,
+      "end": 19
+     },
+     {
+      "start": 28,
+      "end": 30
+     }
+    ],
+    "reason": "The narrow upward spikes near 18 and 29 exceed the usual variation, while the burst inside the flagged interval stays within it."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The otherwise flat trace has a narrow spike near 178 that is also present in the grey references."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Both the flat baseline and the isolated spike near 178 match the grey traces exactly."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 9,
+      "end": 30
+     },
+     {
+      "start": 125,
+      "end": 156
+     }
+    ],
+    "reason": "Several narrow upward spikes exceed the grey traces' usual variation, most clearly in the early group and the burst containing the spikes near 134 and 154, with smaller isolated exceedances near 93 and 206."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 28,
+      "end": 30
+     }
+    ],
+    "reason": "The narrow upward spike near 29 slightly exceeds the grey traces' usual variation, but the other spikes stay within it."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 17,
+      "end": 30
+     },
+     {
+      "start": 125,
+      "end": 127
+     }
+    ],
+    "reason": "The narrow upward spikes near 18, 29, and 126 exceed the grey traces' usual variation."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 17,
+      "end": 30
+     },
+     {
+      "start": 144,
+      "end": 146
+     }
+    ],
+    "reason": "The upward spikes near 18, 29, and 145 exceed the grey traces' usual variation."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 142,
+      "end": 177
+     },
+     {
+      "start": 193,
+      "end": 224
+     }
+    ],
+    "reason": "A raised, jagged stretch with tall upward spikes starts near 144 and extends past the flagged interval, followed by another group of unusually tall spikes."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The stepped drop and its brief deeper dips stay within the variation seen among the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1043,
+  "prompt_tokens": 4639,
+  "total_tokens": 5682,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 400,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4636,
+   "cached_tokens": 0
+  }
+ }
+}

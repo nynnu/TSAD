@@ -1,0 +1,314 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 2,
+  "start": 11762,
+  "end": 11812,
+  "lo": 11662,
+  "step": 1,
+  "n": 250,
+  "candidates": [
+   0,
+   1,
+   2,
+   6,
+   18,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   27,
+   30,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    21502,
+    16308,
+    11387,
+    20404,
+    19352
+   ],
+   "1": [
+    22465,
+    13510,
+    16308,
+    195,
+    18255
+   ],
+   "2": [
+    16156,
+    4682,
+    7456,
+    195,
+    17727
+   ],
+   "6": [
+    20135,
+    21733,
+    22210,
+    9392,
+    18180
+   ],
+   "18": [
+    8899,
+    4620,
+    12019,
+    3175,
+    6055
+   ],
+   "20": [
+    4620,
+    21808,
+    17769,
+    8899,
+    6004
+   ],
+   "21": [
+    21604,
+    4518,
+    3073,
+    8848,
+    5953
+   ],
+   "22": [
+    21604,
+    22466,
+    13306,
+    14654,
+    16053
+   ],
+   "23": [
+    10499,
+    21007,
+    10860,
+    16311,
+    14395
+   ],
+   "24": [
+    16058,
+    5953,
+    8848,
+    4569,
+    3073
+   ],
+   "25": [
+    10499,
+    21007,
+    10860,
+    16311,
+    14395
+   ],
+   "27": [
+    21655,
+    4569,
+    16160,
+    17565,
+    14868
+   ],
+   "30": [
+    21655,
+    14868,
+    16109,
+    17565,
+    4569
+   ],
+   "31": [
+    16311,
+    15755,
+    16038,
+    17337,
+    12644
+   ],
+   "34": [
+    3226,
+    4671,
+    7556,
+    11407,
+    6106
+   ],
+   "35": [
+    3226,
+    4671,
+    7556,
+    11407,
+    6106
+   ]
+  },
+  "images": [
+   "machine-1-5_iv2_p1.png",
+   "machine-1-5_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The stepped rise and brief high plateau have counterparts in the grey traces, with no deviation beyond the reference maximum."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief upward spike near index 110 stays within the channel's reference variation."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The spike and subsequent smaller bump stay within the channel's reference variation."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 146
+     }
+    ],
+    "reason": "Blue rises into a broad, flat-topped hump well above the grey traces before dropping back into their range."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 138
+     }
+    ],
+    "reason": "Several regular peaks are missing from blue, and the lull ends in a spike much taller than the grey peaks."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 138
+     }
+    ],
+    "reason": "The regular peaks give way to a low, uneven rise followed by an exceptionally tall, narrow spike."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 138
+     }
+    ],
+    "reason": "Blue replaces several regular peaks with a low shelf and then spikes well above the grey traces."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 138
+     }
+    ],
+    "reason": "Blue briefly loses its regular oscillation and then produces a sharp two-tick surge far above the grey peaks."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 118,
+      "end": 136
+     }
+    ],
+    "reason": "The grey traces show brief spikes, but only blue stays elevated through a dip and a second crest."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 138
+     }
+    ],
+    "reason": "Blue flattens several expected peaks into a low, uneven shelf before a narrow spike well above the grey traces."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 118,
+      "end": 136
+     }
+    ],
+    "reason": "Blue forms a sustained high plateau with a dip and rebound, whereas the grey peaks fall back sooner."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 138
+     }
+    ],
+    "reason": "Several regular peaks are replaced by a shallow rise that ends in a much taller spike than the grey traces show."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 138
+     }
+    ],
+    "reason": "Blue skips several regular peaks and then produces a tall, narrow spike well outside the grey oscillations."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 137
+     }
+    ],
+    "reason": "Although a grey trace peaks higher, blue alone stays elevated long enough to form a broad double peak."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 138
+     }
+    ],
+    "reason": "Blue misses several regular peaks, then rises into a sharp spike much taller than the grey peaks."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 138
+     }
+    ],
+    "reason": "Blue interrupts the regular oscillation with a low, uneven stretch followed by an unusually tall spike."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1595,
+  "prompt_tokens": 7383,
+  "total_tokens": 8978,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 703,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

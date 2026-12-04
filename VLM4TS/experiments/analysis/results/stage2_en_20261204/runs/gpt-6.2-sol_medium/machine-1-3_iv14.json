@@ -1,0 +1,212 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 14,
+  "start": 20178,
+  "end": 20235,
+  "lo": 20078,
+  "step": 1,
+  "n": 257,
+  "candidates": [
+   5,
+   8,
+   11,
+   12,
+   13,
+   14,
+   15,
+   23,
+   25
+  ],
+  "neighbours": {
+   "5": [
+    19778,
+    17756,
+    18721,
+    21475,
+    21079
+   ],
+   "8": [
+    17588,
+    12318,
+    13050,
+    4751,
+    11818
+   ],
+   "11": [
+    23094,
+    12318,
+    21238,
+    19778,
+    13046
+   ],
+   "12": [
+    13050,
+    4751,
+    12318,
+    11818,
+    17588
+   ],
+   "13": [
+    79,
+    1349,
+    2739,
+    11788,
+    8908
+   ],
+   "14": [
+    12318,
+    21238,
+    13046,
+    19778,
+    7036
+   ],
+   "15": [
+    12318,
+    11818,
+    21238,
+    19778,
+    17588
+   ],
+   "23": [
+    14416,
+    20591,
+    19820,
+    19238,
+    11945
+   ],
+   "25": [
+    14415,
+    20591,
+    19820,
+    13755,
+    12393
+   ]
+  },
+  "images": [
+   "machine-1-3_iv14_p1.png",
+   "machine-1-3_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 118,
+      "end": 127
+     },
+     {
+      "start": 137,
+      "end": 157
+     }
+    ],
+    "reason": "Two sharp upward peaks rise above the grey traces, and the second is followed by a raised shoulder that lasts just past the flagged interval."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace has a burst of narrow spikes, but the grey traces show a comparable tall spike and none of the blue deviations exceeds the usual variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 126
+     },
+     {
+      "start": 138,
+      "end": 152
+     }
+    ],
+    "reason": "Two bursts of tall, narrow spikes rise well above the small fluctuations in the grey traces."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 126
+     },
+     {
+      "start": 138,
+      "end": 152
+     }
+    ],
+    "reason": "The blue trace shows two clusters of tall spikes against the grey traces' small, isolated pulses, with the spike at 141 exceeding the usual variation."
+   },
+   "13": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 120,
+      "end": 126
+     },
+     {
+      "start": 139,
+      "end": 152
+     }
+    ],
+    "reason": "The regular oscillation recurs in the grey traces, but blue has unusually tall peaks near 121 and an extra cluster of raised peaks around 139–151."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 126
+     },
+     {
+      "start": 138,
+      "end": 152
+     }
+    ],
+    "reason": "Two groups of sharp upward spikes tower above the nearly flat grey traces."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 126
+     },
+     {
+      "start": 137,
+      "end": 152
+     }
+    ],
+    "reason": "Two bursts of spikes are much taller than the small recurring pulses shared by the blue and grey traces."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The irregular oscillations and isolated peaks stay within the variation shown by the grey traces."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short upward spikes and later dips stay within the usual variation of the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 932,
+  "prompt_tokens": 4556,
+  "total_tokens": 5488,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 339,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4553,
+   "cached_tokens": 0
+  }
+ }
+}

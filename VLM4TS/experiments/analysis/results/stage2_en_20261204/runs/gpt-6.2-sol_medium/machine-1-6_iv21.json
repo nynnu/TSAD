@@ -1,0 +1,274 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 21,
+  "start": 17920,
+  "end": 17954,
+  "lo": 17820,
+  "step": 1,
+  "n": 234,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   18,
+   29,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    16380,
+    6300,
+    13500,
+    14940,
+    10620
+   ],
+   "1": [
+    9180,
+    6301,
+    16381,
+    10620,
+    12060
+   ],
+   "2": [
+    6301,
+    16381,
+    13499,
+    9180,
+    10619
+   ],
+   "3": [
+    6301,
+    16382,
+    13500,
+    9004,
+    4660
+   ],
+   "5": [
+    17457,
+    13106,
+    3052,
+    19529,
+    19842
+   ],
+   "8": [
+    16380,
+    9179,
+    6301,
+    13500,
+    11353
+   ],
+   "9": [
+    16380,
+    541,
+    1981,
+    22141,
+    6301
+   ],
+   "10": [
+    1981,
+    541,
+    9180,
+    16379,
+    14491
+   ],
+   "11": [
+    6300,
+    16380,
+    5944,
+    18485,
+    17276
+   ],
+   "12": [
+    16380,
+    9179,
+    13500,
+    6301,
+    4860
+   ],
+   "14": [
+    16379,
+    6300,
+    15283,
+    9178,
+    16858
+   ],
+   "18": [
+    20701,
+    16376,
+    19378,
+    1718,
+    15055
+   ],
+   "29": [
+    16380,
+    9180,
+    7740,
+    17574,
+    14700
+   ],
+   "31": [
+    16380,
+    20701,
+    3077,
+    261,
+    1536
+   ],
+   "34": [
+    16379,
+    9358,
+    53,
+    20573,
+    10619
+   ],
+   "35": [
+    16379,
+    9358,
+    53,
+    20573,
+    10619
+   ]
+  },
+  "images": [
+   "machine-1-6_iv21_p1.png",
+   "machine-1-6_iv21_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief cluster of spikes around 111–116 has counterparts in the grey traces."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The jagged burst around 111–117 resembles bursts in the grey traces, with comparable variation in peak height."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp rise and gradual decay recur in the grey traces, with some variation in peak height and timing."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue peak near 116 is prominent, but the grey traces also show a steep rise followed by a gradual decay."
+   },
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 116,
+      "end": 136
+     }
+    ],
+    "reason": "The blue trace drops well below the grey traces and stays low during a gradual recovery that extends past the flagged band."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow pulse around 111–117 also appears in the grey traces."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated spike near 112 and its rapid return to baseline are also present in the grey traces."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same narrow spike and short decay, with modest differences in timing and height."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show a brief cluster of sharp peaks around 111–117."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short, flat-topped pulse around 111–116 is also visible in the grey traces."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peak near 115 and quick return to baseline recur in the grey traces."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 118
+     }
+    ],
+    "reason": "The blue trace forms a sharp trough near 113 that is deeper than the dips in the grey traces."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same jagged rise and abrupt drop, and the later low fluctuations are within their usual spread."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 118
+     }
+    ],
+    "reason": "The blue trace drops into a narrow trough near 112 that is markedly deeper than the dips in the grey traces."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 117
+     }
+    ],
+    "reason": "The grey traces show a broader, shallower sag rather than the blue trace's sharp trough near 114."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 111,
+      "end": 117
+     }
+    ],
+    "reason": "The blue trace forms a sharp trough near 114 that extends below the broader dips in the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1134,
+  "prompt_tokens": 7383,
+  "total_tokens": 8517,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 405,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

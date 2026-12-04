@@ -1,0 +1,273 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 25,
+  "start": 21714,
+  "end": 21775,
+  "lo": 21614,
+  "step": 1,
+  "n": 261,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   10,
+   11,
+   14,
+   15,
+   25
+  ],
+  "neighbours": {
+   "0": [
+    17337,
+    14489,
+    7319,
+    13029,
+    8407
+   ],
+   "1": [
+    20938,
+    12995,
+    7273,
+    14495,
+    8716
+   ],
+   "2": [
+    20938,
+    12997,
+    7271,
+    14495,
+    8720
+   ],
+   "3": [
+    20776,
+    21037,
+    13001,
+    21353,
+    7272
+   ],
+   "4": [
+    2876,
+    3194,
+    4616,
+    0,
+    292
+   ],
+   "5": [
+    11513,
+    18017,
+    17520,
+    12958,
+    1716
+   ],
+   "6": [
+    18494,
+    18150,
+    17670,
+    22933,
+    18765
+   ],
+   "10": [
+    2233,
+    10873,
+    793,
+    13754,
+    9432
+   ],
+   "11": [
+    19071,
+    20331,
+    19990,
+    18490,
+    14182
+   ],
+   "14": [
+    4210,
+    7884,
+    7586,
+    18537,
+    7291
+   ],
+   "15": [
+    20328,
+    19640,
+    19068,
+    18518,
+    7203
+   ],
+   "25": [
+    23375,
+    22846,
+    3404,
+    21893,
+    23112
+   ]
+  },
+  "images": [
+   "machine-1-6_iv25_p1.png",
+   "machine-1-6_iv25_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 260
+     }
+    ],
+    "reason": "Blue holds far above the grey traces until a sharp drop near 135, then stays mostly below them through the end."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 136
+     }
+    ],
+    "reason": "Blue runs above the grey traces, with a sharp spike at 53 and a smaller peak near 117, before dropping back into their range."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 143
+     }
+    ],
+    "reason": "Blue stays elevated, spikes near 53 and forms a second broad crest around 100–128, then drops into the lower grey cluster."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 127,
+      "end": 160
+     },
+     {
+      "start": 235,
+      "end": 260
+     }
+    ],
+    "reason": "Blue falls from the upper grey cluster to the lower one without a comparable transition in grey, then drifts slightly below the lower cluster near the end."
+   },
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 260
+     }
+    ],
+    "reason": "Some grey traces show a similar step down near 100, but none matches blue's high flat plateau followed by a flat intermediate level that persists to the end."
+   },
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 76,
+      "end": 79
+     },
+     {
+      "start": 104,
+      "end": 106
+     }
+    ],
+    "reason": "The overall jagged pattern recurs in grey, but blue has a brief upward spike at 77 and a downward dip near 105 that exceed the reference variation."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 260
+     }
+    ],
+    "reason": "Blue starts on a plateau above the grey traces, steps sharply down near 98, and remains below them through the end."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 6,
+      "end": 8
+     },
+     {
+      "start": 52,
+      "end": 55
+     }
+    ],
+    "reason": "Blue has isolated upward spikes above the near-flat grey baseline, most clearly at 53–54."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 260
+     }
+    ],
+    "reason": "Blue oscillates mostly above the grey cluster early, swings more widely around 115–135, then shifts to a lower level that persists through the end."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 37,
+      "end": 52
+     },
+     {
+      "start": 107,
+      "end": 260
+     }
+    ],
+    "reason": "Blue has isolated early spikes and a later burst of much wider oscillations, followed by a drop that leaves it mostly below the grey traces."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 260
+     }
+    ],
+    "reason": "Blue has repeated tall swings early, then drops to a nearly flat floor around 135 while the grey traces continue to fluctuate."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 135
+     }
+    ],
+    "reason": "Blue runs on a modestly elevated plateau with a sharp spike at 53, then steps back into the grey baseline near 135."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1348,
+  "prompt_tokens": 5677,
+  "total_tokens": 7025,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 512,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5674,
+   "cached_tokens": 0
+  }
+ }
+}

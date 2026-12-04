@@ -1,0 +1,228 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 6,
+  "start": 13848,
+  "end": 13929,
+  "lo": 13748,
+  "step": 1,
+  "n": 281,
+  "candidates": [
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   22,
+   23,
+   25
+  ],
+  "neighbours": {
+   "5": [
+    11829,
+    12298,
+    12829,
+    14949,
+    13228
+   ],
+   "8": [
+    12304,
+    20501,
+    11768,
+    20064,
+    13141
+   ],
+   "9": [
+    17272,
+    17747,
+    13344,
+    16520,
+    15804
+   ],
+   "10": [
+    6548,
+    17272,
+    3020,
+    5109,
+    10867
+   ],
+   "11": [
+    12304,
+    20482,
+    11771,
+    23060,
+    20064
+   ],
+   "12": [
+    12304,
+    23060,
+    20064,
+    13141,
+    21279
+   ],
+   "14": [
+    20501,
+    12304,
+    20064,
+    11771,
+    263
+   ],
+   "15": [
+    12285,
+    2938,
+    20501,
+    11768,
+    13438
+   ],
+   "22": [
+    15189,
+    18063,
+    22389,
+    7973,
+    19503
+   ],
+   "23": [
+    14262,
+    13432,
+    22091,
+    22691,
+    21413
+   ],
+   "25": [
+    22647,
+    22161,
+    21066,
+    20735,
+    14391
+   ]
+  },
+  "images": [
+   "machine-1-4_iv6_p1.png",
+   "machine-1-4_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "5": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 180
+     }
+    ],
+    "reason": "Blue makes a series of sharp upward swings above the grey traces, then drops back into their lower range around index 180."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 115,
+      "end": 176
+     }
+    ],
+    "reason": "Blue shows a sustained burst of tall spikes, while the grey traces show isolated spikes rather than a comparable burst."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 76,
+      "end": 78
+     }
+    ],
+    "reason": "Blue has an isolated spike at index 77 that is taller than the grey spikes and exceeds the usual deviation limit."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike at index 77 stands out visually, but its measured deviation remains within the grey-to-grey variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 176
+     }
+    ],
+    "reason": "Blue repeatedly spikes far above its baseline, while the grey traces show occasional tall spikes but no comparably dense burst."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 176
+     }
+    ],
+    "reason": "Blue changes from mostly flat with isolated spikes to a dense train of spikes that the grey traces do not reproduce."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 176
+     }
+    ],
+    "reason": "Blue shows a prolonged burst of tall spikes that differs from the isolated peaks in the grey traces."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 176
+     }
+    ],
+    "reason": "Blue switches from small baseline fluctuations to a dense burst of tall spikes, with the peak near index 140 exceeding the grey-to-grey deviation limit."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 2
+     },
+     {
+      "start": 82,
+      "end": 84
+     }
+    ],
+    "reason": "Blue follows the grey traces' broad dip and recovery but has two brief upward spikes near indices 1 and 83 that exceed the usual deviation limit."
+   },
+   "23": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue steps down near index 168, but both levels remain within the variation shown by the grey traces."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue stays near a steady level with intermittent spikes, including the late peaks, whose deviations remain within the grey-to-grey variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1934,
+  "prompt_tokens": 5409,
+  "total_tokens": 7343,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1261,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5406,
+   "cached_tokens": 0
+  }
+ }
+}

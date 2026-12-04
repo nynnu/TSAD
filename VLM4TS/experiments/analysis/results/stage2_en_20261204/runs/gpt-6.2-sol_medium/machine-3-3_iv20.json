@@ -1,0 +1,299 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 20,
+  "start": 19370,
+  "end": 19899,
+  "lo": 19106,
+  "step": 4,
+  "n": 265,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   27,
+   30,
+   34,
+   35,
+   36,
+   37
+  ],
+  "neighbours": {
+   "0": [
+    20559,
+    410,
+    15606,
+    10585,
+    6959
+   ],
+   "1": [
+    9914,
+    22510,
+    8457,
+    11335,
+    15576
+   ],
+   "2": [
+    22515,
+    9915,
+    8456,
+    11336,
+    15624
+   ],
+   "3": [
+    9916,
+    8456,
+    22516,
+    11337,
+    21425
+   ],
+   "18": [
+    20559,
+    400,
+    9008,
+    10482,
+    7616
+   ],
+   "19": [
+    20546,
+    9026,
+    386,
+    10517,
+    6146
+   ],
+   "20": [
+    20596,
+    400,
+    9026,
+    10482,
+    11929
+   ],
+   "21": [
+    20546,
+    400,
+    9026,
+    10505,
+    11906
+   ],
+   "22": [
+    9026,
+    20546,
+    446,
+    10466,
+    7586
+   ],
+   "24": [
+    386,
+    9026,
+    20546,
+    10497,
+    7586
+   ],
+   "27": [
+    20559,
+    400,
+    9026,
+    10482,
+    11929
+   ],
+   "30": [
+    20596,
+    400,
+    9026,
+    10506,
+    11929
+   ],
+   "34": [
+    9026,
+    386,
+    20591,
+    11906,
+    21986
+   ],
+   "35": [
+    9026,
+    386,
+    20591,
+    11906,
+    21986
+   ],
+   "36": [
+    9026,
+    386,
+    20591,
+    11906,
+    21986
+   ],
+   "37": [
+    9026,
+    386,
+    20591,
+    11906,
+    21986
+   ]
+  },
+  "images": [
+   "machine-3-3_iv20_p1.png",
+   "machine-3-3_iv20_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 143,
+      "end": 167
+     }
+    ],
+    "reason": "Blue repeatedly jumps to the panel maximum and drops back, a burst not seen in the grey traces."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 143,
+      "end": 168
+     }
+    ],
+    "reason": "Blue shows a cluster of tall, closely spaced pulses, whereas grey shows only an isolated tall spike."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 143,
+      "end": 170
+     }
+    ],
+    "reason": "Blue makes several sharp peaks with deep dips between them, a sequence not reproduced by the grey traces even though one grey peak reaches a similar height."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 143,
+      "end": 176
+     }
+    ],
+    "reason": "Blue rises into a broad cluster of peaks, culminating in a tall crest before decaying toward baseline, while grey stays much lower."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 80,
+      "end": 168
+     }
+    ],
+    "reason": "Blue repeatedly surges well above grey, with an especially tall spike near 122 and a later run of high pulses."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 80,
+      "end": 138
+     }
+    ],
+    "reason": "Several early spikes and short pulses rise above the grey range, most clearly around 122 and 134–136."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 80,
+      "end": 168
+     }
+    ],
+    "reason": "Blue shows repeated pulses higher than the grey traces, including a standout spike near 122."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 80,
+      "end": 138
+     }
+    ],
+    "reason": "A series of early upward pulses exceeds the grey variation, with the clearest departures near 122 and 134–136."
+   },
+   "22": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike and subsequent low-level fluctuations have grey counterparts, and the deviations stay within the grey reference variation."
+   },
+   "24": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The early spike, low-level oscillations and gradual rise are consistent with the patterns and variation in grey."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 80,
+      "end": 168
+     }
+    ],
+    "reason": "Blue repeatedly pulses above grey, with its largest upward departure near 122."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 80,
+      "end": 138
+     }
+    ],
+    "reason": "Several early pulses exceed the grey variation, especially the spike near 122 and the short crest around 134–136."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The early spike, oscillatory trough and later rise have grey counterparts, with differences within the reference variation."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The spike and oscillatory trough are recurring shapes, and the later rise stays within the grey reference variation."
+   },
+   "36": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The early spike, repeated oscillations and later recovery are consistent with the shapes and variation seen in grey."
+   },
+   "37": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The spike, oscillatory trough and later rise have grey counterparts, with no departure beyond the reference variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1397,
+  "prompt_tokens": 7383,
+  "total_tokens": 8780,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 512,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

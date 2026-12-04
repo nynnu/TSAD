@@ -1,0 +1,277 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 5,
+  "start": 15132,
+  "end": 15303,
+  "lo": 15032,
+  "step": 2,
+  "n": 186,
+  "candidates": [
+   1,
+   2,
+   3,
+   18,
+   20,
+   21,
+   23,
+   24,
+   25,
+   28,
+   29,
+   30,
+   31,
+   33,
+   34,
+   35
+  ],
+  "neighbours": {
+   "1": [
+    16147,
+    18276,
+    12293,
+    22199,
+    19836
+   ],
+   "2": [
+    16140,
+    18279,
+    12313,
+    22197,
+    19836
+   ],
+   "3": [
+    16139,
+    18285,
+    12310,
+    22196,
+    13614
+   ],
+   "18": [
+    19835,
+    16141,
+    18296,
+    12309,
+    13704
+   ],
+   "20": [
+    16141,
+    18281,
+    19835,
+    12310,
+    22193
+   ],
+   "21": [
+    16140,
+    18281,
+    19835,
+    12310,
+    22193
+   ],
+   "23": [
+    16140,
+    13671,
+    12310,
+    17751,
+    25045
+   ],
+   "24": [
+    16140,
+    18279,
+    19835,
+    13609,
+    12310
+   ],
+   "25": [
+    16140,
+    12310,
+    13671,
+    17743,
+    25042
+   ],
+   "28": [
+    22180,
+    12426,
+    5696,
+    11521,
+    7640
+   ],
+   "29": [
+    16142,
+    23666,
+    12131,
+    13624,
+    27328
+   ],
+   "30": [
+    16140,
+    18279,
+    19835,
+    12310,
+    22193
+   ],
+   "31": [
+    16141,
+    18281,
+    13639,
+    22194,
+    19835
+   ],
+   "33": [
+    11656,
+    25444,
+    1571,
+    12682,
+    4960
+   ],
+   "34": [
+    16140,
+    18278,
+    12315,
+    22192,
+    19835
+   ],
+   "35": [
+    16140,
+    18278,
+    12315,
+    22192,
+    19835
+   ]
+  },
+  "images": [
+   "machine-1-1_iv5_p1.png",
+   "machine-1-1_iv5_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue oscillations and brief peaks are comparable to those in the grey traces."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace rises slightly later than most grey traces but follows the same broad rise, plateau, and drop."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The smooth rise, rounded crest, and decline are all represented in the grey traces."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The early crest and later oscillations occur in the grey traces, some of which show larger peaks."
+   },
+   "20": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The early cluster of peaks and the later drop follow shapes already present in the grey traces."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The early crest, uneven plateau, and subsequent drop are comparable to the grey patterns."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 55,
+      "end": 80
+     },
+     {
+      "start": 109,
+      "end": 112
+     }
+    ],
+    "reason": "Blue forms a sustained raised hump where grey mostly shows brief peaks, then produces a separate narrow spike near 110."
+   },
+   "24": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "A grey trace shows a comparable early crest, and the later oscillations and drop are also represented in grey."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 55,
+      "end": 80
+     },
+     {
+      "start": 109,
+      "end": 113
+     }
+    ],
+    "reason": "The blue trace stays elevated through an early hump and later spikes near 110 without a comparable grey peak there."
+   },
+   "28": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The trace is mostly flat with brief spikes, but the supplied comparison reports no deviation from grey at any index."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 54,
+      "end": 106
+     }
+    ],
+    "reason": "Blue rises into a broad hump with several sharp crests and an elevated shoulder, while the grey traces remain mostly near baseline apart from isolated spikes."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The early peaks, uneven plateau, and steep decline have counterparts in the grey traces."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 55,
+      "end": 70
+     }
+    ],
+    "reason": "Blue climbs into a cluster of high early peaks that stands above the grey traces before returning to their spread."
+   },
+   "33": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The trace has brief spikes on a noisy baseline, but the supplied comparison reports no deviation from grey at any index."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue runs low before the main rise, but its rise, mid-window dip, and final drop remain within the variation shown by grey."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The delayed rise and short mid-window dip do not stand out from the spread of the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 2087,
+  "prompt_tokens": 7013,
+  "total_tokens": 9100,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1229,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7010,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 17,
+  "start": 13598,
+  "end": 13628,
+  "lo": 13498,
+  "step": 1,
+  "n": 230,
+  "candidates": [
+   0,
+   1,
+   2,
+   8,
+   9,
+   10,
+   11,
+   14,
+   17,
+   29,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    10617,
+    6298,
+    12057,
+    16378,
+    9178
+   ],
+   "1": [
+    9178,
+    10617,
+    12058,
+    13819,
+    6299
+   ],
+   "2": [
+    10617,
+    12058,
+    6299,
+    9178,
+    17818
+   ],
+   "8": [
+    5053,
+    9177,
+    11352,
+    10617,
+    12057
+   ],
+   "9": [
+    9177,
+    16378,
+    6298,
+    540,
+    17817
+   ],
+   "10": [
+    9177,
+    19257,
+    8607,
+    539,
+    17818
+   ],
+   "11": [
+    6850,
+    17025,
+    6072,
+    8743,
+    7091
+   ],
+   "14": [
+    14920,
+    11351,
+    9177,
+    15461,
+    11877
+   ],
+   "17": [
+    3898,
+    5234,
+    5548,
+    3536,
+    20391
+   ],
+   "29": [
+    12058,
+    10618,
+    6298,
+    16378,
+    10857
+   ],
+   "34": [
+    12058,
+    10616,
+    22893,
+    6427,
+    13770
+   ],
+   "35": [
+    12058,
+    10616,
+    22893,
+    6427,
+    13770
+   ]
+  },
+  "images": [
+   "machine-1-6_iv17_p1.png",
+   "machine-1-6_iv17_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same sharp spike and return to baseline as the blue trace."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The two prominent blue peaks have grey counterparts, and their deviations stay within usual variation."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same broad peak and taper, with the blue differences staying within usual variation."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow blue spike has a matching grey spike, and the difference in height is within usual variation."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 118
+     }
+    ],
+    "reason": "The brief blue spike rises beyond the usual variation of the grey spikes near index 115 before returning to the flat baseline."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short blue burst and return to a flat baseline match the grey spike pattern."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 98,
+      "end": 103
+     },
+     {
+      "start": 113,
+      "end": 120
+     }
+    ],
+    "reason": "Two sharp blue spikes, near indices 99 and 116, rise beyond the usual variation of the grey traces."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 113,
+      "end": 120
+     }
+    ],
+    "reason": "The blue spike peaks near index 116 above the usual grey variation, then quickly falls back."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show narrow pulses on a flat baseline, and the blue pulse heights stay within usual variation."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same trough, jagged rise, and subsequent drop as the blue trace."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue dip and oscillating rebound follow the grey pattern, with deviations within usual variation."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show a comparable dip and oscillating rebound, and the blue departures stay within usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 802,
+  "prompt_tokens": 5677,
+  "total_tokens": 6479,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 194,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5674,
+   "cached_tokens": 0
+  }
+ }
+}

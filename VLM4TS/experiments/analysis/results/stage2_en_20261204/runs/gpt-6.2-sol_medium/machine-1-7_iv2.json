@@ -1,0 +1,311 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 2,
+  "start": 2921,
+  "end": 2986,
+  "lo": 2821,
+  "step": 1,
+  "n": 265,
+  "candidates": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   27,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "neighbours": {
+   "18": [
+    12871,
+    1349,
+    21511,
+    11430,
+    9995
+   ],
+   "19": [
+    12883,
+    1355,
+    21531,
+    11430,
+    5686
+   ],
+   "20": [
+    12883,
+    1343,
+    21511,
+    11430,
+    10005
+   ],
+   "21": [
+    12883,
+    1349,
+    21511,
+    11430,
+    10005
+   ],
+   "22": [
+    12883,
+    17200,
+    1355,
+    10005,
+    7112
+   ],
+   "24": [
+    12883,
+    1355,
+    21538,
+    5686,
+    10005
+   ],
+   "27": [
+    12883,
+    1343,
+    21511,
+    11430,
+    10005
+   ],
+   "30": [
+    12883,
+    1349,
+    21511,
+    11430,
+    10005
+   ],
+   "31": [
+    1341,
+    21511,
+    12873,
+    11429,
+    9994
+   ],
+   "32": [
+    2489,
+    1920,
+    5892,
+    1565,
+    15938
+   ],
+   "33": [
+    6844,
+    4247,
+    2515,
+    15503,
+    5404
+   ],
+   "34": [
+    1230,
+    11430,
+    12994,
+    21511,
+    14659
+   ],
+   "35": [
+    1230,
+    11430,
+    12994,
+    21511,
+    14659
+   ]
+  },
+  "images": [
+   "machine-1-7_iv2_p1.png",
+   "machine-1-7_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 5,
+      "end": 38
+     },
+     {
+      "start": 110,
+      "end": 122
+     }
+    ],
+    "reason": "An early crest gives way to a sharp drop and a low trough, and the later upward spikes near 112–113 and 120 exceed the variation among the grey traces."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 5,
+      "end": 38
+     },
+     {
+      "start": 111,
+      "end": 114
+     }
+    ],
+    "reason": "The early drop at 14 and the later upward spike at 112–113 both extend slightly beyond the variation among the grey traces."
+   },
+   "20": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 5,
+      "end": 38
+     },
+     {
+      "start": 110,
+      "end": 122
+     }
+    ],
+    "reason": "An early crest is followed by a sharp drop below the grey traces, and a later pair of upward spikes near 112–113 and 120 exceeds their usual variation."
+   },
+   "21": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 5,
+      "end": 38
+     },
+     {
+      "start": 110,
+      "end": 122
+     }
+    ],
+    "reason": "The early plunge near 14 is deeper than the grey traces show, and the later peaks near 112–113 and 120 are higher than their usual peaks."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 5,
+      "end": 35
+     }
+    ],
+    "reason": "The early crest falls abruptly into a trough with a minimum below the grey traces’ usual variation, while the peaks in the flagged band stay within it."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 13,
+      "end": 15
+     }
+    ],
+    "reason": "Only the sharp downward spike at 14 falls outside the grey traces’ usual variation, and even that departure is marginal."
+   },
+   "27": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 5,
+      "end": 38
+     },
+     {
+      "start": 110,
+      "end": 122
+     }
+    ],
+    "reason": "The early peak collapses into a trough below the grey traces, followed later by two upward spikes that exceed the reference variation."
+   },
+   "30": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 5,
+      "end": 38
+     },
+     {
+      "start": 110,
+      "end": 122
+     }
+    ],
+    "reason": "A sharp early drop near 14 and two later upward spikes near 112–113 and 120 extend beyond the variation among the grey traces."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 42
+     },
+     {
+      "start": 60,
+      "end": 142
+     }
+    ],
+    "reason": "An unusually tall initial spike flips into a deep trough, followed later by a sustained low stretch and several swings outside the grey traces."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 135,
+      "end": 264
+     }
+    ],
+    "reason": "Blue jumps sharply from the near-zero baseline, fluctuates briefly, and settles on a high plateau that the grey traces never reach."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 135,
+      "end": 264
+     }
+    ],
+    "reason": "Blue steps sharply upward and stays at a noisy high level through the end, while the grey traces remain near their original baseline."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 43
+     },
+     {
+      "start": 60,
+      "end": 130
+     }
+    ],
+    "reason": "A tall early spike reverses into a deep trough, and a later depressed stretch contains repeated downward swings not matched by the grey traces."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 43
+     },
+     {
+      "start": 60,
+      "end": 130
+     }
+    ],
+    "reason": "The initial spike and plunge stand out from the grey traces, followed by a later low stretch with repeated sharp dips."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1673,
+  "prompt_tokens": 6262,
+  "total_tokens": 7935,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 703,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 6259,
+   "cached_tokens": 0
+  }
+ }
+}

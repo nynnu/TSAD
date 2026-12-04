@@ -1,0 +1,150 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 12,
+  "start": 20184,
+  "end": 20234,
+  "lo": 20084,
+  "step": 1,
+  "n": 250,
+  "candidates": [
+   8,
+   11,
+   12,
+   14,
+   15
+  ],
+  "neighbours": {
+   "8": [
+    12332,
+    2734,
+    21307,
+    10323,
+    7691
+   ],
+   "11": [
+    11808,
+    12332,
+    2734,
+    13444,
+    7691
+   ],
+   "12": [
+    12332,
+    10323,
+    21307,
+    2734,
+    20512
+   ],
+   "14": [
+    12332,
+    11808,
+    13468,
+    2734,
+    7691
+   ],
+   "15": [
+    12332,
+    2734,
+    14828,
+    7691,
+    13444
+   ]
+  },
+  "images": [
+   "machine-1-4_iv12_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 13,
+      "end": 15
+     },
+     {
+      "start": 107,
+      "end": 148
+     }
+    ],
+    "reason": "The blue trace has an isolated tall spike and a later burst of tall spikes, neither of which appears in the grey traces."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 13,
+      "end": 15
+     },
+     {
+      "start": 107,
+      "end": 148
+     }
+    ],
+    "reason": "A sharp early spike and a later series of sharp peaks rise well above the small fluctuations in the grey traces."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 13,
+      "end": 15
+     },
+     {
+      "start": 107,
+      "end": 148
+     }
+    ],
+    "reason": "The blue trace jumps from a flat baseline into one tall spike and later a cluster of tall spikes, while the grey traces show only smaller isolated blips."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 13,
+      "end": 15
+     },
+     {
+      "start": 107,
+      "end": 148
+     }
+    ],
+    "reason": "One tall spike followed later by a burst of narrow peaks stands out from the low-amplitude variation in the grey traces."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 13,
+      "end": 15
+     },
+     {
+      "start": 107,
+      "end": 148
+     }
+    ],
+    "reason": "The grey traces share the blue trace's small recurring oscillations, but not its isolated tall spike or later burst of tall spikes."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 477,
+  "prompt_tokens": 2851,
+  "total_tokens": 3328,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 85,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2848,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 15,
+  "start": 22250,
+  "end": 22281,
+  "lo": 22150,
+  "step": 1,
+  "n": 231,
+  "candidates": [
+   0,
+   5,
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "neighbours": {
+   "0": [
+    20440,
+    474,
+    11994,
+    3359,
+    19148
+   ],
+   "5": [
+    13510,
+    7750,
+    9190,
+    21179,
+    14950
+   ],
+   "9": [
+    16390,
+    18730,
+    16990,
+    19270,
+    15670
+   ],
+   "10": [
+    16390,
+    18730,
+    19963,
+    13587,
+    16990
+   ],
+   "11": [
+    19270,
+    16390,
+    20710,
+    17830,
+    13510
+   ],
+   "12": [
+    16390,
+    19270,
+    14410,
+    17830,
+    7137
+   ],
+   "23": [
+    17667,
+    11948,
+    2281,
+    9462,
+    905
+   ],
+   "25": [
+    17667,
+    11948,
+    2254,
+    9462,
+    905
+   ]
+  },
+  "images": [
+   "machine-1-5_iv15_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 94,
+      "end": 98
+     }
+    ],
+    "reason": "The blue pulse peaking at index 95 rises above the usual pulse heights, whereas the pulse near 117 has a grey counterpart."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same abrupt drop near 117, and the blue trace settles within their range of lower levels."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near 117 also appears in the grey traces, and the smaller blue spikes stay within usual variation."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The main spike near 117 recurs in the grey traces, and the smaller spike near 95 stays within usual variation."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same sharp spike near 117, and its height difference is within usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief spike near 117 and the otherwise flat baseline both match the recurring grey pattern."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 92,
+      "end": 98
+     },
+     {
+      "start": 116,
+      "end": 118
+     }
+    ],
+    "reason": "A short rise peaking near 95 and a much taller, narrow spike at 117 both exceed the usual grey variation."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 92,
+      "end": 98
+     },
+     {
+      "start": 116,
+      "end": 118
+     }
+    ],
+    "reason": "The blue trace rises above its usual fluctuations near 95 and shows a sharp spike at 117 that the grey traces do not show."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 602,
+  "prompt_tokens": 3787,
+  "total_tokens": 4389,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 131,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3784,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 26,
+  "start": 22233,
+  "end": 22277,
+  "lo": 22133,
+  "step": 1,
+  "n": 244,
+  "candidates": [
+   0,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   25
+  ],
+  "neighbours": {
+   "0": [
+    534,
+    1974,
+    3415,
+    5047,
+    1719
+   ],
+   "6": [
+    22463,
+    21788,
+    22717,
+    17333,
+    17588
+   ],
+   "8": [
+    534,
+    3414,
+    1974,
+    127,
+    5048
+   ],
+   "9": [
+    1974,
+    17812,
+    534,
+    16373,
+    6293
+   ],
+   "10": [
+    16372,
+    1974,
+    6292,
+    534,
+    17812
+   ],
+   "11": [
+    534,
+    23288,
+    22808,
+    2529,
+    1435
+   ],
+   "12": [
+    1973,
+    533,
+    3414,
+    126,
+    23151
+   ],
+   "13": [
+    3903,
+    22613,
+    1023,
+    21883,
+    534
+   ],
+   "14": [
+    534,
+    3414,
+    1974,
+    23336,
+    1024
+   ],
+   "25": [
+    3633,
+    21879,
+    22937,
+    22579,
+    3877
+   ]
+  },
+  "images": [
+   "machine-1-6_iv26_p1.png",
+   "machine-1-6_iv26_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peak near 120 has a grey counterpart, and the surrounding fluctuations stay within the usual variation."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow upward spikes recur in the grey traces, and the baseline stays within their usual spread."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, brief spike near 120 is also present in the grey traces, and its deviations stay within the usual variation."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short, uneven peak near 120 has grey counterparts, and the trace otherwise stays near its usual flat baseline."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief peak near 120 is smaller than some comparable grey peaks and stays within the usual variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 117,
+      "end": 126
+     },
+     {
+      "start": 192,
+      "end": 194
+     }
+    ],
+    "reason": "Blue forms a short elevated plateau around 118–125 that the grey traces do not sustain, then produces a sharp spike at 193 that exceeds the usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall pulse near 120 and the smaller isolated spikes stay within the variation shown by the grey traces."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peak near 119 and the uneven decline afterward have grey counterparts and stay within the usual variation."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall spike near 121 and its taper resemble peaks in the grey traces and stay within the usual variation."
+   },
+   "25": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The ongoing oscillations and late dip stay within the usual variation of the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 813,
+  "prompt_tokens": 4824,
+  "total_tokens": 5637,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 289,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4821,
+   "cached_tokens": 0
+  }
+ }
+}

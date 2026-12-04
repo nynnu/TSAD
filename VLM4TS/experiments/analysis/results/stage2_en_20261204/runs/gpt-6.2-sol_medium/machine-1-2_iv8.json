@@ -1,0 +1,173 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 8,
+  "start": 18647,
+  "end": 18808,
+  "lo": 18547,
+  "step": 2,
+  "n": 181,
+  "candidates": [
+   4,
+   12,
+   15,
+   16,
+   17,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "4": [
+    5715,
+    11566,
+    8182,
+    15389,
+    1444
+   ],
+   "12": [
+    17311,
+    10051,
+    14513,
+    21551,
+    11483
+   ],
+   "15": [
+    7297,
+    7806,
+    18978,
+    22987,
+    2836
+   ],
+   "16": [
+    13853,
+    8589,
+    10072,
+    15872,
+    23067
+   ],
+   "17": [
+    12338,
+    17027,
+    1798,
+    8187,
+    7307
+   ],
+   "31": [
+    8680,
+    7960,
+    9410,
+    10300,
+    10850
+   ],
+   "34": [
+    6695,
+    3664,
+    5344,
+    12455,
+    20823
+   ],
+   "35": [
+    7611,
+    20823,
+    6695,
+    4,
+    974
+   ]
+  },
+  "images": [
+   "machine-1-2_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The downward steps and later low plateau resemble the grey traces, and the level differences stay within usual variation."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 25,
+      "end": 27
+     },
+     {
+      "start": 53,
+      "end": 75
+     }
+    ],
+    "reason": "The isolated spike near 26 and the burst from 53 to 75 contain peaks that rise above the usual grey-trace variation."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 65
+     }
+    ],
+    "reason": "The sharp spike peaking at 64 exceeds the grey-trace variation, while the later spikes stay within it."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The short spikes around 56–69 stay within the grey-trace variation once small timing offsets are allowed."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief peak near 100 is lower and broader in blue, but the grey traces show a peak in the same region and the deviations stay within usual variation."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 99,
+      "end": 101
+     }
+    ],
+    "reason": "The narrow spike at 100 has no matching grey spike, whereas the later spike stays within the reference variation."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 99,
+      "end": 126
+     }
+    ],
+    "reason": "The grey traces show isolated spikes of similar height, but only blue shows a sustained cluster of closely spaced spikes."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 99,
+      "end": 126
+     }
+    ],
+    "reason": "Individual spikes resemble those in the grey traces, but the dense run of repeated spikes near 100–125 appears only in blue."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 809,
+  "prompt_tokens": 3972,
+  "total_tokens": 4781,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 323,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3969,
+   "cached_tokens": 0
+  }
+ }
+}

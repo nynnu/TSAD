@@ -1,0 +1,249 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 3,
+  "start": 11322,
+  "end": 11425,
+  "lo": 11222,
+  "step": 2,
+  "n": 152,
+  "candidates": [
+   1,
+   2,
+   3,
+   8,
+   11,
+   12,
+   14,
+   15,
+   25,
+   29
+  ],
+  "neighbours": {
+   "1": [
+    168,
+    1606,
+    11549,
+    10252,
+    18957
+   ],
+   "2": [
+    178,
+    1609,
+    11549,
+    8822,
+    10257
+   ],
+   "3": [
+    180,
+    1618,
+    8840,
+    11551,
+    10262
+   ],
+   "8": [
+    12272,
+    20442,
+    16102,
+    7632,
+    10252
+   ],
+   "11": [
+    20442,
+    12272,
+    7620,
+    23037,
+    2700
+   ],
+   "12": [
+    23036,
+    7620,
+    13397,
+    20442,
+    5080
+   ],
+   "14": [
+    20442,
+    12272,
+    7620,
+    21220,
+    13100
+   ],
+   "15": [
+    20442,
+    10252,
+    8872,
+    2672,
+    16102
+   ],
+   "25": [
+    12343,
+    16785,
+    12652,
+    16470,
+    18161
+   ],
+   "29": [
+    10496,
+    8737,
+    13550,
+    13181,
+    9891
+   ]
+  },
+  "images": [
+   "machine-1-4_iv3_p1.png",
+   "machine-1-4_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 73,
+      "end": 84
+     }
+    ],
+    "reason": "Blue briefly rises above the grey oscillations, with a sharp peak at index 79, before returning to their usual range."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 73,
+      "end": 95
+     }
+    ],
+    "reason": "Blue forms a distinct double-peaked rise and then gradually falls back toward the grey traces, none of which shows the same rise and fall there."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 72,
+      "end": 151
+     }
+    ],
+    "reason": "Blue climbs in steps to a higher plateau and stays there through the end, while the grey traces either remain lower or pass through that level without flattening."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 52,
+      "end": 100
+     },
+     {
+      "start": 146,
+      "end": 148
+     }
+    ],
+    "reason": "Blue adds a burst of tall spikes to the usual small oscillations and later produces another tall spike near index 147."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 52,
+      "end": 100
+     },
+     {
+      "start": 146,
+      "end": 148
+     }
+    ],
+    "reason": "Blue shows a train of tall spikes and a later isolated spike that the grey traces do not match as a pattern."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 52,
+      "end": 100
+     },
+     {
+      "start": 146,
+      "end": 148
+     }
+    ],
+    "reason": "Blue breaks from the mostly flat baseline with repeated tall spikes, including a dense burst late in the band and an isolated spike near index 147."
+   },
+   "14": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 52,
+      "end": 100
+     },
+     {
+      "start": 146,
+      "end": 148
+     }
+    ],
+    "reason": "Blue replaces the usual small pulses with a cluster of tall spikes and repeats the departure with a single tall spike near index 147."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 52,
+      "end": 100
+     },
+     {
+      "start": 146,
+      "end": 148
+     }
+    ],
+    "reason": "Blue shows repeated tall, narrow spikes and a later isolated spike that stand above the grey traces' small periodic pulses."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 84
+     },
+     {
+      "start": 93,
+      "end": 151
+     }
+    ],
+    "reason": "Blue develops large, irregular swings around the nearly flat grey traces, pauses briefly, and then resumes the swings through the end of the window."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 44,
+      "end": 51
+     },
+     {
+      "start": 74,
+      "end": 84
+     }
+    ],
+    "reason": "Blue shows two early pulses absent from the aligned grey traces and later holds a broad high plateau where the grey traces show only shorter pulses."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1138,
+  "prompt_tokens": 4824,
+  "total_tokens": 5962,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 405,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4821,
+   "cached_tokens": 0
+  }
+ }
+}

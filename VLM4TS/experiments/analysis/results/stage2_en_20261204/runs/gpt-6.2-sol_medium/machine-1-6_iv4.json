@@ -1,0 +1,181 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 4,
+  "start": 2947,
+  "end": 3088,
+  "lo": 2847,
+  "step": 2,
+  "n": 171,
+  "candidates": [
+   4,
+   6,
+   12,
+   15,
+   16,
+   17,
+   18,
+   25
+  ],
+  "neighbours": {
+   "4": [
+    4592,
+    20,
+    361,
+    5717,
+    857
+   ],
+   "6": [
+    5532,
+    3372,
+    3777,
+    2267,
+    4629
+   ],
+   "12": [
+    1137,
+    267,
+    2203,
+    1618,
+    3762
+   ],
+   "15": [
+    2497,
+    1417,
+    117,
+    23067,
+    1067
+   ],
+   "16": [
+    4671,
+    13149,
+    7512,
+    3192,
+    14379
+   ],
+   "17": [
+    20287,
+    1146,
+    419,
+    15859,
+    4094
+   ],
+   "18": [
+    1218,
+    4082,
+    21379,
+    19907,
+    11271
+   ],
+   "25": [
+    454,
+    805,
+    1886,
+    2271,
+    1200
+   ]
+  },
+  "images": [
+   "machine-1-6_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 63,
+      "end": 96
+     },
+     {
+      "start": 100,
+      "end": 134
+     }
+    ],
+    "reason": "Blue makes two abrupt drops that are deeper than the grey dips and recover more slowly, with the second recovery continuing past index 120."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue has brief downward spikes near 64 and 101–107, but their deviations are no larger than the maximum seen among the grey traces."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 4,
+      "end": 6
+     }
+    ],
+    "reason": "The narrow upward spike near index 5 is taller than the grey spikes, while the smaller fluctuations inside the flagged band are within usual variation."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 66
+     },
+     {
+      "start": 100,
+      "end": 108
+     }
+    ],
+    "reason": "A tall spike near 64 and a pair near 102 and 106 rise well above the small recurring pulses in the grey traces."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "A grey trace shows the same narrow spike near index 64, and the smaller blue bumps remain within usual variation."
+   },
+   "17": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 66,
+      "end": 149
+     }
+    ],
+    "reason": "Blue develops repeated tall spikes while the grey traces stay mostly flat, and the spikes continue well past index 120."
+   },
+   "18": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue oscillates like the grey traces, and even its lower stretch near the end stays below the grey-to-grey deviation maximum."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 63,
+      "end": 77
+     },
+     {
+      "start": 100,
+      "end": 117
+     }
+    ],
+    "reason": "Blue drops sharply twice and recovers gradually each time, reaching lows not seen in the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 851,
+  "prompt_tokens": 3972,
+  "total_tokens": 4823,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 334,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3969,
+   "cached_tokens": 0
+  }
+ }
+}

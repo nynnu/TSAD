@@ -1,0 +1,146 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 13,
+  "start": 20039,
+  "end": 20087,
+  "lo": 19939,
+  "step": 1,
+  "n": 248,
+  "candidates": [
+   8,
+   11,
+   12,
+   14,
+   15,
+   18,
+   33
+  ],
+  "neighbours": {
+   "8": [
+    21239,
+    11815,
+    7037,
+    13498,
+    17585
+   ],
+   "11": [
+    21239,
+    7037,
+    13498,
+    11815,
+    17585
+   ],
+   "12": [
+    7037,
+    13498,
+    11815,
+    21239,
+    2970
+   ],
+   "14": [
+    21239,
+    7037,
+    11815,
+    13498,
+    17585
+   ],
+   "15": [
+    21239,
+    2970,
+    4470,
+    10239,
+    18719
+   ],
+   "18": [
+    21379,
+    9820,
+    10089,
+    17534,
+    21631
+   ],
+   "33": [
+    19351,
+    21235,
+    22039,
+    18580,
+    16636
+   ]
+  },
+  "images": [
+   "machine-1-3_iv13_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same narrow spike near index 124, and the rest of the blue trace stays within usual variation."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp spike near index 124 recurs in the grey traces, and the smaller fluctuations stay within usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief spike near index 124 is also present in the grey references, and the blue trace otherwise stays flat."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same sharp spike near index 124, and the smaller bumps do not exceed usual variation."
+   },
+   "15": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 123,
+      "end": 125
+     }
+    ],
+    "reason": "A narrow spike at index 124 rises above the usual variation, while the regularly spaced smaller spikes match the grey traces."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 100,
+      "end": 102
+     }
+    ],
+    "reason": "A brief upward spike at index 101 exceeds the grey traces' usual variation before blue returns to its normal fluctuations."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 96,
+      "end": 99
+     }
+    ],
+    "reason": "A sharp upward spike peaking at index 98 exceeds the grey traces' usual variation, then blue returns to its recurring oscillation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 515,
+  "prompt_tokens": 3519,
+  "total_tokens": 4034,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 115,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3516,
+   "cached_tokens": 0
+  }
+ }
+}

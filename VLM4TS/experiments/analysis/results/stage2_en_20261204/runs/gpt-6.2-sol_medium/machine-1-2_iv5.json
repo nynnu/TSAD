@@ -1,0 +1,158 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 5,
+  "start": 8326,
+  "end": 8425,
+  "lo": 8226,
+  "step": 1,
+  "n": 299,
+  "candidates": [
+   4,
+   13,
+   16,
+   17,
+   19,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "4": [
+    18589,
+    5758,
+    21947,
+    1485,
+    15457
+   ],
+   "13": [
+    9666,
+    11106,
+    3906,
+    5346,
+    2470
+   ],
+   "16": [
+    197,
+    6805,
+    14184,
+    7353,
+    12762
+   ],
+   "17": [
+    1837,
+    4471,
+    12377,
+    17066,
+    18586
+   ],
+   "19": [
+    9666,
+    3916,
+    12565,
+    6796,
+    2466
+   ],
+   "31": [
+    11414,
+    15255,
+    18135,
+    7049,
+    8766
+   ],
+   "34": [
+    1445,
+    1925,
+    4865,
+    15184,
+    19324
+   ],
+   "35": [
+    22264,
+    764,
+    4865,
+    185,
+    1085
+   ]
+  },
+  "images": [
+   "machine-1-2_iv5_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "4": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The two downward steps resemble those in the grey traces, and the lower final plateau stays within the usual level variation."
+   },
+   "13": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The burst of rapid oscillations and tall spikes also appears in the grey traces, and the blue peaks stay within the usual variation."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The two brief spikes rise from an otherwise flat baseline and stay within the usual spike variation."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 159 has a counterpart in the grey traces, and its height difference stays within the usual spike variation."
+   },
+   "19": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The oscillatory burst and its sharp peaks have counterparts in the grey traces, with deviations within the usual variation."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and single narrow spike match the grey traces exactly."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 141,
+      "end": 173
+     }
+    ],
+    "reason": "Four evenly spaced upward spikes appear in blue while the grey traces remain flat."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 141,
+      "end": 173
+     },
+     {
+      "start": 218,
+      "end": 220
+     }
+    ],
+    "reason": "Blue shows a train of four evenly spaced spikes and a later isolated spike with no grey counterparts at those positions."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 641,
+  "prompt_tokens": 3787,
+  "total_tokens": 4428,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 209,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3784,
+   "cached_tokens": 0
+  }
+ }
+}

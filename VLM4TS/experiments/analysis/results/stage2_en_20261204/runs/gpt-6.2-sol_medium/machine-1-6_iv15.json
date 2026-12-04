@@ -1,0 +1,279 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 15,
+  "start": 12163,
+  "end": 12196,
+  "lo": 12063,
+  "step": 1,
+  "n": 233,
+  "candidates": [
+   0,
+   1,
+   2,
+   8,
+   9,
+   10,
+   12,
+   14,
+   16,
+   17,
+   27,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    10623,
+    13504,
+    9184,
+    2959,
+    14943
+   ],
+   "1": [
+    10623,
+    9183,
+    15288,
+    13724,
+    7933
+   ],
+   "2": [
+    10622,
+    15048,
+    13503,
+    9007,
+    11749
+   ],
+   "8": [
+    10623,
+    5059,
+    7743,
+    13504,
+    11358
+   ],
+   "9": [
+    20704,
+    10623,
+    11358,
+    7743,
+    9184
+   ],
+   "10": [
+    20704,
+    7743,
+    11358,
+    4864,
+    10623
+   ],
+   "12": [
+    5059,
+    10623,
+    13504,
+    11358,
+    7743
+   ],
+   "14": [
+    14927,
+    4865,
+    15468,
+    10623,
+    9655
+   ],
+   "16": [
+    4957,
+    13032,
+    20378,
+    6244,
+    1511
+   ],
+   "17": [
+    8703,
+    14221,
+    7256,
+    10366,
+    9829
+   ],
+   "27": [
+    10623,
+    6303,
+    13503,
+    14943,
+    9185
+   ],
+   "29": [
+    16383,
+    13503,
+    10624,
+    6303,
+    14944
+   ],
+   "30": [
+    10623,
+    13503,
+    6303,
+    14943,
+    9184
+   ],
+   "31": [
+    10623,
+    14943,
+    16384,
+    9517,
+    6168
+   ],
+   "34": [
+    10623,
+    13642,
+    20704,
+    6303,
+    23113
+   ],
+   "35": [
+    10623,
+    13642,
+    20704,
+    6303,
+    23113
+   ]
+  },
+  "images": [
+   "machine-1-6_iv15_p1.png",
+   "machine-1-6_iv15_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 122,
+      "end": 125
+     }
+    ],
+    "reason": "The grey traces share the first spike near 109, but none shows a comparable second spike near 123."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same sharp spike near 109, and the remaining peaks are within the usual variation."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peak near 110 and the gradual decline that follows are also present in the grey traces."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 125
+     }
+    ],
+    "reason": "The grey traces share the first spike near 109, but the second spike near 123 rises well above them."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 213,
+      "end": 216
+     }
+    ],
+    "reason": "The grey traces share the two earlier spikes, but only blue shows a short, flat-topped pulse near 214–215."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 213,
+      "end": 217
+     }
+    ],
+    "reason": "The grey traces share the earlier spikes but stay near baseline during the narrow blue spike near 215."
+   },
+   "12": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 121,
+      "end": 125
+     }
+    ],
+    "reason": "The first large spike is shared with the grey traces, but the second spike near 123–124 rises well above them."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same brief dip and rebound spike near 109, and the later dips are within the usual variation."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and narrow spike near 123 coincide with the grey traces."
+   },
+   "17": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The flat baseline and narrow spike near 123 coincide with the grey traces."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces also show the trough near 110, the sharp rebound, and the gradual decline that follows."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The jagged rise to a peak near 129 and the subsequent drop are also present in the grey traces."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The trough near 110 and the rebound to a higher level follow the same pattern as the grey traces."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 129,
+      "end": 160
+     }
+    ],
+    "reason": "After the shared trough and rebound, blue stays consistently elevated while the grey traces settle lower."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp trough near 110 and the rebound to a higher, fluctuating level also appear in the grey traces."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same sharp trough near 110 and the subsequent rise and fluctuations."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1409,
+  "prompt_tokens": 7013,
+  "total_tokens": 8422,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 576,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7010,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,264 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 13,
+  "start": 9277,
+  "end": 9316,
+  "lo": 9177,
+  "step": 1,
+  "n": 239,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   21,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "neighbours": {
+   "0": [
+    10616,
+    13497,
+    2967,
+    14937,
+    12056
+   ],
+   "1": [
+    10616,
+    6298,
+    7736,
+    12057,
+    1978
+   ],
+   "2": [
+    10616,
+    6298,
+    7736,
+    1409,
+    13497
+   ],
+   "3": [
+    1408,
+    2596,
+    3001,
+    10616,
+    22757
+   ],
+   "8": [
+    13498,
+    11351,
+    16378,
+    10616,
+    5053
+   ],
+   "9": [
+    13498,
+    6298,
+    17817,
+    10616,
+    16378
+   ],
+   "10": [
+    13498,
+    17817,
+    4858,
+    14488,
+    16377
+   ],
+   "11": [
+    5436,
+    5053,
+    15756,
+    6134,
+    16091
+   ],
+   "12": [
+    13498,
+    5052,
+    11351,
+    10616,
+    17818
+   ],
+   "14": [
+    11352,
+    13498,
+    15281,
+    12580,
+    5052
+   ],
+   "21": [
+    14935,
+    10615,
+    12056,
+    17682,
+    6295
+   ],
+   "29": [
+    16377,
+    17817,
+    7736,
+    4374,
+    12057
+   ],
+   "30": [
+    14935,
+    10615,
+    12056,
+    2793,
+    4077
+   ],
+   "31": [
+    2582,
+    17681,
+    10615,
+    9419,
+    14935
+   ],
+   "34": [
+    3,
+    14935,
+    17684,
+    4237,
+    23018
+   ],
+   "35": [
+    3,
+    14935,
+    17684,
+    4237,
+    23018
+   ]
+  },
+  "images": [
+   "machine-1-6_iv13_p1.png",
+   "machine-1-6_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief upward spike near 117 resembles spikes in the grey traces and is within their usual variation."
+   },
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peak and quick return near 115–118 recur in the grey traces."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp rise near 117 and its gradual decay are also visible in the grey traces."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 105,
+      "end": 126
+     }
+    ],
+    "reason": "Blue dips below the grey traces, then rises to a higher peak near 117 and decays back into the grey spread."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, narrow pulse near 115–118 has counterparts of similar height and width in the grey traces."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The pulse around 115–118 and its abrupt return to the near-flat baseline are also seen in the grey traces."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow upward pulse near 115 repeats the shape of the grey pulses, including the quick return to baseline."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 114,
+      "end": 117
+     }
+    ],
+    "reason": "A brief upward spike at 116 exceeds the usual grey variation before blue returns to its prior oscillations."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The tall, flat-topped pulse near 115–118 is also present in the grey traces."
+   },
+   "14": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow peak near 116 and the sharp fall afterward match a recurring pattern in the grey traces."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The dip near 115, the rise that follows, and the gradual decline all have counterparts in the grey traces."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The oscillating rise, sharp crest near 135, and rapid fall follow the same pattern as the grey traces."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The dip near 116 and rebound into a broad crest recur in the grey traces, with differences within the usual variation."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 99,
+      "end": 120
+     }
+    ],
+    "reason": "Blue rises above the grey traces, then plunges into a trough near 116–117 that is deeper than usual before rebounding."
+   },
+   "34": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp dip near 116 and rebound into a broader rise follow a recurring grey pattern and stay within its usual variation."
+   },
+   "35": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow trough near 116 and the broader rise afterward resemble the grey traces, with deviations within the usual variation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1338,
+  "prompt_tokens": 7383,
+  "total_tokens": 8721,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 522,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,360 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 9,
+  "start": 17341,
+  "end": 17684,
+  "lo": 17170,
+  "step": 3,
+  "n": 229,
+  "candidates": [
+   2,
+   3,
+   6,
+   9,
+   18,
+   23,
+   24,
+   25,
+   26,
+   28,
+   29,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "neighbours": {
+   "2": [
+    19748,
+    18198,
+    16064,
+    14950,
+    13533
+   ],
+   "3": [
+    19750,
+    18203,
+    16060,
+    14950,
+    13539
+   ],
+   "6": [
+    19443,
+    18739,
+    18041,
+    15955,
+    5474
+   ],
+   "9": [
+    21011,
+    18273,
+    16012,
+    7612,
+    26183
+   ],
+   "18": [
+    16066,
+    14951,
+    19749,
+    13591,
+    12199
+   ],
+   "23": [
+    18159,
+    19739,
+    14851,
+    15955,
+    13525
+   ],
+   "24": [
+    19755,
+    14951,
+    16066,
+    18201,
+    13523
+   ],
+   "25": [
+    18159,
+    19739,
+    14851,
+    15955,
+    13525
+   ],
+   "26": [
+    13565,
+    19570,
+    23177,
+    368,
+    1558
+   ],
+   "28": [
+    18158,
+    13525,
+    19736,
+    24856,
+    15941
+   ],
+   "29": [
+    19755,
+    22003,
+    14850,
+    18174,
+    26353
+   ],
+   "31": [
+    19755,
+    16066,
+    14954,
+    18199,
+    13529
+   ],
+   "32": [
+    18158,
+    13525,
+    19736,
+    15953,
+    24874
+   ],
+   "33": [
+    18158,
+    19736,
+    13525,
+    24856,
+    15954
+   ],
+   "34": [
+    19753,
+    14952,
+    13519,
+    16059,
+    18198
+   ],
+   "35": [
+    19753,
+    14952,
+    13519,
+    16059,
+    18198
+   ]
+  },
+  "images": [
+   "machine-1-1_iv9_p1.png",
+   "machine-1-1_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 119
+     }
+    ],
+    "reason": "Blue forms a broad, uneven hump with a flat-topped peak well above the grey humps before dropping back into their range."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 119
+     }
+    ],
+    "reason": "Blue rises into a broad double-peaked hump that is much higher than the grey humps, then falls back toward them."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 88
+     },
+     {
+      "start": 98,
+      "end": 180
+     }
+    ],
+    "reason": "Blue shows a short spike and then a much taller peak followed by an elevated plateau that only comes back near the grey traces after the flagged interval."
+   },
+   "9": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "Blue stays near the flat baseline apart from small spikes that do not exceed the usual variation shown by the grey traces."
+   },
+   "18": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 105,
+      "end": 110
+     }
+    ],
+    "reason": "Blue ends its rise with a cluster of sharp upward spikes, the tallest of which stands well above the grey traces."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 85
+     },
+     {
+      "start": 98,
+      "end": 110
+     }
+    ],
+    "reason": "Blue leaves the nearly flat grey baseline first in a narrow spike and then in a much taller burst with a brief rebound."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 85
+     },
+     {
+      "start": 98,
+      "end": 110
+     }
+    ],
+    "reason": "A sharp early spike and a taller, jagged peak later in the hump rise well above the grey traces."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 85
+     },
+     {
+      "start": 98,
+      "end": 110
+     }
+    ],
+    "reason": "Blue makes a short upward spike and then a much larger burst with a brief rebound, while the grey traces stay near baseline."
+   },
+   "26": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 98,
+      "end": 110
+     }
+    ],
+    "reason": "A single jagged burst with a tall peak and a smaller rebound interrupts an otherwise flat baseline that the grey traces never leave."
+   },
+   "28": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 85
+     },
+     {
+      "start": 98,
+      "end": 110
+     }
+    ],
+    "reason": "Blue briefly spikes and later climbs into a much larger burst with a sharp rebound, with neither shape appearing in the grey traces."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 85
+     },
+     {
+      "start": 98,
+      "end": 110
+     }
+    ],
+    "reason": "Blue shows a narrow, tall spike followed later by a broader burst with a dip and a rebound, while grey stays close to baseline."
+   },
+   "31": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 85
+     },
+     {
+      "start": 98,
+      "end": 110
+     }
+    ],
+    "reason": "Blue has a narrow spike and a later cluster of jagged peaks that rise above the corresponding grey fluctuations."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 85
+     },
+     {
+      "start": 98,
+      "end": 110
+     }
+    ],
+    "reason": "A short spike and a later steep, multi-peaked burst interrupt the blue baseline, while the grey traces remain nearly flat."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 82,
+      "end": 85
+     },
+     {
+      "start": 97,
+      "end": 110
+     }
+    ],
+    "reason": "Blue shows a narrow spike and then a climb into a much taller peak with a brief rebound, neither of which appears in grey."
+   },
+   "34": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 116
+     }
+    ],
+    "reason": "Blue forms a broad elevated hump with a sharp mid-hump dip and a second crest, both crests standing above the grey humps."
+   },
+   "35": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 62,
+      "end": 116
+     }
+    ],
+    "reason": "Blue rises well above the grey humps into two broad crests separated by a sharp dip before falling back toward the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1703,
+  "prompt_tokens": 7383,
+  "total_tokens": 9086,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 600,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

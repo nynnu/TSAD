@@ -1,0 +1,128 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 8,
+  "start": 15056,
+  "end": 15082,
+  "lo": 14956,
+  "step": 1,
+  "n": 226,
+  "candidates": [
+   1,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "neighbours": {
+   "1": [
+    6283,
+    448,
+    7698,
+    13832,
+    13515
+   ],
+   "5": [
+    21185,
+    14413,
+    22156,
+    20716,
+    15341
+   ],
+   "9": [
+    14632,
+    20939,
+    8134,
+    686,
+    10841
+   ],
+   "10": [
+    11417,
+    8134,
+    8906,
+    14632,
+    10841
+   ],
+   "11": [
+    13516,
+    3356,
+    7510,
+    10636,
+    21462
+   ],
+   "12": [
+    7143,
+    21983,
+    12623,
+    15283,
+    18943
+   ]
+  },
+  "images": [
+   "machine-1-5_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "1": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue spike near index 108 is comparable to nearby grey spikes, and the surrounding oscillations stay within usual variation."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp drop near index 111 and the gradual rise afterward also appear in the grey traces."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 112
+     }
+    ],
+    "reason": "A narrow upward spike at index 111 exceeds the usual grey variation before blue returns to baseline."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow spike near index 111 matches a grey spike in shape and timing and stays within usual variation."
+   },
+   "11": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 110,
+      "end": 112
+     }
+    ],
+    "reason": "The sharp upward spike at index 111 rises well beyond the grey traces, then quickly returns to the usual oscillating baseline."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated spike at index 111 reaches but does not exceed the maximum grey-to-grey deviation."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 811,
+  "prompt_tokens": 3119,
+  "total_tokens": 3930,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 488,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3116,
+   "cached_tokens": 0
+  }
+ }
+}

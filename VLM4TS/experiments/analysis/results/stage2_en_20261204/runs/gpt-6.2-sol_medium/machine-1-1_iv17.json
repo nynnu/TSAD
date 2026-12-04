@@ -1,0 +1,284 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 17,
+  "start": 25147,
+  "end": 25206,
+  "lo": 25047,
+  "step": 1,
+  "n": 259,
+  "candidates": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   19,
+   21,
+   23,
+   25,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "neighbours": {
+   "0": [
+    26515,
+    21060,
+    23660,
+    16623,
+    17739
+   ],
+   "2": [
+    21067,
+    26509,
+    3710,
+    23670,
+    16629
+   ],
+   "3": [
+    21062,
+    26510,
+    3715,
+    23670,
+    16626
+   ],
+   "5": [
+    13810,
+    26579,
+    23670,
+    22247,
+    12358
+   ],
+   "6": [
+    25841,
+    26374,
+    27830,
+    27231,
+    6164
+   ],
+   "19": [
+    26514,
+    21060,
+    23658,
+    17739,
+    16623
+   ],
+   "21": [
+    26515,
+    21064,
+    3737,
+    23661,
+    22332
+   ],
+   "23": [
+    23664,
+    18997,
+    26552,
+    12267,
+    18734
+   ],
+   "25": [
+    23664,
+    18997,
+    26552,
+    12267,
+    21061
+   ],
+   "27": [
+    26515,
+    21064,
+    3738,
+    23661,
+    16623
+   ],
+   "28": [
+    16132,
+    22177,
+    15029,
+    12423,
+    11601
+   ],
+   "29": [
+    21164,
+    18521,
+    26552,
+    21575,
+    18909
+   ],
+   "30": [
+    26515,
+    21064,
+    3738,
+    23661,
+    22332
+   ],
+   "31": [
+    26521,
+    12268,
+    21064,
+    3731,
+    23765
+   ],
+   "32": [
+    21066,
+    6672,
+    23660,
+    26553,
+    14969
+   ],
+   "33": [
+    23682,
+    21696,
+    14432,
+    9528,
+    1357
+   ]
+  },
+  "images": [
+   "machine-1-1_iv17_p1.png",
+   "machine-1-1_iv17_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peak at 128 is higher than the nearby grey traces, but its deviation of 12.0 is below the grey-to-grey maximum of 14.0."
+   },
+   "2": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue crest around 119–131 and the rise near the end are within the variation of the grey traces, which show similar uneven peaks."
+   },
+   "3": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The broad blue hump around 121–138 is higher than the aligned grey traces, but comparable humps occur in the references and the deviation stays within their usual variation."
+   },
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The grey traces show the same gradual decline and abrupt upward step near 160, and the later dips remain within usual variation."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 128,
+      "end": 149
+     }
+    ],
+    "reason": "Blue jumps to a high, flat-topped peak with no grey counterpart of similar height, then tapers back toward the reference traces."
+   },
+   "19": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The narrow blue peak at 128 stands above the nearby grey traces, but its deviation of 8.6 stays just below the grey-to-grey maximum of 8.8."
+   },
+   "21": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue double peak near 124–128 and the slight elevation near the end both stay within the variation of the grey traces."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 132,
+      "end": 132
+     }
+    ],
+    "reason": "Blue shows an isolated upward spike at 132 with no comparable grey spike."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 132,
+      "end": 132
+     }
+    ],
+    "reason": "The narrow blue spike at 132 exceeds the grey traces' usual fluctuations, while the rest of the window stays within them."
+   },
+   "27": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The paired blue peaks near 124 and 128 stay within the variation of the grey traces, which also show sharp peaks."
+   },
+   "28": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 128,
+      "end": 128
+     }
+    ],
+    "reason": "Blue makes an isolated upward spike at 128 against an otherwise nearly flat baseline, with no comparable grey spike nearby."
+   },
+   "29": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 128,
+      "end": 128
+     }
+    ],
+    "reason": "The narrow spike at 128 exceeds the grey-to-grey variation, while the smaller rise around 124 does not."
+   },
+   "30": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The paired peaks near 124–128 and the flatter tail stay within the variation of the grey traces."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp peaks near 124–128 differ in timing from the grey peaks but remain within the channel's usual variation."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 128,
+      "end": 129
+     }
+    ],
+    "reason": "Blue briefly jumps far above the small step-like fluctuations seen in the grey traces."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 128,
+      "end": 129
+     }
+    ],
+    "reason": "Blue shows a tall, narrow spike near 128 that has no comparable counterpart in the nearly flat grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1292,
+  "prompt_tokens": 7383,
+  "total_tokens": 8675,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 385,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}

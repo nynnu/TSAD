@@ -1,0 +1,221 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 7,
+  "start": 15879,
+  "end": 16001,
+  "lo": 15779,
+  "step": 2,
+  "n": 161,
+  "candidates": [
+   5,
+   6,
+   8,
+   10,
+   11,
+   12,
+   16,
+   17,
+   19,
+   29,
+   31,
+   33
+  ],
+  "neighbours": {
+   "5": [
+    20087,
+    7078,
+    5164,
+    12792,
+    17944
+   ],
+   "6": [
+    20098,
+    7801,
+    12584,
+    2819,
+    9716
+   ],
+   "8": [
+    12450,
+    408,
+    1847,
+    2354,
+    15040
+   ],
+   "10": [
+    20085,
+    4504,
+    14291,
+    7050,
+    15449
+   ],
+   "11": [
+    20089,
+    4500,
+    5780,
+    14039,
+    8329
+   ],
+   "12": [
+    20088,
+    4500,
+    5778,
+    7059,
+    2926
+   ],
+   "16": [
+    801,
+    22974,
+    9979,
+    13760,
+    2239
+   ],
+   "17": [
+    2480,
+    7063,
+    8062,
+    23059,
+    20314
+   ],
+   "19": [
+    12950,
+    9990,
+    2770,
+    1330,
+    8550
+   ],
+   "29": [
+    20089,
+    5509,
+    10919,
+    325,
+    649
+   ],
+   "31": [
+    11495,
+    7130,
+    8060,
+    8987,
+    9680
+   ],
+   "33": [
+    10400,
+    7360,
+    1850,
+    3150,
+    8780
+   ]
+  },
+  "images": [
+   "machine-1-2_iv7_p1.png",
+   "machine-1-2_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "5": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The sharp V-shaped drop and gradual recovery near index 75 also appear in the grey traces and stay within their usual variation."
+   },
+   "6": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The brief peak near index 74 and the ensuing drop to a low plateau are consistent with the shapes and variation in the grey traces."
+   },
+   "8": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 57,
+      "end": 59
+     }
+    ],
+    "reason": "The narrow upward spike at index 58 exceeds the usual grey-trace variation, while the later features stay within it."
+   },
+   "10": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The raised plateau and surrounding spikes have counterparts in the grey traces, and their deviations stay within the usual variation."
+   },
+   "11": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The rise to a high plateau near index 74 and the subsequent drop recur in the grey traces, with timing and height differences within usual variation."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The near-maximum plateau and abrupt drop around index 90 recur in the grey traces, although the drop timing varies."
+   },
+   "16": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace stays at the usual flat baseline throughout the window."
+   },
+   "17": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 38,
+      "end": 40
+     }
+    ],
+    "reason": "The narrow spike at index 39 departs from the grey baseline, whereas the spike near index 73 matches the reference pattern."
+   },
+   "19": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 73,
+      "end": 76
+     },
+     {
+      "start": 89,
+      "end": 97
+     }
+    ],
+    "reason": "The pulse near index 74 differs from the grey pulse beyond usual variation, and the upward spikes near indices 90 and 95–96 also exceed that variation."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The isolated spike near index 73 reaches but does not exceed the grey traces’ usual variation for a spike."
+   },
+   "31": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The two narrow spikes stay within the grey-trace variation, with the spike near index 40 reaching but not exceeding it."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 38,
+      "end": 40
+     }
+    ],
+    "reason": "The sharp upward spike near index 39 exceeds the grey-trace variation, while the later spike near index 73 remains within it."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1324,
+  "prompt_tokens": 5492,
+  "total_tokens": 6816,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 624,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5489,
+   "cached_tokens": 0
+  }
+ }
+}

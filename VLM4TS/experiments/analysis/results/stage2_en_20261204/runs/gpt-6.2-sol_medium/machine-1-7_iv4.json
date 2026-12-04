@@ -1,0 +1,322 @@
+{
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 4,
+  "start": 5825,
+  "end": 6135,
+  "lo": 5670,
+  "step": 3,
+  "n": 207,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   9,
+   10,
+   12,
+   22,
+   23,
+   24,
+   25,
+   29,
+   32,
+   33
+  ],
+  "neighbours": {
+   "0": [
+    8585,
+    20065,
+    9976,
+    15763,
+    17235
+   ],
+   "1": [
+    8385,
+    6959,
+    7764,
+    19382,
+    661
+   ],
+   "2": [
+    8385,
+    7765,
+    661,
+    19382,
+    6958
+   ],
+   "3": [
+    8385,
+    7765,
+    661,
+    19382,
+    6958
+   ],
+   "6": [
+    633,
+    8585,
+    17923,
+    7254,
+    15032
+   ],
+   "8": [
+    8386,
+    18554,
+    12185,
+    3535,
+    6959
+   ],
+   "9": [
+    8386,
+    7765,
+    15062,
+    670,
+    17940
+   ],
+   "10": [
+    8386,
+    670,
+    19391,
+    7765,
+    17940
+   ],
+   "12": [
+    8386,
+    18554,
+    12185,
+    3535,
+    15708
+   ],
+   "22": [
+    7109,
+    8550,
+    18630,
+    12870,
+    15750
+   ],
+   "23": [
+    8585,
+    7718,
+    10645,
+    9220,
+    7098
+   ],
+   "24": [
+    9990,
+    12870,
+    7110,
+    20070,
+    4232
+   ],
+   "25": [
+    18690,
+    20102,
+    21481,
+    17310,
+    15839
+   ],
+   "29": [
+    17906,
+    8585,
+    19799,
+    12719,
+    11729
+   ],
+   "32": [
+    1819,
+    1191,
+    500,
+    8706,
+    15838
+   ],
+   "33": [
+    14575,
+    12900,
+    9465,
+    1819,
+    11990
+   ]
+  },
+  "images": [
+   "machine-1-7_iv4_p1.png",
+   "machine-1-7_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channel_judgments": {
+   "0": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 64
+     }
+    ],
+    "reason": "The sharp upward spike near 61 rises above the grey traces, whereas the later spike near 76 has a grey counterpart."
+   },
+   "1": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 64
+     }
+    ],
+    "reason": "The brief spike near 61 is much taller than the grey spikes, while the smaller spike near 76 is comparable to peaks in the grey traces."
+   },
+   "2": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 69
+     }
+    ],
+    "reason": "The blue trace spikes near 62 and decays back toward baseline from a much higher peak than the comparable grey pulses."
+   },
+   "3": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 75
+     }
+    ],
+    "reason": "The steep rise near 61 produces a higher peak than the grey pulses, and the blue trace remains elevated during the decay."
+   },
+   "6": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 76,
+      "end": 206
+     }
+    ],
+    "reason": "The blue trace steps down near 76 and remains below the grey traces through the end of the window, with further drops near 129 and 146."
+   },
+   "8": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace has sharp upward spikes, but the grey traces show similar bursts, and the blue deviations stay within the grey-to-grey maximum."
+   },
+   "9": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 64
+     }
+    ],
+    "reason": "The blue trace makes a tall, narrow spike near 61 that none of the plotted grey traces approaches, even though its deviation is just below the grey-to-grey maximum."
+   },
+   "10": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 64
+     }
+    ],
+    "reason": "The spike near 61 towers over the plotted grey peaks, even though its deviation is just below the grey-to-grey maximum."
+   },
+   "12": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The main upward spike near 61 has a taller grey counterpart, and the smaller bursts stay within the reference variation."
+   },
+   "22": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 64
+     }
+    ],
+    "reason": "The blue trace makes a sharp downward notch near 61 and quickly rebounds, while the later dips stay within the grey-to-grey variation."
+   },
+   "23": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 0,
+      "end": 206
+     }
+    ],
+    "reason": "The blue trace starts above the grey band, steps below it near 76, and stays below it through the end of the window, with several sharp drops."
+   },
+   "24": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 64
+     },
+     {
+      "start": 76,
+      "end": 77
+     }
+    ],
+    "reason": "Two sharp downward notches near 61 and 76 fall below the grey traces and then quickly rebound."
+   },
+   "25": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 60,
+      "end": 104
+     },
+     {
+      "start": 145,
+      "end": 150
+     }
+    ],
+    "reason": "Sharp drops near 61 and 76 are followed by a lower stretch after the second drop, and another isolated plunge occurs near 146."
+   },
+   "29": {
+    "is_anomaly": false,
+    "ranges": [],
+    "reason": "The blue trace shows narrow upward spikes, but the largest has a taller grey counterpart near 76 and the later spikes remain within the grey-to-grey variation."
+   },
+   "32": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 121
+     }
+    ],
+    "reason": "A single tall upward spike near 120 interrupts the usual low-level switching and has no grey counterpart."
+   },
+   "33": {
+    "is_anomaly": true,
+    "ranges": [
+     {
+      "start": 119,
+      "end": 122
+     }
+    ],
+    "reason": "The blue trace briefly spikes near 120, well above the small oscillations in the grey traces."
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 1836,
+  "prompt_tokens": 7383,
+  "total_tokens": 9219,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 815,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 7380,
+   "cached_tokens": 0
+  }
+ }
+}
