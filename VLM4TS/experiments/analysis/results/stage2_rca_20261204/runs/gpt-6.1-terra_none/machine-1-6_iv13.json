@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 13,
+  "start": 9277,
+  "end": 9316,
+  "lo": 8877,
+  "step": 3,
+  "n": 280,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   21,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv13_p1.png",
+   "machine-1-6_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp, row-high spike at indices 138–139 quickly falls back toward baseline.",
+    "score": 95
+   },
+   "1": {
+    "observation": "A sharp peak at indices 138–139 exceeds the other spikes in the row, followed by a smaller rebound near 144.",
+    "score": 94
+   },
+   "2": {
+    "observation": "A pronounced peak at indices 138–139 decays through the rest of the band.",
+    "score": 91
+   },
+   "3": {
+    "observation": "A sharp rise at indices 138–140 is followed by a gradual decline, although similarly high levels occur near the start.",
+    "score": 74
+   },
+   "8": {
+    "observation": "An isolated, dominant spike occurs at indices 138–139 and immediately returns to baseline.",
+    "score": 99
+   },
+   "9": {
+    "observation": "A dominant two-point spike at indices 138–139 exceeds the smaller spikes near 80 and 83.",
+    "score": 99
+   },
+   "10": {
+    "observation": "A sharp spike at indices 138–139 stands out from baseline but is smaller than the spike near 79 and comparable to the one near 217.",
+    "score": 77
+   },
+   "11": {
+    "observation": "A brief peak near index 138 stands out modestly but is comparable to the spike near 38.",
+    "score": 50
+   },
+   "12": {
+    "observation": "A dominant isolated spike at indices 138–139 quickly drops back to baseline.",
+    "score": 97
+   },
+   "14": {
+    "observation": "A sharp, dominant peak at indices 138–139 is followed by a brief dip below baseline.",
+    "score": 98
+   },
+   "21": {
+    "observation": "A dip near index 138 is followed by a rebound through 145, amid similar earlier oscillations.",
+    "score": 48
+   },
+   "29": {
+    "observation": "A steep rise begins around index 139 and reaches a row-high peak near 145 before dropping sharply.",
+    "score": 94
+   },
+   "30": {
+    "observation": "A dip near index 138 is followed by a rebound through 145, amid similar earlier oscillations.",
+    "score": 48
+   },
+   "31": {
+    "observation": "A brief, unusually deep dip near index 138 is followed by a sharp recovery.",
+    "score": 75
+   },
+   "34": {
+    "observation": "A narrow dip near index 138 is followed by a rebound to a moderately higher level.",
+    "score": 58
+   },
+   "35": {
+    "observation": "A narrow dip near index 138 is followed by a rebound to a moderately higher level.",
+    "score": 58
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 486,
+  "prompt_tokens": 5208,
+  "total_tokens": 5694,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

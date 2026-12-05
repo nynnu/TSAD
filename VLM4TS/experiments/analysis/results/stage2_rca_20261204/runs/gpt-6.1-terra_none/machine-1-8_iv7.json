@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 7,
+  "start": 18570,
+  "end": 18739,
+  "lo": 17894,
+  "step": 4,
+  "n": 381,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   10,
+   15,
+   19,
+   21,
+   22,
+   23,
+   24,
+   25,
+   29,
+   30
+  ],
+  "images": [
+   "machine-1-8_iv7_p1.png",
+   "machine-1-8_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp rise at 178 forms a high plateau through 189, followed by a fall; another large burst occurs around 251–260.",
+    "score": 90
+   },
+   "1": {
+    "observation": "The signal jumps to a high plateau at 178–189 and then drops, with a similar burst around 251–260.",
+    "score": 88
+   },
+   "2": {
+    "observation": "The signal rises steeply at 178–189 and decays through 210, with a comparable later peak around 259.",
+    "score": 88
+   },
+   "3": {
+    "observation": "A steep rounded rise peaks at 189 and decays through 210, resembling a smaller later peak around 259.",
+    "score": 86
+   },
+   "5": {
+    "observation": "A distinct step up at 178–189 is followed by a sharp drop and a deeper dip near 201.",
+    "score": 91
+   },
+   "6": {
+    "observation": "A distinct high plateau at 178–189 is followed by a sharp drop and a dip near 201.",
+    "score": 92
+   },
+   "10": {
+    "observation": "Sharp spikes appear at 178, 189 and 201, substantially larger than most fluctuations elsewhere.",
+    "score": 95
+   },
+   "15": {
+    "observation": "An exceptional spike at 189 and a smaller spike at 201 stand out strongly from the otherwise low signal.",
+    "score": 98
+   },
+   "19": {
+    "observation": "A brief spike at 178 and a rise at 189 decay through the band, but a much larger burst occurs around 251–260.",
+    "score": 55
+   },
+   "21": {
+    "observation": "Small steps at 178 and 189 are followed by a decay, while a much larger burst occurs around 251–260.",
+    "score": 50
+   },
+   "22": {
+    "observation": "A step up at 178–189 decays through the band, but the much larger peak at 251–260 dominates the row.",
+    "score": 56
+   },
+   "23": {
+    "observation": "A high plateau at 178–189 drops sharply, with a further step down near 201; the later rise is less pronounced.",
+    "score": 88
+   },
+   "24": {
+    "observation": "A modest plateau at 178–189 drops and decays, while a much larger peak appears around 251.",
+    "score": 49
+   },
+   "25": {
+    "observation": "A high plateau at 178–189 drops sharply, with a further step down near 201; the later rise is smaller.",
+    "score": 90
+   },
+   "29": {
+    "observation": "A sharp spike at 178 and irregular elevated activity through 189 interrupt the broader rise, although elevated activity also occurs elsewhere.",
+    "score": 65
+   },
+   "30": {
+    "observation": "Small steps at 178 and 189 are followed by a decay, while a much larger burst occurs around 251–260.",
+    "score": 50
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 557,
+  "prompt_tokens": 5208,
+  "total_tokens": 5765,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

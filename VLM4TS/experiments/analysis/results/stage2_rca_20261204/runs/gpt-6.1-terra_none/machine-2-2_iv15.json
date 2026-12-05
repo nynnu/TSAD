@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 15,
+  "start": 21966,
+  "end": 22093,
+  "lo": 21458,
+  "step": 3,
+  "n": 381,
+  "candidates": [
+   0,
+   1,
+   2,
+   6,
+   9,
+   10,
+   11,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   25,
+   27,
+   30
+  ],
+  "images": [
+   "machine-2-2_iv15_p1.png",
+   "machine-2-2_iv15_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Sharp spikes appear around indices 198 and 201–203, substantially exceeding the smaller peaks elsewhere.",
+    "score": 94
+   },
+   "1": {
+    "observation": "A brief cluster of peaks occurs around indices 198–204, but comparable or larger peaks appear elsewhere.",
+    "score": 25
+   },
+   "2": {
+    "observation": "A short rise peaks around indices 202–204, exceeding the other fluctuations in the row.",
+    "score": 48
+   },
+   "6": {
+    "observation": "The channel rises near index 175, drops sharply around 198–203, then jumps to a sustained high level after 205; similar high levels occur elsewhere.",
+    "score": 65
+   },
+   "9": {
+    "observation": "Spikes occur near indices 172 and 187, with smaller activity around 205–207, but a much larger spike occurs at 267.",
+    "score": 55
+   },
+   "10": {
+    "observation": "Spikes occur near indices 172, 187 and 205, although a much larger spike occurs at 267.",
+    "score": 65
+   },
+   "11": {
+    "observation": "Several peaks occur around indices 172–207, but similar peaks appear elsewhere and the largest is at 267.",
+    "score": 38
+   },
+   "18": {
+    "observation": "A distinctive cluster of large spikes occurs at indices 198–203 against an otherwise stable oscillating baseline.",
+    "score": 99
+   },
+   "19": {
+    "observation": "A dominant spike at index 203 is followed by smaller elevated peaks through roughly index 219.",
+    "score": 96
+   },
+   "20": {
+    "observation": "Large spikes at indices 198–203 interrupt the otherwise regular oscillating baseline.",
+    "score": 97
+   },
+   "21": {
+    "observation": "A sharp spike at index 203 and smaller peaks around 202–207 stand out from the regular baseline.",
+    "score": 88
+   },
+   "22": {
+    "observation": "A sharp spike at index 204 exceeds the channel's frequent recurring pulses elsewhere.",
+    "score": 78
+   },
+   "23": {
+    "observation": "An isolated, dominant spike rises steeply around indices 202–203, far exceeding the smaller peak at 267.",
+    "score": 100
+   },
+   "25": {
+    "observation": "An isolated, dominant spike rises steeply around indices 202–203, far exceeding the smaller peak at 267.",
+    "score": 100
+   },
+   "27": {
+    "observation": "A brief cluster of elevated peaks around indices 198–205 interrupts the regular oscillating baseline.",
+    "score": 80
+   },
+   "30": {
+    "observation": "A short rise around indices 202–205 stands above the usual oscillations, but is less distinctive than in related channels.",
+    "score": 55
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 511,
+  "prompt_tokens": 5208,
+  "total_tokens": 5719,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

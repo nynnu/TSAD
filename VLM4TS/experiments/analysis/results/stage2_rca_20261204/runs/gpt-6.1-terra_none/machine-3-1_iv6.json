@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-1",
+  "interval": 6,
+  "start": 28211,
+  "end": 28369,
+  "lo": 27579,
+  "step": 3,
+  "n": 374,
+  "candidates": [
+   5,
+   22,
+   23,
+   25,
+   31,
+   32,
+   34,
+   35
+  ],
+  "images": [
+   "machine-3-1_iv6_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "Several drops and recoveries occur around indices 216–260, but similar drops recur throughout the row.",
+    "score": 15
+   },
+   "22": {
+    "observation": "Two sharp upward spikes occur near indices 247 and 253, although comparable spikes also occur earlier.",
+    "score": 65
+   },
+   "23": {
+    "observation": "Two sharp downward spikes occur near indices 247 and 253, matching similar earlier dips.",
+    "score": 70
+   },
+   "25": {
+    "observation": "Two sharp downward spikes occur near indices 247 and 253, matching similar earlier dips.",
+    "score": 70
+   },
+   "31": {
+    "observation": "Two sharp upward spikes occur near indices 248 and 253, similar to earlier spikes.",
+    "score": 70
+   },
+   "32": {
+    "observation": "Frequent switches between the two levels continue through the band without a distinctive change.",
+    "score": 5
+   },
+   "34": {
+    "observation": "No clear change occurs in the band; the prominent elevated episode is earlier, around indices 85–118.",
+    "score": 0
+   },
+   "35": {
+    "observation": "No clear change occurs in the band; the prominent elevated episode is earlier, around indices 85–118.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 238,
+  "prompt_tokens": 2752,
+  "total_tokens": 2990,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

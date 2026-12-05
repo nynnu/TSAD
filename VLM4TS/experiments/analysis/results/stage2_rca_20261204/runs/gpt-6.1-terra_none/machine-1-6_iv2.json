@@ -1,0 +1,109 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 2,
+  "start": 630,
+  "end": 671,
+  "lo": 230,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   17,
+   25
+  ],
+  "images": [
+   "machine-1-6_iv2_p1.png",
+   "machine-1-6_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike at index 141 falls back by 143, exceeding the earlier fluctuations.",
+    "score": 86
+   },
+   "1": {
+    "observation": "A large spike at indices 141–142 stands above the row's other intermittent peaks.",
+    "score": 88
+   },
+   "2": {
+    "observation": "A pronounced peak at indices 141–143 rises above the other fluctuations and then decays.",
+    "score": 89
+   },
+   "3": {
+    "observation": "A sharp rise at indices 141–143 is followed by a gradual decline, although earlier levels are similarly high.",
+    "score": 70
+   },
+   "4": {
+    "observation": "No clear change occurs around the band; the channel remains on its existing plateau.",
+    "score": 0
+   },
+   "6": {
+    "observation": "A narrow spike at index 141 is substantially larger than the similar spikes near 160 and 230.",
+    "score": 92
+   },
+   "8": {
+    "observation": "A very large, brief spike at indices 140–142 exceeds the earlier spike near 6.",
+    "score": 98
+   },
+   "9": {
+    "observation": "A large spike at indices 140–142 stands out from the near-zero baseline, but is smaller than the spike near 6.",
+    "score": 86
+   },
+   "10": {
+    "observation": "A sharp spike at indices 140–142 stands out, though comparable spikes occur near 6 and 220.",
+    "score": 82
+   },
+   "11": {
+    "observation": "A broad elevated pulse at indices 140–143 stands out, although a larger spike occurs near 15.",
+    "score": 80
+   },
+   "12": {
+    "observation": "A very large pulse at indices 140–142 rises from the near-zero baseline, with a similarly large spike near 6.",
+    "score": 92
+   },
+   "14": {
+    "observation": "A sharp peak at indices 141–142 is substantially larger than the row's other fluctuations.",
+    "score": 96
+   },
+   "17": {
+    "observation": "A single narrow spike at index 135 is larger than the similar spikes near 15 and 51.",
+    "score": 78
+   },
+   "25": {
+    "observation": "A sharp drop at indices 141–143 reaches a trough through roughly 146, followed by gradual recovery.",
+    "score": 91
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 432,
+  "prompt_tokens": 4620,
+  "total_tokens": 5052,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4617,
+   "cached_tokens": 0
+  }
+ }
+}

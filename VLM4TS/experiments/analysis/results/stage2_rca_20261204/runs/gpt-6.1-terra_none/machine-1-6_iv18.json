@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 18,
+  "start": 14564,
+  "end": 14630,
+  "lo": 14164,
+  "step": 3,
+  "n": 289,
+  "candidates": [
+   2,
+   8,
+   9,
+   10,
+   12,
+   16,
+   17,
+   18,
+   19,
+   21,
+   27,
+   31,
+   36
+  ],
+  "images": [
+   "machine-1-6_iv18_p1.png",
+   "machine-1-6_iv18_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "2": {
+    "observation": "The channel fluctuates at a relatively high level around indices 133–155, with a peak near 138 similar to earlier peaks.",
+    "score": 10
+   },
+   "8": {
+    "observation": "A sharp, isolated upward spike occurs at index 146, far above the usual fluctuations.",
+    "score": 96
+   },
+   "9": {
+    "observation": "A dominant, narrow upward spike occurs at index 146 from an otherwise near-zero baseline.",
+    "score": 100
+   },
+   "10": {
+    "observation": "A dominant, narrow upward spike occurs at index 146 from an otherwise near-zero baseline.",
+    "score": 100
+   },
+   "12": {
+    "observation": "A sharp upward spike at index 146 stands well above the surrounding fluctuations.",
+    "score": 93
+   },
+   "16": {
+    "observation": "No clear change occurs in the band; the channel remains flat at zero.",
+    "score": 0
+   },
+   "17": {
+    "observation": "No clear change occurs in the band; an isolated spike at index 129 precedes it.",
+    "score": 0
+   },
+   "18": {
+    "observation": "A modest dip around index 146 is followed by a gradual decline, with similar fluctuations elsewhere.",
+    "score": 15
+   },
+   "19": {
+    "observation": "A sharp, brief downward notch at index 146 interrupts the otherwise high level.",
+    "score": 85
+   },
+   "21": {
+    "observation": "A small dip around index 146 occurs within a gradual decline and resembles other fluctuations.",
+    "score": 15
+   },
+   "27": {
+    "observation": "A small dip around index 146 occurs within a gradual decline and resembles other fluctuations.",
+    "score": 15
+   },
+   "31": {
+    "observation": "A sharp, brief downward spike at index 146 stands out from the surrounding high level.",
+    "score": 92
+   },
+   "36": {
+    "observation": "A single isolated upward spike at index 146 rises from an otherwise flat zero baseline.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 362,
+  "prompt_tokens": 4300,
+  "total_tokens": 4662,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

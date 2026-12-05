@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 10,
+  "start": 22255,
+  "end": 22336,
+  "lo": 21855,
+  "step": 3,
+  "n": 294,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   14
+  ],
+  "images": [
+   "machine-1-2_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The channel jumps sharply to a sustained high plateau around indices 137–156, then returns to baseline.",
+    "score": 99
+   },
+   "1": {
+    "observation": "The channel rises sharply around index 137, remains high and somewhat fluctuating through 156, then falls to baseline.",
+    "score": 99
+   },
+   "2": {
+    "observation": "The channel rises rapidly around indices 137–142, stays near its maximum through 156, and decays back to baseline by about 165.",
+    "score": 100
+   },
+   "3": {
+    "observation": "The channel ramps up from around index 137 to a peak near 156, then decays gradually toward baseline by about 175.",
+    "score": 100
+   },
+   "14": {
+    "observation": "Several unusually large, irregular spikes occur around indices 137–155, with smaller isolated spikes elsewhere.",
+    "score": 90
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 178,
+  "prompt_tokens": 1844,
+  "total_tokens": 2022,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1841,
+   "cached_tokens": 0
+  }
+ }
+}

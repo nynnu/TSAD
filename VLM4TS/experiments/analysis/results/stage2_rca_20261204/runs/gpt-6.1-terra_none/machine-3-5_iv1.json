@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 1,
+  "start": 1275,
+  "end": 1476,
+  "lo": 471,
+  "step": 5,
+  "n": 362,
+  "candidates": [
+   1,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   18,
+   19,
+   20,
+   21,
+   23,
+   27,
+   30
+  ],
+  "images": [
+   "machine-3-5_iv1_p1.png",
+   "machine-3-5_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A sharp isolated spike occurs at index 168, followed by modest fluctuations through about 195.",
+    "score": 62
+   },
+   "6": {
+    "observation": "The channel drops sharply around 169, remains low until about 185, and recovers by 200.",
+    "score": 91
+   },
+   "8": {
+    "observation": "The channel rises around 168–195, with spikes at 175 and 193, before returning to baseline.",
+    "score": 85
+   },
+   "9": {
+    "observation": "An elevated, spiky episode spans roughly 168–185, although similar spikes occur elsewhere.",
+    "score": 65
+   },
+   "10": {
+    "observation": "A pronounced elevated plateau appears around 168–185 with a peak at 183, while shorter spikes also occur elsewhere.",
+    "score": 88
+   },
+   "11": {
+    "observation": "A sharp spike at 168 and a smaller peak near 194 interrupt otherwise variable activity.",
+    "score": 52
+   },
+   "12": {
+    "observation": "A large spike at 168 is followed by moderate elevation through about 195, with another substantial episode near 294–298.",
+    "score": 65
+   },
+   "14": {
+    "observation": "The channel rises from around 168 through 193, culminating in a sharp peak before dropping back.",
+    "score": 76
+   },
+   "15": {
+    "observation": "A sustained elevated episode from roughly 168–194 rises toward a peak near 193 before falling abruptly.",
+    "score": 86
+   },
+   "18": {
+    "observation": "The channel jumps at 168, remains strongly elevated with a further rise around 185–194, and drops near 195.",
+    "score": 99
+   },
+   "19": {
+    "observation": "A sharp jump at 168 leads to a high plateau until approximately 185, followed by a return to baseline.",
+    "score": 99
+   },
+   "20": {
+    "observation": "The channel jumps at 168, remains strongly elevated with a further rise around 185–194, and drops near 195.",
+    "score": 99
+   },
+   "21": {
+    "observation": "A sharp jump at 168 leads to a high plateau until approximately 185, followed by a return to baseline.",
+    "score": 99
+   },
+   "23": {
+    "observation": "The channel shifts downward around 170 and stays near the lower level after the band, with similar dips elsewhere.",
+    "score": 30
+   },
+   "27": {
+    "observation": "The channel jumps to a high plateau at 168, partially falls around 185, and returns to baseline near 195.",
+    "score": 98
+   },
+   "30": {
+    "observation": "The channel jumps to a high plateau at 168 and remains elevated until dropping sharply near 195.",
+    "score": 98
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 512,
+  "prompt_tokens": 5208,
+  "total_tokens": 5720,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

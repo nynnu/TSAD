@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 9,
+  "start": 8393,
+  "end": 8430,
+  "lo": 7993,
+  "step": 3,
+  "n": 279,
+  "candidates": [
+   1,
+   2,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   16,
+   29
+  ],
+  "images": [
+   "machine-3-3_iv9_p1.png",
+   "machine-3-3_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A sharp isolated peak occurs at indices 138–140, reaching its row maximum near 139.",
+    "score": 83
+   },
+   "2": {
+    "observation": "A brief peak at indices 138–141 is followed by a higher level, but a similar peak occurs around 202.",
+    "score": 48
+   },
+   "5": {
+    "observation": "The channel drops abruptly at index 140 and recovers gradually through approximately 165.",
+    "score": 100
+   },
+   "8": {
+    "observation": "A sharp peak at indices 138–140 stands above the regular oscillations, though smaller peaks appear elsewhere.",
+    "score": 78
+   },
+   "9": {
+    "observation": "A narrow spike occurs at index 138, but a larger spike also occurs near index 18.",
+    "score": 55
+   },
+   "10": {
+    "observation": "An exceptionally large isolated spike occurs at index 138.",
+    "score": 98
+   },
+   "11": {
+    "observation": "A short peak appears around indices 139–140, but reaches levels also seen earlier in the row.",
+    "score": 35
+   },
+   "12": {
+    "observation": "A sharp peak at indices 138–140 is the row maximum, although several substantial spikes occur later.",
+    "score": 72
+   },
+   "14": {
+    "observation": "A pronounced narrow peak occurs at indices 138–140, well above the usual oscillations.",
+    "score": 90
+   },
+   "15": {
+    "observation": "A dominant isolated peak rises at indices 138–140 above otherwise small regular oscillations.",
+    "score": 98
+   },
+   "16": {
+    "observation": "A single isolated spike occurs at index 138 while the channel is otherwise essentially flat.",
+    "score": 100
+   },
+   "29": {
+    "observation": "A burst near indices 132–134 drops back toward zero within the band, but similar or larger bursts occur elsewhere.",
+    "score": 25
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 354,
+  "prompt_tokens": 3980,
+  "total_tokens": 4334,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

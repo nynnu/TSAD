@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 4,
+  "start": 13932,
+  "end": 13992,
+  "lo": 13532,
+  "step": 3,
+  "n": 287,
+  "candidates": [
+   9,
+   11,
+   12,
+   14,
+   18,
+   19,
+   29
+  ],
+  "images": [
+   "machine-3-8_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "9": {
+    "observation": "A dominant sharp spike at index 142 is followed by smaller spikes near 147 and 151.",
+    "score": 99
+   },
+   "11": {
+    "observation": "A sharp spike at index 142 rises above the usual small oscillations, with a smaller spike near 151.",
+    "score": 90
+   },
+   "12": {
+    "observation": "A sharp spike at index 142 greatly exceeds the recurring pulses elsewhere in the row.",
+    "score": 99
+   },
+   "14": {
+    "observation": "A peak near index 142 is only slightly larger than the recurring oscillations elsewhere.",
+    "score": 15
+   },
+   "18": {
+    "observation": "No clear change: the channel remains near its low baseline throughout the band.",
+    "score": 0
+   },
+   "19": {
+    "observation": "No clear change: the channel remains near its low baseline throughout the band.",
+    "score": 0
+   },
+   "29": {
+    "observation": "No clear change occurs in the band; the isolated spike is earlier, near index 120.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 200,
+  "prompt_tokens": 2484,
+  "total_tokens": 2684,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

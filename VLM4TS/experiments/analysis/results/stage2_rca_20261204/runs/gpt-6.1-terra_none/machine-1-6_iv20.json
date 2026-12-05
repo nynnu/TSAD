@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 20,
+  "start": 16478,
+  "end": 16512,
+  "lo": 16078,
+  "step": 3,
+  "n": 278,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   21,
+   24,
+   27,
+   29,
+   30,
+   31
+  ],
+  "images": [
+   "machine-1-6_iv20_p1.png",
+   "machine-1-6_iv20_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike peaks at 138 and falls back by 140, against a declining baseline.",
+    "score": 82
+   },
+   "1": {
+    "observation": "A sharp peak at 138–139 exceeds the other spikes, including the large one at 94.",
+    "score": 83
+   },
+   "2": {
+    "observation": "A broad peak at 138–142 rises above earlier peaks and then decays.",
+    "score": 83
+   },
+   "3": {
+    "observation": "A broad rise peaks around 139–140 and gradually decays past 150, resembling a smaller earlier rise near 22.",
+    "score": 70
+   },
+   "8": {
+    "observation": "A sharp spike at 137–139 greatly exceeds the smaller spike at 213 and normal fluctuations.",
+    "score": 96
+   },
+   "9": {
+    "observation": "A large isolated pulse at 137–139 stands well above baseline, although a larger spike occurs at 213.",
+    "score": 91
+   },
+   "10": {
+    "observation": "A large pulse at 137–139 rises from near zero, with comparable or larger spikes at 213 and 217.",
+    "score": 89
+   },
+   "11": {
+    "observation": "A sharp peak at 137–139 is substantially larger than other fluctuations in the row.",
+    "score": 96
+   },
+   "12": {
+    "observation": "A prominent plateau-like spike at 137–139 stands above the noisy baseline and the smaller spike at 213.",
+    "score": 91
+   },
+   "14": {
+    "observation": "An exceptionally sharp, isolated spike occurs at 137–139.",
+    "score": 99
+   },
+   "21": {
+    "observation": "The channel drops into a trough around 137–139, rebounds around 140–144, and then declines again.",
+    "score": 71
+   },
+   "24": {
+    "observation": "A trough around 137–139 is followed by a sharp rebound to a peak around 142–144.",
+    "score": 74
+   },
+   "27": {
+    "observation": "The channel dips around 137–139, rebounds around 140–144, and then gradually declines.",
+    "score": 71
+   },
+   "29": {
+    "observation": "After a dip near 137, the channel rises sharply to a peak around 144–145 and then falls.",
+    "score": 82
+   },
+   "30": {
+    "observation": "The channel dips around 137–139, rebounds around 140–144, and then gradually declines.",
+    "score": 71
+   },
+   "31": {
+    "observation": "A pronounced trough around 138–139 is followed by a rebound around 140–144.",
+    "score": 72
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 490,
+  "prompt_tokens": 5208,
+  "total_tokens": 5698,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

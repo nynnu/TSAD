@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 10,
+  "start": 14763,
+  "end": 14853,
+  "lo": 14363,
+  "step": 3,
+  "n": 297,
+  "candidates": [
+   0,
+   1,
+   3,
+   6,
+   9,
+   10,
+   13,
+   15,
+   22,
+   23,
+   25,
+   31,
+   32
+  ],
+  "images": [
+   "machine-2-2_iv10_p1.png",
+   "machine-2-2_iv10_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "No clear change appears in the band; the dominant spike is at indices 50–51.",
+    "score": 0
+   },
+   "1": {
+    "observation": "No clear change appears in the band; the dominant spike is at indices 50–52.",
+    "score": 0
+   },
+   "3": {
+    "observation": "No clear change appears in the band; the large spike and decay occur around indices 50–75.",
+    "score": 0
+   },
+   "6": {
+    "observation": "A small bump occurs around index 140, although a much larger spike occurs at 50–51.",
+    "score": 30
+   },
+   "9": {
+    "observation": "A brief spike occurs at index 158, but larger spikes also occur at 52, 232 and 252.",
+    "score": 40
+   },
+   "10": {
+    "observation": "A sharp spike at index 158 is the largest in the row, although similar spikes occur at 52, 232 and 252.",
+    "score": 75
+   },
+   "13": {
+    "observation": "A somewhat taller peak occurs at index 158 amid recurrent oscillations throughout the row.",
+    "score": 20
+   },
+   "15": {
+    "observation": "A slightly taller peak occurs at index 158 amid regular oscillations throughout the row.",
+    "score": 15
+   },
+   "22": {
+    "observation": "Large spikes occur at indices 140 and 147, standing out from the recurring small pulses, though another large spike occurs at 51.",
+    "score": 90
+   },
+   "23": {
+    "observation": "A very large spike at 139–140 and a smaller spike at 147 stand out, although a similarly large event occurs at 50–51.",
+    "score": 98
+   },
+   "25": {
+    "observation": "A very large spike at 139–140 and a smaller spike at 147 stand out, although a similarly large event occurs at 50–51.",
+    "score": 98
+   },
+   "31": {
+    "observation": "A large spike at 139–140 and a smaller spike at 147 stand out, with a comparable large spike at 50–51.",
+    "score": 93
+   },
+   "32": {
+    "observation": "No clear change appears in the band; the pulses around 136, 146 and 156 match the regular pattern elsewhere.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 438,
+  "prompt_tokens": 4300,
+  "total_tokens": 4738,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

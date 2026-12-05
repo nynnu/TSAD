@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 9,
+  "start": 18355,
+  "end": 18395,
+  "lo": 17955,
+  "step": 3,
+  "n": 280,
+  "candidates": [
+   6,
+   16,
+   17,
+   18,
+   20,
+   25,
+   30
+  ],
+  "images": [
+   "machine-3-5_iv9_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "A modest, jagged rise peaks around indices 140–143, followed by a drop near 144–149 and another rise near 157.",
+    "score": 35
+   },
+   "16": {
+    "observation": "Two sharp spikes occur at indices 140 and 142, with an even larger spike near 157 outside the band.",
+    "score": 95
+   },
+   "17": {
+    "observation": "A pronounced burst rises at indices 140–144, followed by a similar burst around 156–159.",
+    "score": 95
+   },
+   "18": {
+    "observation": "A sharp elevated pulse occurs at indices 137–139, although a larger pulse also occurs around 80–81.",
+    "score": 80
+   },
+   "20": {
+    "observation": "A sharp elevated pulse occurs at indices 137–139, although a larger pulse also occurs around 80–81.",
+    "score": 80
+   },
+   "25": {
+    "observation": "A modest dip around indices 133–139 recovers before a step up near 148, but comparable dips occur elsewhere.",
+    "score": 20
+   },
+   "30": {
+    "observation": "A pulse rises around indices 137–139 and decays through the band, although a larger spike occurs around 80–81.",
+    "score": 65
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 250,
+  "prompt_tokens": 2484,
+  "total_tokens": 2734,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

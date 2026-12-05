@@ -1,0 +1,94 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 16,
+  "start": 24452,
+  "end": 24497,
+  "lo": 24052,
+  "step": 3,
+  "n": 282,
+  "candidates": [
+   1,
+   5,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   15,
+   20,
+   27
+  ],
+  "images": [
+   "machine-2-9_iv16_p1.png",
+   "machine-2-9_iv16_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A brief spike near index 138 occurs in the band, but larger spikes appear elsewhere.",
+    "score": 15
+   },
+   "5": {
+    "observation": "The channel rises gradually through indices 133–148 without a distinct band-specific change.",
+    "score": 5
+   },
+   "8": {
+    "observation": "A dominant sharp spike at indices 140–141 is followed by a smaller bump near 146.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A narrow spike near index 140 resembles several spikes elsewhere in the row.",
+    "score": 25
+   },
+   "11": {
+    "observation": "A burst around indices 140–148 includes several peaks, but comparable or larger bursts occur later.",
+    "score": 45
+   },
+   "12": {
+    "observation": "A sharp dominant spike at indices 140–141 is followed by smaller peaks near 146 and 148.",
+    "score": 98
+   },
+   "13": {
+    "observation": "A dominant sharp spike at indices 140–141 is followed by smaller bumps near 146–150.",
+    "score": 98
+   },
+   "14": {
+    "observation": "A dominant spike at indices 140–141 is followed by smaller peaks near 146–148, with further bursts later.",
+    "score": 95
+   },
+   "15": {
+    "observation": "No clear change appears in the band beyond the recurring spikes seen throughout the row.",
+    "score": 5
+   },
+   "20": {
+    "observation": "The channel remains near its low baseline through indices 133–148, with no clear change.",
+    "score": 0
+   },
+   "27": {
+    "observation": "The channel remains near its low baseline through indices 133–148, with no clear change.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 322,
+  "prompt_tokens": 3712,
+  "total_tokens": 4034,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3709,
+   "cached_tokens": 0
+  }
+ }
+}

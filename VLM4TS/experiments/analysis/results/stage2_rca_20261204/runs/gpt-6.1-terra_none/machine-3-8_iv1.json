@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 1,
+  "start": 0,
+  "end": 73,
+  "lo": 0,
+  "step": 2,
+  "n": 237,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   10,
+   18,
+   19,
+   20,
+   21,
+   27,
+   30,
+   31
+  ],
+  "images": [
+   "machine-3-8_iv1_p1.png",
+   "machine-3-8_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Values are elevated through index 9, then drop sharply to a low baseline by about index 18.",
+    "score": 96
+   },
+   "1": {
+    "observation": "Noisy elevated values through index 9 fall to near baseline by about index 23, though later isolated spikes occur.",
+    "score": 88
+   },
+   "2": {
+    "observation": "Values remain high through about index 9 and decline to near baseline by index 24.",
+    "score": 95
+   },
+   "3": {
+    "observation": "Values are high through about index 9 and decline gradually toward baseline through indices 25–40.",
+    "score": 94
+   },
+   "10": {
+    "observation": "A spike near index 26 occurs within the band, but similar spikes recur elsewhere and a much larger one appears near index 224.",
+    "score": 5
+   },
+   "18": {
+    "observation": "Values are high through about index 9, then fall sharply to near baseline by index 18.",
+    "score": 99
+   },
+   "19": {
+    "observation": "Values are high through about index 9, then fall sharply to near baseline by index 18.",
+    "score": 99
+   },
+   "20": {
+    "observation": "Values are high through about index 9, then fall sharply to near baseline by index 18.",
+    "score": 98
+   },
+   "21": {
+    "observation": "Values are high through about index 9, then fall sharply to near baseline by index 18.",
+    "score": 98
+   },
+   "27": {
+    "observation": "Values are high through about index 9, then fall sharply to near baseline by index 18.",
+    "score": 98
+   },
+   "30": {
+    "observation": "Values are high through about index 9, then fall sharply to near baseline by index 18.",
+    "score": 98
+   },
+   "31": {
+    "observation": "Values are elevated through about index 9 and drop rapidly to near zero by index 19, remaining low thereafter.",
+    "score": 92
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 372,
+  "prompt_tokens": 3980,
+  "total_tokens": 4352,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

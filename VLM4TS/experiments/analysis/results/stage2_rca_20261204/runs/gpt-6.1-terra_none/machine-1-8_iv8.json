@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 8,
+  "start": 18847,
+  "end": 19003,
+  "lo": 18223,
+  "step": 4,
+  "n": 351,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   12,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25,
+   27,
+   30,
+   31
+  ],
+  "images": [
+   "machine-1-8_iv8_p1.png",
+   "machine-1-8_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp elevated plateau appears around indices 169–177, followed by a rapid drop, but a larger plateau occurs around 95–107.",
+    "score": 70
+   },
+   "1": {
+    "observation": "A sharp peak and plateau appear around indices 169–177, similar to a larger earlier episode around 95–107.",
+    "score": 65
+   },
+   "2": {
+    "observation": "A steep rise peaks around indices 175–177 and then falls, resembling the larger earlier peak around 96–107.",
+    "score": 70
+   },
+   "3": {
+    "observation": "A broad peak rises around indices 169–177 and decays toward 195, resembling a larger earlier peak around 95–110.",
+    "score": 68
+   },
+   "6": {
+    "observation": "A modest rise around indices 169–179 is less pronounced than the earlier excursion around 95–107.",
+    "score": 35
+   },
+   "12": {
+    "observation": "Isolated spikes occur around indices 166, 190 and 193, with the largest at 190; smaller spikes also occur near 337–341.",
+    "score": 65
+   },
+   "18": {
+    "observation": "A sharp surge around indices 169–177 reaches the row maximum and drops rapidly, with a smaller shoulder around 180–184.",
+    "score": 95
+   },
+   "19": {
+    "observation": "A sharp surge around indices 169–177 reaches the row maximum and falls abruptly, substantially exceeding earlier activity.",
+    "score": 98
+   },
+   "20": {
+    "observation": "A sharp surge around indices 169–177 reaches the row maximum and drops rapidly, with a smaller shoulder around 180–184.",
+    "score": 95
+   },
+   "21": {
+    "observation": "A sharp surge around indices 169–177 reaches the row maximum and drops rapidly, with a smaller shoulder around 180–184.",
+    "score": 96
+   },
+   "22": {
+    "observation": "A dominant sharp spike begins around index 168, peaks around 170 and decays in steps through about 185.",
+    "score": 100
+   },
+   "24": {
+    "observation": "A sharp spike peaks around index 170 and decays through the remainder of the band, exceeding earlier rises.",
+    "score": 94
+   },
+   "25": {
+    "observation": "A sharp rise around index 169 is followed by a gradual decline and sustained higher level, though a larger plateau occurs around 95–107.",
+    "score": 65
+   },
+   "27": {
+    "observation": "A sharp surge around indices 169–177 reaches the row maximum and drops rapidly, with a smaller shoulder around 180–184.",
+    "score": 95
+   },
+   "30": {
+    "observation": "A sharp surge around indices 169–177 reaches the row maximum and drops rapidly, with a smaller shoulder around 180–184.",
+    "score": 96
+   },
+   "31": {
+    "observation": "A sharp rise around index 169 reaches a peak and declines in steps through about 195, while a similarly high broad peak appears around 60–67.",
+    "score": 75
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 580,
+  "prompt_tokens": 5208,
+  "total_tokens": 5788,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

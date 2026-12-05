@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 5,
+  "start": 15132,
+  "end": 15303,
+  "lo": 14448,
+  "step": 4,
+  "n": 385,
+  "candidates": [
+   1,
+   2,
+   3,
+   18,
+   20,
+   21,
+   23,
+   24,
+   25,
+   28,
+   29,
+   30,
+   31,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-1_iv5_p1.png",
+   "machine-1-1_iv5_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "The signal rises into a noisy high plateau around indices 175–206, then drops sharply near 208.",
+    "score": 88
+   },
+   "2": {
+    "observation": "A broad two-peaked elevation spans roughly indices 175–207, followed by a sharp decline.",
+    "score": 94
+   },
+   "3": {
+    "observation": "A sustained elevated plateau develops around indices 177–207 and falls back through about 220.",
+    "score": 94
+   },
+   "18": {
+    "observation": "The signal jumps around indices 173–180, remains elevated with fluctuations through 206, and then falls.",
+    "score": 90
+   },
+   "20": {
+    "observation": "A sharp peak around indices 176–180 leads into an elevated plateau with another peak near 201, before dropping near 208.",
+    "score": 97
+   },
+   "21": {
+    "observation": "A sharp peak around indices 176–180 leads into an elevated plateau with another peak near 201, before dropping near 208.",
+    "score": 97
+   },
+   "23": {
+    "observation": "A modest rise peaks around indices 175–180 and remains somewhat elevated until about 210, with a narrow spike near 201.",
+    "score": 65
+   },
+   "24": {
+    "observation": "A pronounced peak around indices 176–180 and a second peak near 201 sit on a high plateau that ends around 208.",
+    "score": 99
+   },
+   "25": {
+    "observation": "A modest rise peaks around indices 175–180 and stays elevated until about 210, with a narrow spike near 201.",
+    "score": 65
+   },
+   "28": {
+    "observation": "Several isolated spikes occur within the band near indices 177–180 and 201–207 against an otherwise flat trace, though the plotted values round to zero.",
+    "score": 80
+   },
+   "29": {
+    "observation": "A sharp peak around indices 175–178 decays through the band, with a smaller spike near 201 and a return toward baseline by 213.",
+    "score": 92
+   },
+   "30": {
+    "observation": "A sharp peak around indices 176–180 leads into an elevated plateau with another peak near 201, before dropping near 208.",
+    "score": 97
+   },
+   "31": {
+    "observation": "A pronounced peak around indices 175–180 is followed by an elevated, fluctuating plateau and a steep drop near 208.",
+    "score": 99
+   },
+   "33": {
+    "observation": "Small spikes occur near indices 177 and 193, but comparable or larger spikes also appear outside the band.",
+    "score": 15
+   },
+   "34": {
+    "observation": "The signal rises sharply near 175 to a high plateau, briefly dips near 192, peaks again around 201, and drops near 208.",
+    "score": 96
+   },
+   "35": {
+    "observation": "The signal rises sharply near 175 to a high plateau, briefly dips near 192, peaks again around 201, and drops near 208.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 570,
+  "prompt_tokens": 5208,
+  "total_tokens": 5778,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

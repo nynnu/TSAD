@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 24,
+  "start": 21439,
+  "end": 21576,
+  "lo": 20891,
+  "step": 4,
+  "n": 309,
+  "candidates": [
+   1,
+   2,
+   4,
+   8,
+   9,
+   10,
+   11,
+   14,
+   15,
+   18,
+   19,
+   22,
+   24,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv24_p1.png",
+   "machine-1-6_iv24_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A sharp spike at 167 is followed by a return to the usual level, with a comparable spike at 194.",
+    "score": 20
+   },
+   "2": {
+    "observation": "A brief spike near 167 interrupts a modest dip around 150–160, but a similar spike occurs at 194.",
+    "score": 18
+   },
+   "4": {
+    "observation": "No clear change occurs in the band; the abrupt drop is later, around 205.",
+    "score": 0
+   },
+   "8": {
+    "observation": "The signal becomes erratic and drops near zero around 150–160, then spikes sharply at 164 before declining again.",
+    "score": 70
+   },
+   "9": {
+    "observation": "A sharp spike occurs at 164, but similarly large spikes occur earlier around 30 and 66.",
+    "score": 25
+   },
+   "10": {
+    "observation": "A sharp spike occurs at 164, but similarly large spikes occur earlier around 30 and 66.",
+    "score": 25
+   },
+   "11": {
+    "observation": "The signal fluctuates more around 137–160 and spikes at 167–168, although earlier spikes and dips also occur.",
+    "score": 35
+   },
+   "14": {
+    "observation": "The signal becomes more oscillatory around 137–160 and spikes near 167, with some comparable fluctuations elsewhere.",
+    "score": 45
+   },
+   "15": {
+    "observation": "No clear change occurs in the band beyond the frequent spikes and dips seen elsewhere.",
+    "score": 5
+   },
+   "18": {
+    "observation": "The rising signal temporarily declines and becomes more jagged around 137–170 before rising again.",
+    "score": 45
+   },
+   "19": {
+    "observation": "The rising signal temporarily declines and becomes more jagged around 137–170 before rising again.",
+    "score": 45
+   },
+   "22": {
+    "observation": "The signal abruptly falls to near zero around 150 and stays low, apart from a small rebound near 160–166.",
+    "score": 98
+   },
+   "24": {
+    "observation": "The signal drops abruptly around 150, partially rebounds near 160–166, and remains below its previous level.",
+    "score": 95
+   },
+   "31": {
+    "observation": "The signal drops abruptly around 150 to a low plateau through roughly 175, then partially recovers.",
+    "score": 98
+   },
+   "34": {
+    "observation": "The signal drops sharply around 150 and remains depressed and oscillatory until about 176, followed by a partial recovery.",
+    "score": 94
+   },
+   "35": {
+    "observation": "The signal drops sharply around 150 and remains depressed and oscillatory until about 176, followed by a partial recovery.",
+    "score": 94
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 509,
+  "prompt_tokens": 5208,
+  "total_tokens": 5717,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

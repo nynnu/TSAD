@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 9,
+  "start": 19508,
+  "end": 19565,
+  "lo": 19108,
+  "step": 3,
+  "n": 286,
+  "candidates": [
+   22,
+   23,
+   25,
+   34,
+   35
+  ],
+  "images": [
+   "machine-3-8_iv9_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "22": {
+    "observation": "A brief spike around index 141 is followed by a sharp drop to near zero by 146, remaining there until roughly 260.",
+    "score": 98
+   },
+   "23": {
+    "observation": "The channel jumps sharply from near zero around indices 139–143 to a high plateau that persists well beyond the band.",
+    "score": 100
+   },
+   "25": {
+    "observation": "The channel jumps sharply from near zero around indices 139–143 to a high plateau that persists well beyond the band.",
+    "score": 100
+   },
+   "34": {
+    "observation": "The channel rises steeply from its low baseline around indices 139–152 and stays elevated afterward.",
+    "score": 96
+   },
+   "35": {
+    "observation": "The channel rises steeply from its low baseline around indices 139–153 and stays elevated afterward.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 171,
+  "prompt_tokens": 1844,
+  "total_tokens": 2015,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1841,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 5,
+  "start": 3280,
+  "end": 3342,
+  "lo": 2880,
+  "step": 3,
+  "n": 288,
+  "candidates": [
+   4,
+   10,
+   15,
+   16,
+   17,
+   20,
+   22,
+   25,
+   31
+  ],
+  "images": [
+   "machine-1-6_iv5_p1.png",
+   "machine-1-6_iv5_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "4": {
+    "observation": "Around 137–147, the channel drops, briefly rebounds, then falls to a persistently low level, unlike earlier recoveries.",
+    "score": 98
+   },
+   "10": {
+    "observation": "A sharp isolated spike occurs at 146, though larger spikes also occur around 217–222.",
+    "score": 75
+   },
+   "15": {
+    "observation": "Spikes appear at 137–138 and 147, with further bursts after the band, although similar spikes occur earlier.",
+    "score": 67
+   },
+   "16": {
+    "observation": "A small isolated spike occurs at 146, coinciding with channel 10, but a much larger spike occurs at 31.",
+    "score": 56
+   },
+   "17": {
+    "observation": "No clear change occurs within the band; intermittent spikes resume around 154 and also occur elsewhere.",
+    "score": 10
+   },
+   "20": {
+    "observation": "The channel dips around 137 and 145, but this is part of a gradual downward trend with fluctuations elsewhere.",
+    "score": 25
+   },
+   "22": {
+    "observation": "The channel drops sharply around 137, briefly rebounds, and falls near zero around 145, remaining low thereafter.",
+    "score": 99
+   },
+   "25": {
+    "observation": "The channel drops around 137, briefly recovers, then falls near zero around 145, unlike the earlier sustained recoveries.",
+    "score": 98
+   },
+   "31": {
+    "observation": "The channel dips sharply around 137 and steps lower around 145, but continues a broader downward trend.",
+    "score": 55
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 302,
+  "prompt_tokens": 3072,
+  "total_tokens": 3374,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

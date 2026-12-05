@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 6,
+  "start": 16919,
+  "end": 16988,
+  "lo": 16519,
+  "step": 3,
+  "n": 290,
+  "candidates": [
+   0,
+   5,
+   6,
+   16,
+   17,
+   25
+  ],
+  "images": [
+   "machine-3-5_iv6_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Several downward dips occur around indices 135–153, but similar dips are frequent elsewhere.",
+    "score": 15
+   },
+   "5": {
+    "observation": "Two pronounced drops occur around indices 140–142 and 149–150, although a comparable drop also occurs at 175–177.",
+    "score": 85
+   },
+   "6": {
+    "observation": "The nearly flat series plunges around indices 140–142 and 149–152, with another comparable plunge at 175–177.",
+    "score": 95
+   },
+   "16": {
+    "observation": "Sharp positive spikes appear around indices 141, 144 and 151, though similarly large spikes occur near 213–218.",
+    "score": 75
+   },
+   "17": {
+    "observation": "No clear change: small spikes around indices 135–144 are outweighed by spikes elsewhere, particularly near 158–190.",
+    "score": 10
+   },
+   "25": {
+    "observation": "No clear change: modest fluctuations around indices 133–156 resemble those elsewhere in the row.",
+    "score": 5
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 210,
+  "prompt_tokens": 2164,
+  "total_tokens": 2374,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

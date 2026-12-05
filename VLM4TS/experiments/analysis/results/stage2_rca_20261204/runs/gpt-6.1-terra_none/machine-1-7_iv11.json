@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 11,
+  "start": 15231,
+  "end": 15287,
+  "lo": 14831,
+  "step": 3,
+  "n": 286,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "images": [
+   "machine-1-7_iv11_p1.png",
+   "machine-1-7_iv11_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A very large, brief double-peaked surge occurs at indices 137–140 before returning to baseline.",
+    "score": 99
+   },
+   "1": {
+    "observation": "A sharp peak at indices 137–141 exceeds smaller spikes elsewhere in the row.",
+    "score": 78
+   },
+   "2": {
+    "observation": "A pronounced peak at indices 137–142 decays over the following few indices, larger than other bumps.",
+    "score": 85
+   },
+   "3": {
+    "observation": "A broad peak begins around index 137 and decays through roughly 155, exceeding similar smaller bumps elsewhere.",
+    "score": 83
+   },
+   "5": {
+    "observation": "The level drops abruptly around indices 142–144 and then remains low with a gradual recovery.",
+    "score": 98
+   },
+   "8": {
+    "observation": "A very large double-peaked burst at indices 136–141 dwarfs the smaller spikes elsewhere.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A sharp isolated spike at index 138 is followed by smaller spikes within the band, with a few smaller spikes elsewhere.",
+    "score": 78
+   },
+   "10": {
+    "observation": "A sharp spike at index 138 and smaller later spikes occur in the band, but a comparably large spike appears at index 159.",
+    "score": 58
+   },
+   "11": {
+    "observation": "A large multi-peaked burst at indices 136–141 stands out from the smaller fluctuations elsewhere.",
+    "score": 94
+   },
+   "12": {
+    "observation": "A very large double-peaked burst at indices 136–141 dwarfs the smaller spikes elsewhere.",
+    "score": 100
+   },
+   "13": {
+    "observation": "A sharp two-stage surge at indices 136–141 peaks around 139–140 and greatly exceeds other spikes.",
+    "score": 97
+   },
+   "14": {
+    "observation": "A large multi-peaked burst at indices 136–141 stands out from smaller fluctuations elsewhere.",
+    "score": 94
+   },
+   "15": {
+    "observation": "An exceptionally large multi-peaked burst at indices 136–141 rises far above the near-zero baseline.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 404,
+  "prompt_tokens": 4300,
+  "total_tokens": 4704,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

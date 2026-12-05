@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 13,
+  "start": 20969,
+  "end": 21010,
+  "lo": 20569,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   0,
+   6,
+   9,
+   10,
+   18,
+   20,
+   21,
+   27,
+   30
+  ],
+  "images": [
+   "machine-2-2_iv13_p1.png",
+   "machine-2-2_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Small spikes appear near indices 137 and 142, but larger excursions occur elsewhere, especially at 238–240.",
+    "score": 45
+   },
+   "6": {
+    "observation": "A sustained modest rise occurs around indices 137–145, although a much larger spike appears at 238–240.",
+    "score": 65
+   },
+   "9": {
+    "observation": "A small spike near index 143 resembles recurring spikes elsewhere in the row.",
+    "score": 10
+   },
+   "10": {
+    "observation": "A small spike near index 143 resembles recurring spikes, followed by a much larger spike around 151.",
+    "score": 20
+   },
+   "18": {
+    "observation": "Two exceptionally sharp peaks occur near indices 137 and 142, standing well above the usual level.",
+    "score": 100
+   },
+   "20": {
+    "observation": "Two prominent sharp peaks occur near indices 137 and 142, clearly exceeding the usual oscillations and later excursions.",
+    "score": 98
+   },
+   "21": {
+    "observation": "A modest bump appears around indices 137–143 but is less distinctive than the large spike near 278.",
+    "score": 25
+   },
+   "27": {
+    "observation": "Two elevated peaks appear near indices 137 and 142, standing above typical oscillations but below the spike near 278.",
+    "score": 60
+   },
+   "30": {
+    "observation": "A peak near index 142 rises above the usual oscillations, though comparable elevated fluctuations occur elsewhere.",
+    "score": 40
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 286,
+  "prompt_tokens": 3072,
+  "total_tokens": 3358,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

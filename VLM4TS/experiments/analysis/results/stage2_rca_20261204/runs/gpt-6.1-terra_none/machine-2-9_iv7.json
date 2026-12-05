@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 7,
+  "start": 16881,
+  "end": 17014,
+  "lo": 16349,
+  "step": 3,
+  "n": 399,
+  "candidates": [
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   24,
+   31,
+   33
+  ],
+  "images": [
+   "machine-2-9_iv7_p1.png",
+   "machine-2-9_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "A brief spike occurs at 177, but similar or larger spikes recur later and the sustained level rise begins around 273.",
+    "score": 15
+   },
+   "8": {
+    "observation": "Small intermittent spikes continue through about 210, but a much larger burst occurs earlier around 127.",
+    "score": 45
+   },
+   "9": {
+    "observation": "A cluster of sharp spikes appears around 186 and 198–205, although larger spikes also occur around 138 and 161.",
+    "score": 83
+   },
+   "10": {
+    "observation": "A standout isolated spike occurs at 198 amid otherwise recurrent fluctuations.",
+    "score": 65
+   },
+   "11": {
+    "observation": "Large clustered peaks occur around 184–202 and subside by about 211, following an earlier elevated period from roughly 125.",
+    "score": 95
+   },
+   "12": {
+    "observation": "A cluster of strong spikes occurs around 186–205 and ends near 211, though substantial spikes also appear around 127–161.",
+    "score": 93
+   },
+   "13": {
+    "observation": "Modest bumps occur around 177–182 and 193–210, much smaller than the spike at 127.",
+    "score": 30
+   },
+   "14": {
+    "observation": "Elevated, irregular activity persists through about 210 before dropping to baseline, but began around 125 and was often stronger before the band.",
+    "score": 65
+   },
+   "15": {
+    "observation": "A standout isolated spike occurs at 198 amid otherwise recurrent fluctuations.",
+    "score": 65
+   },
+   "24": {
+    "observation": "A single pulse appears around 180, resembling pulses elsewhere, with much denser activity after 230.",
+    "score": 8
+   },
+   "31": {
+    "observation": "No clear change occurs in the band; the prominent rise and spikes occur later around 272–298.",
+    "score": 0
+   },
+   "33": {
+    "observation": "No clear change occurs in the band beyond ordinary fluctuations, including a modest peak around 194.",
+    "score": 3
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 385,
+  "prompt_tokens": 3980,
+  "total_tokens": 4365,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 20,
+  "start": 19370,
+  "end": 19899,
+  "lo": 17254,
+  "step": 12,
+  "n": 397,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   27,
+   30,
+   34,
+   35,
+   36,
+   37
+  ],
+  "images": [
+   "machine-3-3_iv20_p1.png",
+   "machine-3-3_iv20_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Repeated sharp spikes occur around 180–210, with the largest clustered at 202–209; smaller bursts also occur elsewhere.",
+    "score": 88
+   },
+   "1": {
+    "observation": "A cluster of exceptionally large spikes appears at 202–209, much larger than the isolated spikes elsewhere.",
+    "score": 99
+   },
+   "2": {
+    "observation": "A large elevated, jagged pulse occurs at 202–210, far exceeding all other changes in the row.",
+    "score": 100
+   },
+   "3": {
+    "observation": "A broad, unusually large pulse rises at 202, peaks around 209–210, and falls by 214.",
+    "score": 100
+   },
+   "18": {
+    "observation": "Repeated sharp spikes and drops occur across 180–210, more densely than the smaller bursts elsewhere.",
+    "score": 75
+   },
+   "19": {
+    "observation": "Several spikes appear around 177–195 before the signal stays low until about 213; isolated spikes and low periods also occur elsewhere.",
+    "score": 55
+   },
+   "20": {
+    "observation": "Repeated spikes interrupt a declining signal around 177–195, with another spike near 209, before recovery around 216.",
+    "score": 64
+   },
+   "21": {
+    "observation": "Several spikes occur around 177–195 as the signal drops, followed by a low period and recovery near 216.",
+    "score": 60
+   },
+   "22": {
+    "observation": "A spike at 177 is followed by a low period through about 214, but similar spikes and troughs occur elsewhere.",
+    "score": 20
+   },
+   "24": {
+    "observation": "A spike near 177 precedes a decline to low values around 190–211 and a recovery near 216, with similar troughs elsewhere.",
+    "score": 20
+   },
+   "27": {
+    "observation": "Repeated spikes interrupt a declining signal around 177–195, with another spike near 209, before recovery around 216.",
+    "score": 64
+   },
+   "30": {
+    "observation": "Several spikes occur around 177–195 as the signal drops, followed by a low period and recovery near 216.",
+    "score": 60
+   },
+   "34": {
+    "observation": "A spike near 177 precedes a low period around 190–211 and recovery near 216, but similar spikes and troughs appear elsewhere.",
+    "score": 20
+   },
+   "35": {
+    "observation": "A spike near 177 precedes a low period around 190–211 and recovery near 216, but similar spikes and troughs appear elsewhere.",
+    "score": 20
+   },
+   "36": {
+    "observation": "A spike near 177 precedes a low period around 190–211 and recovery near 216, but similar spikes and troughs appear elsewhere.",
+    "score": 20
+   },
+   "37": {
+    "observation": "A spike near 177 precedes a low period around 190–211 and recovery near 216, but similar spikes and troughs appear elsewhere.",
+    "score": 20
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 569,
+  "prompt_tokens": 5208,
+  "total_tokens": 5777,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

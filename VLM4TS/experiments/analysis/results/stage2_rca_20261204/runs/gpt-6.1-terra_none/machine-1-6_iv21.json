@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 21,
+  "start": 17920,
+  "end": 17954,
+  "lo": 17520,
+  "step": 3,
+  "n": 278,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   18,
+   29,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv21_p1.png",
+   "machine-1-6_iv21_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp isolated upward spike occurs at indices 137–138 before returning to its prior level.",
+    "score": 89
+   },
+   "1": {
+    "observation": "A brief upward spike at indices 137–139 exceeds the smaller peaks seen elsewhere.",
+    "score": 88
+   },
+   "2": {
+    "observation": "A prominent upward peak at indices 137–140 rises above earlier fluctuations and quickly decays.",
+    "score": 91
+   },
+   "3": {
+    "observation": "A broad upward peak begins around index 137, peaks at 138–139, and gradually decays through the band.",
+    "score": 85
+   },
+   "5": {
+    "observation": "A steep drop at indices 137–139 reaches the row minimum, followed by a long gradual recovery.",
+    "score": 91
+   },
+   "8": {
+    "observation": "An exceptionally tall, narrow spike at indices 137–138 stands far above all other fluctuations.",
+    "score": 99
+   },
+   "9": {
+    "observation": "An extreme isolated spike at indices 137–138 dwarfs the smaller spikes elsewhere.",
+    "score": 100
+   },
+   "10": {
+    "observation": "A sharp spike at indices 137–138 is the row's largest, although another substantial spike appears near 216–217.",
+    "score": 94
+   },
+   "11": {
+    "observation": "A narrow upward peak at indices 137–138 stands well above the channel's usual fluctuations.",
+    "score": 97
+   },
+   "12": {
+    "observation": "A tall, narrow spike at indices 137–138 greatly exceeds the fluctuations elsewhere.",
+    "score": 98
+   },
+   "14": {
+    "observation": "An isolated sharp spike at indices 137–138 rises far above the otherwise stable baseline.",
+    "score": 99
+   },
+   "18": {
+    "observation": "A brief downward dip around indices 137–140 is visible, though comparable troughs occur earlier amid a declining trend.",
+    "score": 48
+   },
+   "29": {
+    "observation": "A broad rise from around index 137 peaks at 143–144 before dropping, with a comparable earlier peak near 62.",
+    "score": 76
+   },
+   "31": {
+    "observation": "A sharp downward notch at indices 137–140 briefly reaches the row minimum before recovering.",
+    "score": 72
+   },
+   "34": {
+    "observation": "A sharp downward notch at indices 137–139 is followed by a quick recovery, although other dips appear in the row.",
+    "score": 67
+   },
+   "35": {
+    "observation": "A sharp downward notch at indices 137–139 is followed by a quick recovery, although other dips appear in the row.",
+    "score": 67
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 490,
+  "prompt_tokens": 5208,
+  "total_tokens": 5698,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

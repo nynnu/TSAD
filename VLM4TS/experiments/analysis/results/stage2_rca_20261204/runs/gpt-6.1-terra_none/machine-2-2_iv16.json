@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 16,
+  "start": 22246,
+  "end": 22275,
+  "lo": 21846,
+  "step": 3,
+  "n": 277,
+  "candidates": [
+   0,
+   5,
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "images": [
+   "machine-2-2_iv16_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A small spike at index 138 is comparable to ordinary fluctuations and much smaller than the peaks around 69–74.",
+    "score": 12
+   },
+   "5": {
+    "observation": "At approximately index 138, the channel drops abruptly from near 1.0 to 0.72, then recovers slowly over the remainder of the series.",
+    "score": 98
+   },
+   "9": {
+    "observation": "A sharp isolated spike at index 138 is several times larger than the earlier spikes at 43 and 58.",
+    "score": 99
+   },
+   "10": {
+    "observation": "A sharp isolated spike at index 138 is several times larger than the earlier spikes at 43, 58, and 75.",
+    "score": 99
+   },
+   "11": {
+    "observation": "A sharp spike at index 138 stands well above the channel's usual fluctuations and earlier peaks.",
+    "score": 95
+   },
+   "12": {
+    "observation": "A narrow spike peaks at index 138, far exceeding the few smaller spikes elsewhere in the row.",
+    "score": 100
+   },
+   "23": {
+    "observation": "A brief spike at index 138 stands above the usual baseline but is much smaller than the spike at index 74.",
+    "score": 55
+   },
+   "25": {
+    "observation": "A brief spike at index 138 stands above the usual baseline but is much smaller than the spike at index 74.",
+    "score": 55
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 277,
+  "prompt_tokens": 2752,
+  "total_tokens": 3029,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

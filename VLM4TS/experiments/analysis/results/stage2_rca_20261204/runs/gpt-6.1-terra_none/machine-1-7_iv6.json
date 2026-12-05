@@ -1,0 +1,94 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 6,
+  "start": 7317,
+  "end": 7583,
+  "lo": 6253,
+  "step": 6,
+  "n": 399,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   8,
+   11,
+   12,
+   13,
+   16,
+   17
+  ],
+  "images": [
+   "machine-1-7_iv6_p1.png",
+   "machine-1-7_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A brief spike at 187 and a smaller bump near 201 occur within the band, but comparable or larger spikes occur elsewhere.",
+    "score": 25
+   },
+   "1": {
+    "observation": "Small bumps appear near 183 and 201, much smaller than the spikes near 148, 283 and 386.",
+    "score": 15
+   },
+   "2": {
+    "observation": "Small bumps appear near 183 and 201, while much larger peaks occur near 283 and 386.",
+    "score": 12
+   },
+   "3": {
+    "observation": "Small rounded rises appear near 183 and 201, but larger similar rises occur near 148, 283 and 386.",
+    "score": 10
+   },
+   "4": {
+    "observation": "No clear change occurs in the band; the prominent drop is near 341.",
+    "score": 0
+   },
+   "8": {
+    "observation": "Several spikes occur around 187, 196 and 201, but similarly large spikes also occur before and after the band.",
+    "score": 35
+   },
+   "11": {
+    "observation": "Small spikes appear near 187 and 201, resembling fluctuations elsewhere and dwarfed by the peak near 283.",
+    "score": 10
+   },
+   "12": {
+    "observation": "Sharp spikes occur near 187 and 201, but similar spikes recur outside the band.",
+    "score": 30
+   },
+   "13": {
+    "observation": "A cluster of spikes appears near 187, 196 and 201, continuing a pattern also seen before and after the band.",
+    "score": 35
+   },
+   "16": {
+    "observation": "Three brief pulses appear near 179–183 on an otherwise flat baseline, apart from a larger isolated spike near 341.",
+    "score": 95
+   },
+   "17": {
+    "observation": "Three isolated pulses appear near 198, 201 and 217, although similar pulses recur around 278–315 and a larger one at 341.",
+    "score": 60
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 373,
+  "prompt_tokens": 3712,
+  "total_tokens": 4085,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3709,
+   "cached_tokens": 0
+  }
+ }
+}

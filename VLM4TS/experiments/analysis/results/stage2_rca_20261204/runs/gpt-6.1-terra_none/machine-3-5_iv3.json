@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 3,
+  "start": 15694,
+  "end": 15753,
+  "lo": 15294,
+  "step": 3,
+  "n": 287,
+  "candidates": [
+   8,
+   14,
+   16,
+   18,
+   20,
+   24,
+   29
+  ],
+  "images": [
+   "machine-3-5_iv3_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A sharp peak at indices 141–142 stands out locally, but comparable peaks occur elsewhere, notably around 239 and 266.",
+    "score": 45
+   },
+   "14": {
+    "observation": "A broad peak around indices 140–143 rises from a quiet stretch, but similar peaks occur elsewhere in the row.",
+    "score": 30
+   },
+   "16": {
+    "observation": "A narrow spike at index 141 rises far above the near-zero baseline, with a smaller isolated spike at 266.",
+    "score": 90
+   },
+   "18": {
+    "observation": "An exceptionally large, narrow spike occurs at index 139, far exceeding fluctuations elsewhere.",
+    "score": 100
+   },
+   "20": {
+    "observation": "An exceptionally large, narrow spike occurs at index 139, far exceeding fluctuations elsewhere.",
+    "score": 100
+   },
+   "24": {
+    "observation": "A single spike appears just after the band at index 153, but similar or larger spikes occur around 241–253.",
+    "score": 25
+   },
+   "29": {
+    "observation": "Small repeated spikes continue through the band around indices 136–150, resembling spikes elsewhere in the row.",
+    "score": 5
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 229,
+  "prompt_tokens": 2484,
+  "total_tokens": 2713,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 26,
+  "start": 22233,
+  "end": 22277,
+  "lo": 21833,
+  "step": 3,
+  "n": 282,
+  "candidates": [
+   0,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   25
+  ],
+  "images": [
+   "machine-1-6_iv26_p1.png",
+   "machine-1-6_iv26_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike peaks at index 140, followed by an elevated level through roughly index 170; a smaller spike also occurs at 194.",
+    "score": 82
+   },
+   "6": {
+    "observation": "A brief spike at index 139 is smaller than several similar spikes elsewhere in the row.",
+    "score": 23
+   },
+   "8": {
+    "observation": "A dominant, isolated spike occurs at indices 139–141, peaking at 140.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A prominent three-index pulse occurs at 139–141, although a larger spike occurs at 194.",
+    "score": 90
+   },
+   "10": {
+    "observation": "A distinct pulse occurs at indices 139–141, but larger spikes appear at 194 and 219.",
+    "score": 75
+   },
+   "11": {
+    "observation": "A short pulse at indices 139–141 resembles several comparable or larger spikes elsewhere.",
+    "score": 35
+   },
+   "12": {
+    "observation": "A dominant flat-topped pulse spans indices 139–141, substantially exceeding other departures including the spike at 194.",
+    "score": 98
+   },
+   "13": {
+    "observation": "A sharp spike at 139–140 is followed by a higher, fluctuating level through roughly index 170.",
+    "score": 78
+   },
+   "14": {
+    "observation": "A prominent isolated spike at indices 139–141 peaks at 140 and greatly exceeds fluctuations elsewhere.",
+    "score": 97
+   },
+   "25": {
+    "observation": "The level rises around index 139 and remains elevated beyond the band, but is comparable to earlier values.",
+    "score": 15
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 315,
+  "prompt_tokens": 3392,
+  "total_tokens": 3707,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

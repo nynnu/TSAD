@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 4,
+  "start": 7805,
+  "end": 7933,
+  "lo": 7293,
+  "step": 3,
+  "n": 384,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   10,
+   14,
+   16,
+   21,
+   32,
+   35
+  ],
+  "images": [
+   "machine-1-2_iv4_p1.png",
+   "machine-1-2_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Regular spikes become irregular and elevated around 170–202, with a large peak near 179–180 and a sustained plateau near 191–201, followed by a near-flat level.",
+    "score": 94
+   },
+   "1": {
+    "observation": "Around 170–202, repeated spikes give way to a much larger peak near 179–180 and an elevated cluster near 192–201, followed by a near-flat level.",
+    "score": 96
+   },
+   "2": {
+    "observation": "The usual periodic pulses become two broad elevated peaks around 179–184 and 193–202, then decay to near zero.",
+    "score": 98
+   },
+   "3": {
+    "observation": "Two broad, unusually high humps appear around 179–188 and 192–206, followed by a decay to near zero.",
+    "score": 99
+   },
+   "6": {
+    "observation": "The channel rises into a sustained, fluctuating high level around 165–213, unlike its mostly isolated pulses elsewhere.",
+    "score": 89
+   },
+   "8": {
+    "observation": "A cluster of sharp spikes occurs around 170–186, especially at 174 and 186, although isolated spikes also occur elsewhere.",
+    "score": 79
+   },
+   "10": {
+    "observation": "Several spikes cluster around 170–186, but larger spikes also occur around 71–82.",
+    "score": 61
+   },
+   "14": {
+    "observation": "A cluster of spikes appears around 170–200, especially near 174, 186 and 200, although a larger isolated spike occurs near 8.",
+    "score": 77
+   },
+   "16": {
+    "observation": "A small spike near 172 resembles isolated spikes elsewhere, with no sustained band-specific change.",
+    "score": 10
+   },
+   "21": {
+    "observation": "A sharp spike appears at the end of the band near 213, but comparable or larger spikes occur elsewhere.",
+    "score": 27
+   },
+   "32": {
+    "observation": "Several brief pulses occur within the band, but similar pulses are frequent throughout the row.",
+    "score": 7
+   },
+   "35": {
+    "observation": "Three isolated pulses occur around 176–189, matching pulses seen elsewhere in the row.",
+    "score": 8
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 425,
+  "prompt_tokens": 3980,
+  "total_tokens": 4405,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

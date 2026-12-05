@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 11,
+  "start": 9719,
+  "end": 9756,
+  "lo": 9319,
+  "step": 3,
+  "n": 279,
+  "candidates": [
+   8,
+   9,
+   10,
+   12,
+   15,
+   16
+  ],
+  "images": [
+   "machine-3-3_iv11_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A sharp spike occurs at index 139 above the regular oscillations, but similarly large peaks appear later.",
+    "score": 45
+   },
+   "9": {
+    "observation": "A small isolated spike appears at index 139, dwarfed by the spike at index 20.",
+    "score": 35
+   },
+   "10": {
+    "observation": "A prominent isolated spike appears at index 139, although an even larger spike occurs at index 20.",
+    "score": 85
+   },
+   "12": {
+    "observation": "A brief spike occurs at index 139, comparable to other spikes and smaller than those at indices 20 and 244.",
+    "score": 35
+   },
+   "15": {
+    "observation": "A pronounced isolated spike at index 139 rises far above the otherwise regular oscillations.",
+    "score": 97
+   },
+   "16": {
+    "observation": "A single extreme spike occurs at index 139 against an otherwise flat baseline.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 184,
+  "prompt_tokens": 2164,
+  "total_tokens": 2348,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

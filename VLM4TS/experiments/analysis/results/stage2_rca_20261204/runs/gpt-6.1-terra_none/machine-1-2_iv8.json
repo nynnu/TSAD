@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 8,
+  "start": 18647,
+  "end": 18808,
+  "lo": 18003,
+  "step": 4,
+  "n": 363,
+  "candidates": [
+   4,
+   12,
+   15,
+   16,
+   17,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-2_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "4": {
+    "observation": "The level drops in steps near indices 163 and 185–187, then remains low beyond the band.",
+    "score": 95
+   },
+   "12": {
+    "observation": "Several spikes appear around indices 163–173, but comparable or larger spikes occur earlier.",
+    "score": 48
+   },
+   "15": {
+    "observation": "A dominant peak occurs at indices 167–168, followed by smaller spikes near 189 and 194.",
+    "score": 95
+   },
+   "16": {
+    "observation": "Two isolated spikes appear near indices 163–165 and 170 against an otherwise flat baseline.",
+    "score": 94
+   },
+   "17": {
+    "observation": "A sharp isolated peak appears at indices 185–186, with a smaller bump near 179.",
+    "score": 98
+   },
+   "31": {
+    "observation": "Spikes at indices 186 and 198 match isolated spikes elsewhere in the row.",
+    "score": 35
+   },
+   "34": {
+    "observation": "A dense cluster of spikes occurs around indices 186–198, although similar individual spikes occur elsewhere.",
+    "score": 75
+   },
+   "35": {
+    "observation": "A dense cluster of spikes occurs around indices 186–198, although similar individual spikes occur elsewhere.",
+    "score": 72
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 241,
+  "prompt_tokens": 2752,
+  "total_tokens": 2993,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

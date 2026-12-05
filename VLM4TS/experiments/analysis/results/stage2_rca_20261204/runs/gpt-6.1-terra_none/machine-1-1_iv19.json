@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 19,
+  "start": 27540,
+  "end": 27586,
+  "lo": 27140,
+  "step": 3,
+  "n": 282,
+  "candidates": [
+   0,
+   1,
+   8,
+   11,
+   12,
+   13,
+   14,
+   22
+  ],
+  "images": [
+   "machine-1-1_iv19_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A brief double spike occurs around indices 138–140, but a comparable spike also appears near 206.",
+    "score": 55
+   },
+   "1": {
+    "observation": "No clear change: fluctuations around indices 133–148 resemble those elsewhere before the series falls to a low level.",
+    "score": 5
+   },
+   "8": {
+    "observation": "An exceptionally large, isolated spike appears at indices 137–138 and immediately returns to baseline.",
+    "score": 100
+   },
+   "11": {
+    "observation": "A sharp spike at indices 137–138 stands above the nearby low baseline and exceeds other peaks in the row.",
+    "score": 85
+   },
+   "12": {
+    "observation": "A very large, isolated spike occurs at indices 137–138 against an otherwise near-zero baseline.",
+    "score": 99
+   },
+   "13": {
+    "observation": "A very large, isolated spike occurs at indices 137–138 and immediately returns to baseline.",
+    "score": 100
+   },
+   "14": {
+    "observation": "A prominent isolated spike at indices 137–138 rises far above the surrounding values.",
+    "score": 96
+   },
+   "22": {
+    "observation": "The channel declines through indices 133–148 as part of a broader sustained fall, rather than showing an isolated band-specific change.",
+    "score": 15
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 252,
+  "prompt_tokens": 2752,
+  "total_tokens": 3004,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

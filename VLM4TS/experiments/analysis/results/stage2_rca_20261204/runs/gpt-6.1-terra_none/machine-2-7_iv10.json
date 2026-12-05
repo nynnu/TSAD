@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 10,
+  "start": 22230,
+  "end": 22319,
+  "lo": 21830,
+  "step": 3,
+  "n": 297,
+  "candidates": [
+   8,
+   9,
+   13,
+   14,
+   19,
+   32
+  ],
+  "images": [
+   "machine-2-7_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A very sharp, isolated spike occurs at indices 153–154, far larger than fluctuations elsewhere.",
+    "score": 99
+   },
+   "9": {
+    "observation": "A narrow isolated spike occurs around index 139, while the rest of the channel remains near zero.",
+    "score": 88
+   },
+   "13": {
+    "observation": "A sharp, isolated spike at indices 153–154 rises well above the usual fluctuations.",
+    "score": 96
+   },
+   "14": {
+    "observation": "A large two-index spike at 153–154 substantially exceeds the smaller spikes elsewhere.",
+    "score": 98
+   },
+   "19": {
+    "observation": "A brief cluster of spikes around indices 138–142 is followed by a drop to a low level, but comparable spikes occur elsewhere.",
+    "score": 55
+   },
+   "32": {
+    "observation": "A brief burst around indices 138–142 reaches the channel's upper range, but similar bursts occur elsewhere, especially around 236–243.",
+    "score": 30
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 196,
+  "prompt_tokens": 2164,
+  "total_tokens": 2360,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

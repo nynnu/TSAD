@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 11,
+  "start": 5860,
+  "end": 5938,
+  "lo": 5460,
+  "step": 3,
+  "n": 293,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   14,
+   18,
+   19,
+   20,
+   31,
+   33
+  ],
+  "images": [
+   "machine-1-6_iv11_p1.png",
+   "machine-1-6_iv11_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A brief spike at 137 and a modest elevation around 146–159 occur, but a larger spike appears at 199.",
+    "score": 49
+   },
+   "1": {
+    "observation": "A prominent spike at 137 is followed by several elevated peaks through about 150, amid smaller spikes elsewhere.",
+    "score": 75
+   },
+   "2": {
+    "observation": "A sharp rise at 136–141 is followed by elevated, uneven values through about 159.",
+    "score": 88
+   },
+   "3": {
+    "observation": "A broad, distinctive elevation begins near 136, peaks around 141, and gradually subsides after the band.",
+    "score": 91
+   },
+   "4": {
+    "observation": "An otherwise nearly flat series plunges at 153 and gradually recovers by about 164.",
+    "score": 100
+   },
+   "5": {
+    "observation": "A sharp drop at 138–140 and subsequent recovery stand out, although smaller drops and recoveries recur elsewhere.",
+    "score": 80
+   },
+   "6": {
+    "observation": "A sharp spike at 138 and smaller spikes around 147–152 interrupt a gradual upward trend.",
+    "score": 69
+   },
+   "8": {
+    "observation": "A large spike at 137–138 and a higher baseline from about 147 onward appear, though a comparable spike occurs at 83.",
+    "score": 72
+   },
+   "9": {
+    "observation": "A large spike at 137 decays through about 142, closely resembling another large spike at 83.",
+    "score": 70
+   },
+   "10": {
+    "observation": "A cluster of sharp spikes at 137–140 includes the row's largest peak, although another substantial spike occurs at 83.",
+    "score": 83
+   },
+   "14": {
+    "observation": "A sharp spike at 138 followed by a brief dip resembles other isolated excursions, including a larger spike at 199.",
+    "score": 53
+   },
+   "18": {
+    "observation": "A narrow, unusually deep dip at 138 interrupts an otherwise elevated, fluctuating level.",
+    "score": 71
+   },
+   "19": {
+    "observation": "A narrow, unusually deep dip at 138 interrupts an otherwise elevated, fluctuating level.",
+    "score": 71
+   },
+   "20": {
+    "observation": "A narrow, unusually deep dip at 138 interrupts an otherwise elevated, fluctuating level.",
+    "score": 70
+   },
+   "31": {
+    "observation": "A pronounced narrow dip at 138 is followed by a high, uneven level through the remainder of the band.",
+    "score": 78
+   },
+   "33": {
+    "observation": "No clear change occurs in the band; the dominant spike is outside it at 187.",
+    "score": 3
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 502,
+  "prompt_tokens": 5208,
+  "total_tokens": 5710,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

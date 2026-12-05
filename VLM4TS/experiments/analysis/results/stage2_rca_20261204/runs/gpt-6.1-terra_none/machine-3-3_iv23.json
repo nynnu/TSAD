@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 23,
+  "start": 23142,
+  "end": 23213,
+  "lo": 22742,
+  "step": 3,
+  "n": 291,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   13,
+   18,
+   20,
+   21,
+   27,
+   30,
+   31,
+   34,
+   35,
+   36,
+   37
+  ],
+  "images": [
+   "machine-3-3_iv23_p1.png",
+   "machine-3-3_iv23_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Two exceptional sharp peaks occur around indices 140 and 143–144, followed by a quick return to baseline.",
+    "score": 96
+   },
+   "1": {
+    "observation": "Two extreme spikes appear around indices 140 and 143–144, returning rapidly to the usual low level.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A sharp rise begins near index 140 and peaks at 144, then decays rapidly through about 150.",
+    "score": 100
+   },
+   "3": {
+    "observation": "A large peak at index 144 is followed by a prolonged decay through and beyond the band.",
+    "score": 99
+   },
+   "6": {
+    "observation": "Two peaks at indices 140 and 143–144 are followed by an abrupt drop to a lower level around 145.",
+    "score": 91
+   },
+   "13": {
+    "observation": "No clear change: fluctuations within the band resemble variability elsewhere in the row.",
+    "score": 4
+   },
+   "18": {
+    "observation": "Two sharp peaks around indices 140 and 143–144 are followed by a brief dip, although comparable high values occur later.",
+    "score": 77
+   },
+   "20": {
+    "observation": "Two sharp peaks around indices 140 and 143–144 are followed by a brief dip, against a background of larger later fluctuations.",
+    "score": 70
+   },
+   "21": {
+    "observation": "Two short peaks around indices 140 and 143–144 are followed by a dip, but similar or larger fluctuations occur elsewhere.",
+    "score": 56
+   },
+   "27": {
+    "observation": "Two sharp peaks around indices 140 and 143–144 are followed by a brief dip, against a background of larger later fluctuations.",
+    "score": 70
+   },
+   "30": {
+    "observation": "Two short peaks around indices 140 and 143–144 are followed by a dip, but similar or larger fluctuations occur elsewhere.",
+    "score": 56
+   },
+   "31": {
+    "observation": "No clear change: small dips around indices 140–145 resemble other fluctuations in the row.",
+    "score": 7
+   },
+   "34": {
+    "observation": "A small bump near index 140 occurs amid low-level fluctuations that also appear elsewhere.",
+    "score": 10
+   },
+   "35": {
+    "observation": "A small bump near index 140 occurs amid low-level fluctuations that also appear elsewhere.",
+    "score": 10
+   },
+   "36": {
+    "observation": "A small bump near index 140 occurs amid low-level fluctuations that also appear elsewhere.",
+    "score": 10
+   },
+   "37": {
+    "observation": "A small bump near index 140 occurs amid low-level fluctuations that also appear elsewhere.",
+    "score": 10
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 501,
+  "prompt_tokens": 5208,
+  "total_tokens": 5709,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

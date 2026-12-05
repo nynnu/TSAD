@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-1",
+  "interval": 4,
+  "start": 21290,
+  "end": 21554,
+  "lo": 20234,
+  "step": 6,
+  "n": 396,
+  "candidates": [
+   0,
+   5,
+   6,
+   10,
+   15,
+   22,
+   24,
+   32,
+   34,
+   35
+  ],
+  "images": [
+   "machine-3-1_iv4_p1.png",
+   "machine-3-1_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The level rises modestly around indices 200–219 before falling, but similar rises and falls occur elsewhere.",
+    "score": 10
+   },
+   "5": {
+    "observation": "Several sharp dips occur around indices 179–219, resembling dips throughout the row.",
+    "score": 5
+   },
+   "6": {
+    "observation": "Repeated peaks around indices 192–219 are slightly higher than usual, but similar peaks occur elsewhere.",
+    "score": 20
+   },
+   "10": {
+    "observation": "Frequent downward spikes continue through indices 176–219 with no clear distinctive change.",
+    "score": 3
+   },
+   "15": {
+    "observation": "A sharp spike occurs near index 194, but comparable spikes also occur elsewhere, notably near 304.",
+    "score": 25
+   },
+   "22": {
+    "observation": "A singular sharp spike at index 198 greatly exceeds the broader humps elsewhere.",
+    "score": 98
+   },
+   "24": {
+    "observation": "An isolated, exceptionally large spike appears at index 198 against an otherwise nearly flat baseline.",
+    "score": 100
+   },
+   "32": {
+    "observation": "Rapid switching continues around indices 176–209, as it does in other parts of the row.",
+    "score": 5
+   },
+   "34": {
+    "observation": "A narrow, prominent spike occurs at index 198, far above the otherwise slowly varying baseline.",
+    "score": 95
+   },
+   "35": {
+    "observation": "A narrow, prominent spike occurs at index 198, far above the otherwise slowly varying baseline.",
+    "score": 95
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 290,
+  "prompt_tokens": 3392,
+  "total_tokens": 3682,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 7,
+  "start": 15879,
+  "end": 16001,
+  "lo": 15391,
+  "step": 3,
+  "n": 366,
+  "candidates": [
+   5,
+   6,
+   8,
+   10,
+   11,
+   12,
+   16,
+   17,
+   19,
+   29,
+   31,
+   33
+  ],
+  "images": [
+   "machine-1-2_iv7_p1.png",
+   "machine-1-2_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "The value plunges to its minimum at 179, recovers by about 189, and then remains near a higher level.",
+    "score": 90
+   },
+   "6": {
+    "observation": "The value drops sharply to near zero at 179 and remains at a lower baseline afterward.",
+    "score": 87
+   },
+   "8": {
+    "observation": "Spikes occur at 168 and 178, followed by a modest elevation until about 190, but comparable or larger spikes occur elsewhere.",
+    "score": 45
+   },
+   "10": {
+    "observation": "A sustained high plateau appears around 178–189, followed by several spikes, while earlier spikes are similarly tall but shorter.",
+    "score": 92
+   },
+   "11": {
+    "observation": "The value rises sharply around 178 and stays unusually high through about 189 before falling back.",
+    "score": 97
+   },
+   "12": {
+    "observation": "A near-maximum plateau appears abruptly from about 178 to 189, far exceeding activity elsewhere.",
+    "score": 100
+   },
+   "16": {
+    "observation": "A single tiny spike appears near 197 against an otherwise flat baseline.",
+    "score": 30
+   },
+   "17": {
+    "observation": "No clear change occurs in the band; the conspicuous spikes are earlier in the row.",
+    "score": 1
+   },
+   "19": {
+    "observation": "A uniquely large spike occurs at 179, with a smaller spike near 193; earlier spikes are substantially lower.",
+    "score": 85
+   },
+   "29": {
+    "observation": "A single isolated full-scale spike occurs at 178 on an otherwise flat baseline.",
+    "score": 95
+   },
+   "31": {
+    "observation": "A spike at 178 matches similar isolated spikes at 8, 68, and 156.",
+    "score": 20
+   },
+   "33": {
+    "observation": "A sharp spike occurs at 178, but similar spikes appear near 8, 68, and 155.",
+    "score": 25
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 369,
+  "prompt_tokens": 3980,
+  "total_tokens": 4349,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

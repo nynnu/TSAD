@@ -1,0 +1,109 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 15,
+  "start": 23444,
+  "end": 23500,
+  "lo": 23044,
+  "step": 2,
+  "n": 327,
+  "candidates": [
+   0,
+   4,
+   8,
+   12,
+   13,
+   17,
+   18,
+   20,
+   21,
+   22,
+   27,
+   30,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-7_iv15_p1.png",
+   "machine-1-7_iv15_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A narrow spike at index 216 stands above the local level, but similar spikes occur earlier.",
+    "score": 65
+   },
+   "4": {
+    "observation": "The level steps down near index 225, continuing a pattern of small downward steps elsewhere.",
+    "score": 10
+   },
+   "8": {
+    "observation": "A sharp spike at index 216 is the largest in the row, although several similar spikes occur earlier.",
+    "score": 90
+   },
+   "12": {
+    "observation": "A sharp spike at index 216 is the largest in the row, although several similar spikes occur earlier.",
+    "score": 92
+   },
+   "13": {
+    "observation": "A sharp spike at index 216 stands out, but comparable spikes occur earlier, particularly at index 32.",
+    "score": 85
+   },
+   "17": {
+    "observation": "Several isolated pulses cluster at indices 212–215 and 227, with only a few similar pulses elsewhere.",
+    "score": 97
+   },
+   "18": {
+    "observation": "Small bumps around indices 205 and 214 interrupt the gradual decline but resemble fluctuations elsewhere.",
+    "score": 15
+   },
+   "20": {
+    "observation": "Small bumps around indices 205 and 214 interrupt the gradual decline but resemble fluctuations elsewhere.",
+    "score": 15
+   },
+   "21": {
+    "observation": "Small bumps around indices 205 and 214 interrupt the gradual decline but resemble fluctuations elsewhere.",
+    "score": 15
+   },
+   "22": {
+    "observation": "Small bumps around indices 205 and 214 interrupt the gradual decline but resemble fluctuations elsewhere.",
+    "score": 15
+   },
+   "27": {
+    "observation": "Small bumps around indices 205 and 214 interrupt the gradual decline but resemble fluctuations elsewhere.",
+    "score": 15
+   },
+   "30": {
+    "observation": "Small bumps around indices 205 and 214 interrupt the gradual decline but resemble fluctuations elsewhere.",
+    "score": 15
+   },
+   "34": {
+    "observation": "A prominent narrow spike occurs around index 199, followed by smaller bumps around 205 and 214.",
+    "score": 70
+   },
+   "35": {
+    "observation": "A prominent narrow spike occurs around index 199, followed by smaller bumps around 205 and 214.",
+    "score": 70
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 410,
+  "prompt_tokens": 4620,
+  "total_tokens": 5030,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4617,
+   "cached_tokens": 0
+  }
+ }
+}

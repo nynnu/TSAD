@@ -1,0 +1,109 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 1,
+  "start": 815,
+  "end": 893,
+  "lo": 415,
+  "step": 3,
+  "n": 293,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "images": [
+   "machine-1-7_iv1_p1.png",
+   "machine-1-7_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A large, isolated pulse rises at 141, remains elevated through 145, and falls by 147.",
+    "score": 99
+   },
+   "1": {
+    "observation": "A sharp multi-peaked pulse appears at 141–145 and returns to baseline by 147, much larger than other fluctuations.",
+    "score": 94
+   },
+   "2": {
+    "observation": "A pronounced isolated peak rises at 141–145 and decays to baseline around 151.",
+    "score": 96
+   },
+   "3": {
+    "observation": "A broad isolated peak rises at 141–145 and gradually decays through approximately 160.",
+    "score": 96
+   },
+   "5": {
+    "observation": "The channel drops abruptly from its high plateau at 145–150 and then recovers slowly over the remainder of the row.",
+    "score": 96
+   },
+   "6": {
+    "observation": "An abrupt step down occurs around 148–150, followed by a sustained lower level.",
+    "score": 95
+   },
+   "8": {
+    "observation": "A near-rectangular, exceptionally large pulse appears at 141–146, far exceeding other spikes.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A sharp spike at 146 stands out, although smaller spikes also occur shortly afterward around 158–165.",
+    "score": 85
+   },
+   "10": {
+    "observation": "A sharp peak at 146 is the largest in the row, though another substantial spike occurs at 163.",
+    "score": 85
+   },
+   "11": {
+    "observation": "A large multi-peaked surge at 142–146 decays through about 150 and exceeds the smaller fluctuations elsewhere.",
+    "score": 95
+   },
+   "12": {
+    "observation": "An isolated flat-topped pulse reaches the channel maximum at 141–146 and dwarfs other changes.",
+    "score": 100
+   },
+   "13": {
+    "observation": "A large irregular pulse at 141–146 greatly exceeds the smaller isolated spikes elsewhere.",
+    "score": 99
+   },
+   "14": {
+    "observation": "A pronounced multi-peaked pulse at 141–146 returns to baseline by about 148 and exceeds earlier fluctuations.",
+    "score": 97
+   },
+   "15": {
+    "observation": "A very large, irregular pulse occurs at 141–146, with only tiny spikes elsewhere.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 435,
+  "prompt_tokens": 4620,
+  "total_tokens": 5055,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4617,
+   "cached_tokens": 0
+  }
+ }
+}

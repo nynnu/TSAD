@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-5",
+  "interval": 8,
+  "start": 23092,
+  "end": 23205,
+  "lo": 22640,
+  "step": 3,
+  "n": 339,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   10,
+   15,
+   18,
+   22,
+   24
+  ],
+  "images": [
+   "machine-2-5_iv8_p1.png",
+   "machine-2-5_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp, isolated spike peaks at indices 162–163, far above earlier fluctuations.",
+    "score": 100
+   },
+   "1": {
+    "observation": "An exceptionally sharp spike at indices 162–164 rises well above the otherwise nearly flat trace.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A pronounced spike at indices 162–164 decays rapidly through about index 168.",
+    "score": 96
+   },
+   "3": {
+    "observation": "A sharp peak at indices 162–164 is followed by a gradual decay through roughly index 180.",
+    "score": 94
+   },
+   "10": {
+    "observation": "The trace stays near its usual level within the band, then jumps to a high plateau around indices 190–209, although a broad rise also occurs earlier.",
+    "score": 45
+   },
+   "15": {
+    "observation": "The trace stays near its usual level within the band, then jumps to a high plateau around indices 190–209, although a broad rise also occurs earlier.",
+    "score": 45
+   },
+   "18": {
+    "observation": "The trace remains relatively steady in the band, then rises sharply to a plateau around indices 190–209, with a smaller broad rise earlier.",
+    "score": 45
+   },
+   "22": {
+    "observation": "A brief spike occurs around indices 161–164, followed after the band by a broad rise peaking around indices 200–208; a broad elevation also occurs earlier.",
+    "score": 72
+   },
+   "24": {
+    "observation": "A brief spike occurs around indices 161–163, followed after the band by a broad rise peaking around indices 203–207; a broad elevation also occurs earlier.",
+    "score": 72
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 331,
+  "prompt_tokens": 3072,
+  "total_tokens": 3403,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

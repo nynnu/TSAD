@@ -1,0 +1,201 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 6,
+  "start": 15826,
+  "end": 15895,
+  "lo": 15426,
+  "step": 3,
+  "n": 290,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-1_iv6_p1.png",
+   "machine-1-1_iv6_p2.png",
+   "machine-1-1_iv6_p3.png",
+   "machine-1-1_iv6_p4.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp step up at index 140 creates a high plateau that persists until about 230.",
+    "score": 100
+   },
+   "1": {
+    "observation": "The noisy signal drops to a low level around 130–140 and stays low until about 220.",
+    "score": 50
+   },
+   "2": {
+    "observation": "The signal reaches a low trough around 135–140, with a small bump near 145–153 before staying low.",
+    "score": 25
+   },
+   "3": {
+    "observation": "A gradual decline reaches a trough around 140, with a slight bump near 150.",
+    "score": 20
+   },
+   "5": {
+    "observation": "A brief upward reset near 148 interrupts a decline, but similar resets occur earlier and later.",
+    "score": 30
+   },
+   "6": {
+    "observation": "A small spike appears near 148, but comparable spikes occur elsewhere.",
+    "score": 10
+   },
+   "8": {
+    "observation": "A very sharp spike at 140 and smaller pulses through 150 begin a period of intermittent spikes that also recur later.",
+    "score": 90
+   },
+   "9": {
+    "observation": "A prominent narrow spike occurs near 150, with even larger spikes later around 181 and 204.",
+    "score": 75
+   },
+   "10": {
+    "observation": "A spike near 153 resembles frequent spikes elsewhere in the row.",
+    "score": 5
+   },
+   "11": {
+    "observation": "A large spike near 150 and smaller pulses around 140–156 start an extended burst of activity that also recurs later.",
+    "score": 80
+   },
+   "12": {
+    "observation": "Sharp spikes at 140 and 150 emerge from a quiet baseline, followed by larger spikes around 181 and 204.",
+    "score": 90
+   },
+   "13": {
+    "observation": "A dominant narrow spike occurs at 140, followed by smaller pulses and further spikes after 170.",
+    "score": 95
+   },
+   "14": {
+    "observation": "A sharp spike at 140 and smaller pulses through 146 are followed by another larger spike at 182 and later bursts.",
+    "score": 80
+   },
+   "15": {
+    "observation": "A spike near 153 resembles frequent spikes elsewhere in the row.",
+    "score": 5
+   },
+   "18": {
+    "observation": "The signal continues a gradual decline through the band toward a low level, without a distinct band-specific change.",
+    "score": 10
+   },
+   "19": {
+    "observation": "The signal continues declining gradually through the band and remains low afterward.",
+    "score": 10
+   },
+   "20": {
+    "observation": "The signal continues declining gradually through the band and remains low afterward.",
+    "score": 10
+   },
+   "21": {
+    "observation": "The signal continues declining gradually through the band and remains low afterward.",
+    "score": 10
+   },
+   "22": {
+    "observation": "A pronounced sustained drop begins around 128–133, continues through the band, and bottoms out around 170–195 before recovering.",
+    "score": 98
+   },
+   "23": {
+    "observation": "A gradual decline continues through the band toward a low level around 175–205.",
+    "score": 15
+   },
+   "24": {
+    "observation": "The signal is already declining before the band and approaches its low floor during it.",
+    "score": 10
+   },
+   "25": {
+    "observation": "A gradual decline continues through the band toward a low level around 175–205.",
+    "score": 15
+   },
+   "26": {
+    "observation": "No clear change; the signal stays flat throughout.",
+    "score": 0
+   },
+   "27": {
+    "observation": "The signal continues declining gradually through the band and remains low afterward.",
+    "score": 10
+   },
+   "28": {
+    "observation": "No clear change in the band; the only visible spike is near 278.",
+    "score": 0
+   },
+   "29": {
+    "observation": "The signal is nearly flat at a low level through the band, with no distinct band-specific change.",
+    "score": 5
+   },
+   "30": {
+    "observation": "The signal continues declining gradually through the band and remains low afterward.",
+    "score": 10
+   },
+   "31": {
+    "observation": "The signal continues declining gradually through the band and remains low afterward.",
+    "score": 10
+   },
+   "32": {
+    "observation": "The signal is flat at zero through the band, after intermittent small nonzero values earlier.",
+    "score": 10
+   },
+   "33": {
+    "observation": "No clear change; the signal remains near zero through the band.",
+    "score": 0
+   },
+   "34": {
+    "observation": "The signal continues a gradual decline through the band toward a low plateau.",
+    "score": 10
+   },
+   "35": {
+    "observation": "The signal continues a gradual decline through the band toward a low plateau.",
+    "score": 10
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 863,
+  "prompt_tokens": 10120,
+  "total_tokens": 10983,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 10117,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 10,
+  "start": 19707,
+  "end": 19748,
+  "lo": 19307,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   10,
+   14,
+   15,
+   24,
+   32,
+   33
+  ],
+  "images": [
+   "machine-3-8_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "10": {
+    "observation": "A spike at index 137 rises above baseline, but similar or larger spikes occur elsewhere.",
+    "score": 20
+   },
+   "14": {
+    "observation": "No clear change; the oscillations around indices 133–146 resemble those elsewhere.",
+    "score": 0
+   },
+   "15": {
+    "observation": "A spike at index 137 rises above baseline, but similar or larger spikes occur elsewhere.",
+    "score": 20
+   },
+   "24": {
+    "observation": "A spike at index 141 is followed by spikes at 148 and 151, but identical spikes also occur elsewhere.",
+    "score": 35
+   },
+   "32": {
+    "observation": "A single sharp spike at index 137 interrupts an otherwise flat series.",
+    "score": 100
+   },
+   "33": {
+    "observation": "A sharp spike at index 137 is much larger than the fluctuations elsewhere.",
+    "score": 95
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 171,
+  "prompt_tokens": 2164,
+  "total_tokens": 2335,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

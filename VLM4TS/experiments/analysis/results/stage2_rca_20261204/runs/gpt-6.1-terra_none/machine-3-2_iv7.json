@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-2",
+  "interval": 7,
+  "start": 22282,
+  "end": 22935,
+  "lo": 19670,
+  "step": 11,
+  "n": 367,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   11,
+   12,
+   13,
+   14,
+   18,
+   22,
+   24,
+   29,
+   31,
+   33,
+   35
+  ],
+  "images": [
+   "machine-3-2_iv7_p1.png",
+   "machine-3-2_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The high level drops into a broad trough around 257–275, with several sharp dips through about 291 before recovering.",
+    "score": 88
+   },
+   "1": {
+    "observation": "The elevated signal falls sharply around 258–275, reaching near zero around 267, then recovers with brief dips near 279–281.",
+    "score": 94
+   },
+   "2": {
+    "observation": "A broad drop around 258–275 and a sharp dip near 279 interrupt the elevated level before it recovers.",
+    "score": 94
+   },
+   "3": {
+    "observation": "The elevated signal forms a pronounced trough around 259–275 and dips again near 279 before recovering.",
+    "score": 93
+   },
+   "8": {
+    "observation": "Small intermittent spikes continue in the band, with no clear change from the recurring spikes elsewhere.",
+    "score": 6
+   },
+   "11": {
+    "observation": "Activity is subdued around 237–260, then several spikes occur around 264–286, similar to spikes elsewhere.",
+    "score": 20
+   },
+   "12": {
+    "observation": "Small intermittent spikes continue in the band, while larger spikes occur elsewhere.",
+    "score": 5
+   },
+   "13": {
+    "observation": "The band contains only small intermittent spikes, with larger spikes occurring elsewhere.",
+    "score": 4
+   },
+   "14": {
+    "observation": "Activity is subdued around 237–260, followed by spikes around 264–286 comparable to earlier spikes.",
+    "score": 19
+   },
+   "18": {
+    "observation": "The signal falls from its prior level around 237–270, briefly spikes near 280, and settles at a lower level afterward.",
+    "score": 82
+   },
+   "22": {
+    "observation": "A cluster of elevated spikes appears around 242–270, including large peaks near 259 and 264, although similar spikes occur earlier.",
+    "score": 55
+   },
+   "24": {
+    "observation": "Regular tall pulses weaken or disappear around 237–280 and are replaced by a lower irregular signal before resuming.",
+    "score": 93
+   },
+   "29": {
+    "observation": "Regular tall pulses largely disappear around 237–279 and resume near 280, although another quiet stretch occurs around 110–145.",
+    "score": 94
+   },
+   "31": {
+    "observation": "The regular on-off pulse train continues through the band without a clear change.",
+    "score": 2
+   },
+   "33": {
+    "observation": "Small spikes occur near 242 and 275, but similar spikes appear elsewhere and the largest peak is later near 328.",
+    "score": 5
+   },
+   "35": {
+    "observation": "No clear change; the channel remains flat throughout the band.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 504,
+  "prompt_tokens": 5208,
+  "total_tokens": 5712,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

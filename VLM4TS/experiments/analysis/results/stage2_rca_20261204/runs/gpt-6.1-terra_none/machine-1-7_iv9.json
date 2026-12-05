@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 9,
+  "start": 8540,
+  "end": 8608,
+  "lo": 8140,
+  "step": 3,
+  "n": 290,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   9,
+   10,
+   12,
+   16,
+   18,
+   23,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-7_iv9_p1.png",
+   "machine-1-7_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp positive spike at indices 143–144 is followed by a quick return, with a similar smaller spike at 225.",
+    "score": 91
+   },
+   "1": {
+    "observation": "A prominent narrow spike at 143–144 returns rapidly to baseline, with a smaller spike at 225.",
+    "score": 96
+   },
+   "2": {
+    "observation": "A large spike at 143–144 decays through about 150, resembling a smaller event at 225.",
+    "score": 96
+   },
+   "3": {
+    "observation": "A strong peak at 143–144 decays gradually past 155, with a smaller similar peak at 225.",
+    "score": 95
+   },
+   "6": {
+    "observation": "The level steps upward around 143 and remains elevated, though other level changes occur elsewhere.",
+    "score": 68
+   },
+   "8": {
+    "observation": "A very large narrow spike at 143–144 dwarfs the usual fluctuations and a smaller spike at 225.",
+    "score": 99
+   },
+   "9": {
+    "observation": "An exceptionally large isolated spike occurs at 143–144, with only a tiny recurrence at 225.",
+    "score": 100
+   },
+   "10": {
+    "observation": "An exceptionally large narrow spike occurs at 143–144, with a smaller spike at 225.",
+    "score": 99
+   },
+   "12": {
+    "observation": "A very large narrow spike at 143–144 stands well above the usual fluctuations and a smaller spike at 225.",
+    "score": 99
+   },
+   "16": {
+    "observation": "No clear change occurs in the band; isolated spikes occur elsewhere.",
+    "score": 0
+   },
+   "18": {
+    "observation": "A pronounced dip around 143–145 is followed by smaller dips through about 158, amid broader fluctuations and dips near 225.",
+    "score": 72
+   },
+   "23": {
+    "observation": "A transient downward notch around 143–146 is followed by recovery, while a much larger drop occurs at 225.",
+    "score": 68
+   },
+   "31": {
+    "observation": "A sharp dip around 143–145 and a smaller dip near 148 interrupt the elevated level, with additional dips near 225.",
+    "score": 79
+   },
+   "34": {
+    "observation": "A sharp dip around 143–144 and a smaller dip near 148 interrupt the elevated level, with similar dips near 225.",
+    "score": 80
+   },
+   "35": {
+    "observation": "A sharp dip around 143–144 and a smaller dip near 148 interrupt the elevated level, with similar dips near 225.",
+    "score": 80
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 492,
+  "prompt_tokens": 4940,
+  "total_tokens": 5432,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

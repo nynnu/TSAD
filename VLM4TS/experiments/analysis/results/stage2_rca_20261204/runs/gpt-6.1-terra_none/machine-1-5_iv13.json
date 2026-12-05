@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 13,
+  "start": 21272,
+  "end": 21498,
+  "lo": 20368,
+  "step": 6,
+  "n": 339,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   9,
+   10,
+   18,
+   19,
+   20,
+   21,
+   23,
+   25,
+   27,
+   29
+  ],
+  "images": [
+   "machine-1-5_iv13_p1.png",
+   "machine-1-5_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "An exceptionally large, brief spike occurs at 153–154, followed by a smaller peak at 176–177.",
+    "score": 99
+   },
+   "1": {
+    "observation": "A sharp, isolated spike at 153–154 returns almost immediately to baseline.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A sharp peak at 154 decays rapidly through about 158, unlike the otherwise flat row.",
+    "score": 100
+   },
+   "3": {
+    "observation": "A sharp peak at 154 is followed by a distinctive decay through roughly 165.",
+    "score": 100
+   },
+   "5": {
+    "observation": "The level drops sharply at 154 and recovers gradually, although similar drops occur near 76 and 316.",
+    "score": 70
+   },
+   "6": {
+    "observation": "A prominent isolated spike at 153–154 briefly rises far above the usual level.",
+    "score": 98
+   },
+   "9": {
+    "observation": "Small peaks appear around 173–176, but much larger spikes occur near 76 and 316.",
+    "score": 20
+   },
+   "10": {
+    "observation": "Small peaks appear around 173–176, but larger spikes occur elsewhere, especially near 76 and 113.",
+    "score": 15
+   },
+   "18": {
+    "observation": "Peaks occur at 153 and 170–177, but comparable or larger spikes also occur near 105 and 284.",
+    "score": 65
+   },
+   "19": {
+    "observation": "A dominant peak at 176–177 is preceded by a smaller rise at 173–174, with a smaller similar peak near 284.",
+    "score": 90
+   },
+   "20": {
+    "observation": "Peaks occur at 153 and 171–177, but substantial spikes also occur near 105 and 284.",
+    "score": 70
+   },
+   "21": {
+    "observation": "A dominant spike at 176–177 follows a smaller peak near 174, with a smaller similar spike near 284.",
+    "score": 90
+   },
+   "23": {
+    "observation": "A large spike at 153–154 and a smaller peak at 176–177 occur, but comparable spikes appear near 127–128 and 284.",
+    "score": 70
+   },
+   "25": {
+    "observation": "A large spike at 153–154 and a smaller peak at 176–177 occur, but comparable spikes appear near 127–128 and 284.",
+    "score": 70
+   },
+   "27": {
+    "observation": "A dominant spike at 176–177 rises above smaller peaks, including one near 284.",
+    "score": 85
+   },
+   "29": {
+    "observation": "A brief spike at 185 matches identical regularly spaced spikes at 65 and 305.",
+    "score": 2
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 521,
+  "prompt_tokens": 5208,
+  "total_tokens": 5729,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 5,
+  "start": 15547,
+  "end": 15773,
+  "lo": 14643,
+  "step": 6,
+  "n": 339,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   10,
+   12,
+   15,
+   18,
+   21,
+   24,
+   25,
+   27,
+   30
+  ],
+  "images": [
+   "machine-1-8_iv5_p1.png",
+   "machine-1-8_iv5_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "After rising to a peak around 155–165, the channel drops abruptly near 167 and remains low.",
+    "score": 95
+   },
+   "1": {
+    "observation": "The channel peaks around 155–165, then falls abruptly near 167 to a sustained low level.",
+    "score": 95
+   },
+   "2": {
+    "observation": "The channel peaks around 155–165, then drops sharply around 167–170 and stays low.",
+    "score": 95
+   },
+   "3": {
+    "observation": "The channel reaches a plateau around 156–166, then falls steeply through approximately 175 and remains low.",
+    "score": 94
+   },
+   "5": {
+    "observation": "A brief peak at 166 is followed by an abrupt drop at 167 and a sustained lower, fluctuating level.",
+    "score": 93
+   },
+   "6": {
+    "observation": "A brief peak at 166 is followed by an abrupt drop at 167 and a sustained lower, fluctuating level.",
+    "score": 93
+   },
+   "8": {
+    "observation": "A single isolated spike occurs at 175, far above the small fluctuations elsewhere.",
+    "score": 98
+   },
+   "10": {
+    "observation": "Three unusually large spikes appear around 166, 180 and 185, above the smaller recurring spikes elsewhere.",
+    "score": 98
+   },
+   "12": {
+    "observation": "A solitary sharp spike occurs at 175 against an otherwise essentially flat baseline.",
+    "score": 100
+   },
+   "15": {
+    "observation": "Three exceptional spikes occur around 166, 181 and 185, much larger than fluctuations elsewhere.",
+    "score": 99
+   },
+   "18": {
+    "observation": "The channel rises into a broad peak around 155–162 and declines, but a larger peak occurs around 230–239.",
+    "score": 35
+   },
+   "21": {
+    "observation": "The channel rises into a broad peak around 155–162 and declines, but a larger peak occurs around 230–239.",
+    "score": 35
+   },
+   "24": {
+    "observation": "A broad peak around 156–163 falls gradually through the band, with a similarly prominent peak around 230–240.",
+    "score": 45
+   },
+   "25": {
+    "observation": "The channel rises to a noisy peak around 155–164 and falls near 167, but also has a substantial later peak around 230–240.",
+    "score": 40
+   },
+   "27": {
+    "observation": "The channel rises into a broad peak around 155–162 and declines, but a larger peak occurs around 230–239.",
+    "score": 35
+   },
+   "30": {
+    "observation": "The channel rises into a broad peak around 155–162 and declines, but a larger peak occurs around 230–239.",
+    "score": 35
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 523,
+  "prompt_tokens": 5208,
+  "total_tokens": 5731,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

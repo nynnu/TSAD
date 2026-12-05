@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 7,
+  "start": 4188,
+  "end": 4235,
+  "lo": 3788,
+  "step": 3,
+  "n": 283,
+  "candidates": [
+   4,
+   8,
+   13,
+   16,
+   17,
+   21,
+   22,
+   23,
+   24,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv7_p1.png",
+   "machine-1-6_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "4": {
+    "observation": "Starting around 130, the channel rises, briefly dips at 139, then climbs sharply through 150 to a sustained high plateau.",
+    "score": 95
+   },
+   "8": {
+    "observation": "After a small rise around 128, the channel spikes sharply at 141–148 before falling to a fluctuating elevated level.",
+    "score": 96
+   },
+   "13": {
+    "observation": "The channel jumps to twin peaks around 141–148, then settles into an elevated, fluctuating level.",
+    "score": 95
+   },
+   "16": {
+    "observation": "A single spike at 145 matches isolated spikes elsewhere, including 111, 227 and 279.",
+    "score": 10
+   },
+   "17": {
+    "observation": "No clear change occurs in the band; a small spike just after it near 149 resembles other isolated spikes.",
+    "score": 2
+   },
+   "21": {
+    "observation": "A brief dip around 134 is followed by a modest peak near 141, within the range of later fluctuations.",
+    "score": 20
+   },
+   "22": {
+    "observation": "The channel jumps sharply around 140–141, stays high through 148, and drops to an intermediate plateau near 150.",
+    "score": 95
+   },
+   "23": {
+    "observation": "After a gradual recovery from an earlier drop, the channel plunges abruptly around 138 and remains near a lower plateau.",
+    "score": 99
+   },
+   "24": {
+    "observation": "The channel rises sharply around 140–141, stays elevated through 148, and drops near 150; a later rise around 226 is also prominent.",
+    "score": 83
+   },
+   "31": {
+    "observation": "The channel briefly dips near 134, then rises to a peak around 141 and falls back near 150, amid broader level changes elsewhere.",
+    "score": 60
+   },
+   "34": {
+    "observation": "The channel rises around 139–141 to a short plateau through 148, then eases down; a comparable rise appears near 226.",
+    "score": 67
+   },
+   "35": {
+    "observation": "The channel rises around 139–141 to a short plateau through 148, then eases down; a comparable rise appears near 226.",
+    "score": 67
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 429,
+  "prompt_tokens": 3980,
+  "total_tokens": 4409,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

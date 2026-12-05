@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 4,
+  "start": 8801,
+  "end": 8931,
+  "lo": 8281,
+  "step": 3,
+  "n": 390,
+  "candidates": [
+   1,
+   2,
+   8,
+   9,
+   12,
+   18,
+   19,
+   20,
+   21,
+   27,
+   30,
+   31,
+   35
+  ],
+  "images": [
+   "machine-1-8_iv4_p1.png",
+   "machine-1-8_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A noisy rise begins around 177, peaks repeatedly at 185–199, and subsides by about 216; earlier fluctuations are also substantial.",
+    "score": 78
+   },
+   "2": {
+    "observation": "A broad rise begins around 177, peaks at 190–199, and falls back by about 216, exceeding the earlier hump.",
+    "score": 91
+   },
+   "8": {
+    "observation": "A sharp spike at 210 occurs within the band, but similar spikes appear at 125 and 264.",
+    "score": 35
+   },
+   "9": {
+    "observation": "A sharp spike at 210 is the largest in the row, though another prominent spike occurs at 125.",
+    "score": 55
+   },
+   "12": {
+    "observation": "A sharp spike at 210 matches the spike at 264 and is smaller than the one at 125.",
+    "score": 25
+   },
+   "18": {
+    "observation": "The channel jumps sharply around 179–181, remains elevated through 199, then drops and gradually returns toward baseline by 216.",
+    "score": 97
+   },
+   "19": {
+    "observation": "The channel jumps around 179–181, stays elevated through 199, and declines through 216; an earlier broad hump reaches a comparable level.",
+    "score": 90
+   },
+   "20": {
+    "observation": "The channel jumps sharply around 179–181, forms a high plateau through 199, then drops and decays toward baseline by 216.",
+    "score": 98
+   },
+   "21": {
+    "observation": "The channel jumps sharply around 179–181, stays high through 199, then falls and gradually settles by 216.",
+    "score": 98
+   },
+   "27": {
+    "observation": "The channel jumps sharply around 179–181, holds a high plateau through 199, then drops and decays toward baseline by 216.",
+    "score": 98
+   },
+   "30": {
+    "observation": "The channel jumps sharply around 179–181, stays high through 199, then drops and gradually settles by 216.",
+    "score": 98
+   },
+   "31": {
+    "observation": "A rise begins around 179, peaks near 196, and falls through 216, but an earlier broad hump near 30–50 reaches a similar height.",
+    "score": 76
+   },
+   "35": {
+    "observation": "A rise begins around 179, peaks near 196, and falls through 216, but an earlier broad hump near 30–50 reaches a similar height.",
+    "score": 76
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 483,
+  "prompt_tokens": 4300,
+  "total_tokens": 4783,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

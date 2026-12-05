@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 15,
+  "start": 12163,
+  "end": 12196,
+  "lo": 11763,
+  "step": 3,
+  "n": 278,
+  "candidates": [
+   0,
+   1,
+   2,
+   8,
+   9,
+   10,
+   12,
+   14,
+   16,
+   17,
+   27,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv15_p1.png",
+   "machine-1-6_iv15_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Sharp peaks at indices 136 and 141 interrupt a low period, followed by a brief elevated level.",
+    "score": 84
+   },
+   "1": {
+    "observation": "A prominent spike at index 136 is followed by a smaller peak around 141.",
+    "score": 85
+   },
+   "2": {
+    "observation": "A sharp rise at index 136 decays over several indices, with a smaller bump near 141.",
+    "score": 82
+   },
+   "8": {
+    "observation": "Two unusually large spikes occur at indices 136 and 141, with the first the larger.",
+    "score": 96
+   },
+   "9": {
+    "observation": "Two extreme spikes at indices 136 and 141 rise from a nearly flat baseline, although similar spikes occur later.",
+    "score": 96
+   },
+   "10": {
+    "observation": "Two large spikes at indices 136 and 141 rise from a nearly flat baseline, but comparable spikes also occur at 171 and 216.",
+    "score": 89
+   },
+   "12": {
+    "observation": "Two unusually large peaks at indices 136 and 141 stand above the channel's usual fluctuations.",
+    "score": 95
+   },
+   "14": {
+    "observation": "A sharp isolated spike at index 136 is followed by a return toward baseline and a dip just after the band.",
+    "score": 84
+   },
+   "16": {
+    "observation": "A single narrow nonzero spike at index 141 interrupts an otherwise flat zero baseline.",
+    "score": 98
+   },
+   "17": {
+    "observation": "A single narrow nonzero spike at index 141 interrupts an otherwise flat zero baseline.",
+    "score": 99
+   },
+   "27": {
+    "observation": "The declining trace bottoms out around index 136 and rebounds sharply through 139–144 before gradually falling.",
+    "score": 65
+   },
+   "29": {
+    "observation": "The channel rises sharply around index 136 and remains unusually elevated through 144, peaking near 143.",
+    "score": 96
+   },
+   "30": {
+    "observation": "The declining trace bottoms out around index 136 and rebounds sharply through 139–144 before gradually falling.",
+    "score": 65
+   },
+   "31": {
+    "observation": "A sharp dip around index 136 is followed by a rapid rebound and elevated values through roughly 150.",
+    "score": 71
+   },
+   "34": {
+    "observation": "A pronounced trough at index 136 is followed by a rapid rebound and elevated values through roughly 153.",
+    "score": 76
+   },
+   "35": {
+    "observation": "A pronounced trough at index 136 is followed by a rapid rebound and elevated values through roughly 153.",
+    "score": 76
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 488,
+  "prompt_tokens": 5208,
+  "total_tokens": 5696,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

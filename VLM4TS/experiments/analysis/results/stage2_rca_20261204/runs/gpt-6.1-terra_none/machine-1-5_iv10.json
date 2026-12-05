@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 10,
+  "start": 17938,
+  "end": 17959,
+  "lo": 17538,
+  "step": 3,
+  "n": 274,
+  "candidates": [
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "images": [
+   "machine-1-5_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "9": {
+    "observation": "A sharp, isolated spike at index 136 rises far above the otherwise near-flat baseline.",
+    "score": 99
+   },
+   "10": {
+    "observation": "A sharp spike at index 136 stands well above the smaller spikes elsewhere in the row.",
+    "score": 94
+   },
+   "11": {
+    "observation": "A narrow spike at index 136 greatly exceeds the channel's usual fluctuations.",
+    "score": 99
+   },
+   "12": {
+    "observation": "An isolated spike at index 136 interrupts an otherwise flat zero baseline.",
+    "score": 100
+   },
+   "23": {
+    "observation": "A sharp peak at index 136 decays over the next few indices, standing above but resembling other fluctuations in the row.",
+    "score": 75
+   },
+   "25": {
+    "observation": "A sharp peak at index 136 decays over the next few indices, standing above but resembling other fluctuations in the row.",
+    "score": 75
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 180,
+  "prompt_tokens": 2164,
+  "total_tokens": 2344,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

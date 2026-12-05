@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-5",
+  "interval": 7,
+  "start": 18823,
+  "end": 19026,
+  "lo": 18011,
+  "step": 5,
+  "n": 366,
+  "candidates": [
+   1,
+   2,
+   3,
+   6,
+   10,
+   15,
+   18,
+   20,
+   21,
+   27,
+   28,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-2-5_iv7_p1.png",
+   "machine-2-5_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A near-zero baseline jumps to a high plateau at indices 175–182 and then abruptly falls back.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A sharp pulse rises at indices 175–181 and returns to baseline by about 186.",
+    "score": 100
+   },
+   "3": {
+    "observation": "A large pulse rises at indices 175–182 and decays back toward baseline by about 195.",
+    "score": 100
+   },
+   "6": {
+    "observation": "A brief step near 170 is followed by a prominent high plateau at indices 175–182 before returning to its usual level.",
+    "score": 94
+   },
+   "10": {
+    "observation": "The signal rises to a maximum plateau at indices 175–182 and drops sharply, although a substantial peak also occurs near 126.",
+    "score": 86
+   },
+   "15": {
+    "observation": "The signal rises to a maximum plateau at indices 175–182 and drops sharply, although a substantial peak also occurs near 126.",
+    "score": 86
+   },
+   "18": {
+    "observation": "The signal jumps to a maximum plateau at indices 175–182 and then drops nearly to baseline, exceeding an earlier peak near 126.",
+    "score": 90
+   },
+   "20": {
+    "observation": "The signal jumps to a maximum plateau at indices 175–182 and then drops nearly to baseline, exceeding an earlier peak near 126.",
+    "score": 90
+   },
+   "21": {
+    "observation": "The signal jumps to a maximum plateau at indices 175–182 and then drops sharply, exceeding an earlier peak near 126.",
+    "score": 89
+   },
+   "27": {
+    "observation": "The signal jumps to a maximum plateau at indices 175–182 and then drops nearly to baseline, exceeding an earlier peak near 126.",
+    "score": 90
+   },
+   "28": {
+    "observation": "An isolated narrow spike occurs at indices 176–178, followed by a small tail through about 182.",
+    "score": 99
+   },
+   "29": {
+    "observation": "A modest step up at indices 175–180 culminates in a brief peak near 181, while a larger downward excursion occurs near 89.",
+    "score": 55
+   },
+   "30": {
+    "observation": "The signal jumps to a maximum plateau at indices 175–182 and then drops sharply, exceeding an earlier peak near 126.",
+    "score": 89
+   },
+   "31": {
+    "observation": "A sharp rise at about 175 produces a high, slightly declining plateau through 182 before an abrupt return to baseline.",
+    "score": 96
+   },
+   "34": {
+    "observation": "A sharp rise at about 175 produces a high plateau through 182 and then drops, although a broad earlier peak appears near 88.",
+    "score": 87
+   },
+   "35": {
+    "observation": "A sharp rise at about 175 produces a high plateau through 182 and then drops, although a broad earlier peak appears near 88.",
+    "score": 87
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 564,
+  "prompt_tokens": 5208,
+  "total_tokens": 5772,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

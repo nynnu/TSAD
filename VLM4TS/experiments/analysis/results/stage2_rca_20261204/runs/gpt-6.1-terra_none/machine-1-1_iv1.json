@@ -1,0 +1,109 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 1,
+  "start": 3899,
+  "end": 3946,
+  "lo": 3499,
+  "step": 3,
+  "n": 283,
+  "candidates": [
+   0,
+   15,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   25,
+   27,
+   29,
+   30,
+   31,
+   32
+  ],
+  "images": [
+   "machine-1-1_iv1_p1.png",
+   "machine-1-1_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp peak at index 140 is followed by a decline through the end of the band, exceeding earlier peaks.",
+    "score": 95
+   },
+   "15": {
+    "observation": "No clear change; fluctuations and spikes in the band resemble those elsewhere.",
+    "score": 3
+   },
+   "18": {
+    "observation": "A peak at index 140 is followed by a decline through the band, though earlier elevated fluctuations are also present.",
+    "score": 85
+   },
+   "19": {
+    "observation": "A prominent peak at index 140 is followed by a sustained decline, clearly exceeding earlier elevations.",
+    "score": 97
+   },
+   "20": {
+    "observation": "A sharp peak at index 140 is followed by a sustained decline, although a substantial spike also occurs at index 87.",
+    "score": 93
+   },
+   "21": {
+    "observation": "A sharp peak at index 140 is followed by a sustained decline, with a somewhat smaller earlier spike at index 87.",
+    "score": 94
+   },
+   "23": {
+    "observation": "A distinct narrow spike at index 140 rises above a noisy elevated background and then falls.",
+    "score": 78
+   },
+   "24": {
+    "observation": "A very sharp peak at index 140 is followed by a sustained decline, exceeding a large earlier spike at index 87.",
+    "score": 97
+   },
+   "25": {
+    "observation": "A distinct narrow spike at index 140 rises above a noisy elevated background and then falls.",
+    "score": 76
+   },
+   "27": {
+    "observation": "A sharp peak at index 140 is followed by a sustained decline, with a comparable but smaller spike near index 87.",
+    "score": 93
+   },
+   "29": {
+    "observation": "A brief spike at index 140 precedes a drop to a lower level, but a much larger spike occurs at index 87.",
+    "score": 65
+   },
+   "30": {
+    "observation": "A sharp peak at index 140 is followed by a sustained decline, with a somewhat smaller earlier spike at index 87.",
+    "score": 94
+   },
+   "31": {
+    "observation": "A sharp peak at index 140 is followed by a sustained decline, but a similarly large spike occurs at index 87.",
+    "score": 88
+   },
+   "32": {
+    "observation": "A brief stepped rise occurs around indices 140–144, but its absolute magnitude is very small and other steps occur elsewhere.",
+    "score": 25
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 454,
+  "prompt_tokens": 4620,
+  "total_tokens": 5074,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4617,
+   "cached_tokens": 0
+  }
+ }
+}

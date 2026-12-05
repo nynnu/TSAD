@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 12,
+  "start": 19385,
+  "end": 19425,
+  "lo": 18985,
+  "step": 3,
+  "n": 280,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "images": [
+   "machine-2-9_iv12_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A sharp spike occurs at index 139, but a much larger spike and several smaller ones occur earlier in the row.",
+    "score": 65
+   },
+   "9": {
+    "observation": "A cluster of spikes at indices 134–144 includes a dominant, isolated peak at 139.",
+    "score": 99
+   },
+   "11": {
+    "observation": "The channel rises into a sustained cluster of peaks around indices 134–140, although comparable individual spikes occur elsewhere.",
+    "score": 85
+   },
+   "12": {
+    "observation": "A cluster of elevated values at indices 134–140 culminates in the row's largest spike at 139.",
+    "score": 98
+   },
+   "13": {
+    "observation": "No clear change occurs in the band; the small fluctuations resemble those elsewhere after the earlier spike.",
+    "score": 3
+   },
+   "14": {
+    "observation": "No clear change occurs in the band; fluctuations around indices 133–146 resemble the preceding and following activity.",
+    "score": 4
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 196,
+  "prompt_tokens": 2164,
+  "total_tokens": 2360,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

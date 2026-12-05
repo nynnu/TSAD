@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 13,
+  "start": 19714,
+  "end": 19926,
+  "lo": 18866,
+  "step": 5,
+  "n": 382,
+  "candidates": [
+   9,
+   10,
+   14,
+   15,
+   24,
+   29,
+   31,
+   32,
+   33
+  ],
+  "images": [
+   "machine-2-9_iv13_p1.png",
+   "machine-2-9_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "9": {
+    "observation": "No clear change; the channel remains near zero throughout the band.",
+    "score": 0
+   },
+   "10": {
+    "observation": "No clear change; the regular oscillations around indices 169–211 resemble those elsewhere.",
+    "score": 1
+   },
+   "14": {
+    "observation": "No clear change; the channel remains near its low baseline throughout the band.",
+    "score": 0
+   },
+   "15": {
+    "observation": "No clear change; the regular oscillations around indices 169–211 resemble those elsewhere.",
+    "score": 1
+   },
+   "24": {
+    "observation": "Several brief spikes cluster around indices 173–193, although similar isolated spikes occur elsewhere.",
+    "score": 65
+   },
+   "29": {
+    "observation": "No clear change; the channel remains at zero during the band, with isolated spikes elsewhere.",
+    "score": 0
+   },
+   "31": {
+    "observation": "The channel rises before the band, stays unusually elevated around indices 170–204, then drops sharply near 205; a smaller rise occurs later.",
+    "score": 95
+   },
+   "32": {
+    "observation": "A unique, sharp spike appears at index 172 against an otherwise flat baseline.",
+    "score": 99
+   },
+   "33": {
+    "observation": "A prominent sharp spike occurs at index 172, followed by a quick return toward the usual fluctuating baseline.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 260,
+  "prompt_tokens": 3072,
+  "total_tokens": 3332,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

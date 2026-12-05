@@ -1,0 +1,196 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 10,
+  "start": 22230,
+  "end": 22319,
+  "lo": 21830,
+  "step": 3,
+  "n": 297,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-2-7_iv10_p1.png",
+   "machine-2-7_iv10_p2.png",
+   "machine-2-7_iv10_p3.png",
+   "machine-2-7_iv10_p4.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A small spike occurs near index 154 against a low level, but much larger spikes occur around 213 and 258–263.",
+    "score": 15
+   },
+   "1": {
+    "observation": "Small bumps occur around indices 142–148, but comparable or larger spikes occur elsewhere.",
+    "score": 8
+   },
+   "2": {
+    "observation": "The series remains low with small bumps around indices 142–148, similar to fluctuations elsewhere.",
+    "score": 5
+   },
+   "3": {
+    "observation": "The series continues declining through the band with a small bump near index 148.",
+    "score": 6
+   },
+   "5": {
+    "observation": "The level drops around index 142 and again near 162, but similar step changes occur elsewhere.",
+    "score": 15
+   },
+   "6": {
+    "observation": "The series remains elevated through the band after rising around indices 120–125, with no distinct band-specific change.",
+    "score": 8
+   },
+   "8": {
+    "observation": "A dominant isolated spike occurs at indices 153–154, far exceeding the small spikes elsewhere.",
+    "score": 99
+   },
+   "9": {
+    "observation": "A sharp isolated spike occurs at index 139, while the rest of the series is nearly flat.",
+    "score": 90
+   },
+   "10": {
+    "observation": "A small spike near index 153 interrupts a low plateau, but larger spikes and a level increase occur later.",
+    "score": 12
+   },
+   "11": {
+    "observation": "A sharp spike at indices 153–154 reaches the row maximum, although a similarly large spike occurs near 218.",
+    "score": 65
+   },
+   "12": {
+    "observation": "A dominant isolated spike at indices 153–154 is substantially larger than the recurring small spikes elsewhere.",
+    "score": 99
+   },
+   "13": {
+    "observation": "A sharp isolated spike at indices 153–154 greatly exceeds the surrounding fluctuations and other peaks.",
+    "score": 98
+   },
+   "14": {
+    "observation": "A dominant two-index spike at 153–154 is much larger than the other isolated spikes.",
+    "score": 99
+   },
+   "15": {
+    "observation": "A small spike near index 153 interrupts a low plateau, but larger spikes and a level increase occur later.",
+    "score": 12
+   },
+   "18": {
+    "observation": "The series falls to a low level around index 133 with brief bumps near 138–142, then stays low after the band.",
+    "score": 25
+   },
+   "19": {
+    "observation": "Two sharp peaks occur around indices 138–142, but similarly large peaks occur near 88–89 and 230–243.",
+    "score": 45
+   },
+   "20": {
+    "observation": "The series falls to a low level around index 133 with brief peaks near 138–142, then stays low after the band.",
+    "score": 25
+   },
+   "21": {
+    "observation": "The series falls around index 133 with brief peaks near 138–142, then declines to a low level after the band.",
+    "score": 25
+   },
+   "22": {
+    "observation": "The series continues falling through the band with brief bumps near indices 151–156, reaching a low level near 162.",
+    "score": 18
+   },
+   "23": {
+    "observation": "A small bump near indices 144–151 occurs on a plateau established before the band, with larger level changes elsewhere.",
+    "score": 5
+   },
+   "24": {
+    "observation": "The series continues falling through the band with brief bumps near indices 151–156, reaching a low level near 162.",
+    "score": 18
+   },
+   "25": {
+    "observation": "A small bump near indices 144–151 occurs on a plateau established before the band, with larger level changes elsewhere.",
+    "score": 5
+   },
+   "27": {
+    "observation": "The series falls to a low level around index 133 with brief peaks near 138–142, then stays low after the band.",
+    "score": 25
+   },
+   "28": {
+    "observation": "No clear change; the series is flat throughout.",
+    "score": 0
+   },
+   "29": {
+    "observation": "No clear change; the series is flat throughout.",
+    "score": 0
+   },
+   "30": {
+    "observation": "The series falls around index 133 with brief peaks near 138–142, then declines to a low level after the band.",
+    "score": 25
+   },
+   "31": {
+    "observation": "The series steps down around indices 150–160, continuing a decline that began before the band.",
+    "score": 15
+   },
+   "32": {
+    "observation": "Two tall discrete peaks occur around indices 139–141, but a similar cluster occurs around 236–243.",
+    "score": 35
+   },
+   "33": {
+    "observation": "No clear change; discrete fluctuations within the band also appear elsewhere.",
+    "score": 2
+   },
+   "34": {
+    "observation": "The series continues declining through the band with a small bump near index 144.",
+    "score": 8
+   },
+   "35": {
+    "observation": "The series continues declining through the band with a small bump near index 144.",
+    "score": 8
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 944,
+  "prompt_tokens": 9852,
+  "total_tokens": 10796,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 9849,
+   "cached_tokens": 0
+  }
+ }
+}

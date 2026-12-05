@@ -1,0 +1,94 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 6,
+  "start": 15538,
+  "end": 15632,
+  "lo": 15138,
+  "step": 3,
+  "n": 298,
+  "candidates": [
+   1,
+   4,
+   8,
+   9,
+   10,
+   13,
+   17,
+   19,
+   32,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-2_iv6_p1.png",
+   "machine-1-2_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "The baseline rises sharply around 137 and remains elevated and spiky through about 173, with its largest peak at 158.",
+    "score": 98
+   },
+   "4": {
+    "observation": "The channel steps down to a new lower plateau around 149, although other step changes occur elsewhere.",
+    "score": 65
+   },
+   "8": {
+    "observation": "Spikes appear around 139 and 152–153, but comparable spikes also occur around 54 and 252.",
+    "score": 55
+   },
+   "9": {
+    "observation": "A sharp spike occurs at 153, similar to a spike at 49 and smaller than the later burst around 262–277.",
+    "score": 35
+   },
+   "10": {
+    "observation": "A spike at 153 and a short tail are followed by another spike at 172, with comparable or larger activity later around 262–277.",
+    "score": 40
+   },
+   "13": {
+    "observation": "A sustained, irregular elevated plateau develops around 126–156, with repeated peaks throughout most of the band.",
+    "score": 99
+   },
+   "17": {
+    "observation": "Two isolated large spikes occur at 134 and 149, whereas only one similarly large spike appears outside the band at 92.",
+    "score": 85
+   },
+   "19": {
+    "observation": "The channel rises modestly around 133–155, with a larger bump at 153–155, though isolated later spikes are substantially larger.",
+    "score": 75
+   },
+   "32": {
+    "observation": "Pulses become densely clustered around 134–154, including a double-height peak at 152, though frequent pulses also occur elsewhere.",
+    "score": 70
+   },
+   "34": {
+    "observation": "Two isolated pulses occur at 140 and 153, matching pulses scattered elsewhere in the row.",
+    "score": 20
+   },
+   "35": {
+    "observation": "Three isolated pulses occur at 140, 143 and 153, matching pulses scattered elsewhere in the row.",
+    "score": 30
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 383,
+  "prompt_tokens": 3712,
+  "total_tokens": 4095,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3709,
+   "cached_tokens": 0
+  }
+ }
+}

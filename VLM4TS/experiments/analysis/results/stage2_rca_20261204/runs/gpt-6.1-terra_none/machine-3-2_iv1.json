@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-2",
+  "interval": 1,
+  "start": 3682,
+  "end": 3734,
+  "lo": 3282,
+  "step": 3,
+  "n": 284,
+  "candidates": [
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   16,
+   18,
+   22,
+   31
+  ],
+  "images": [
+   "machine-3-2_iv1_p1.png",
+   "machine-3-2_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "The regular pulse becomes a prolonged high plateau around 132–137, followed by a deep trough through about 150.",
+    "score": 94
+   },
+   "6": {
+    "observation": "A sustained high plateau around 132–137 is followed by a sharp drop and low, uneven values through about 150.",
+    "score": 96
+   },
+   "8": {
+    "observation": "Several small spikes cluster around 140–150, though much larger isolated spikes occur around 72 and 93.",
+    "score": 58
+   },
+   "9": {
+    "observation": "Several sharp spikes cluster around 138–147, with comparable isolated spikes elsewhere.",
+    "score": 72
+   },
+   "10": {
+    "observation": "Several sharp spikes cluster around 138–147, with comparable isolated spikes elsewhere.",
+    "score": 72
+   },
+   "11": {
+    "observation": "A distinctive cluster of large spikes occurs around 140–152, including the channel's highest peak near 142.",
+    "score": 96
+   },
+   "12": {
+    "observation": "Several small spikes cluster around 140–150, though much larger isolated spikes occur around 72 and 93.",
+    "score": 55
+   },
+   "14": {
+    "observation": "A prominent cluster of large peaks appears around 139–152, with its highest peaks near 140 and 142.",
+    "score": 99
+   },
+   "16": {
+    "observation": "Two sharp peaks around 138 and 143 form a cluster, although similar isolated peaks occur elsewhere.",
+    "score": 73
+   },
+   "18": {
+    "observation": "The series drops near zero around 132–136 and briefly spikes near 138, within a broader low period extending well beyond the band.",
+    "score": 45
+   },
+   "22": {
+    "observation": "A burst peaks around 138 and is followed by smaller oscillations through 150, but comparable bursts occur later.",
+    "score": 67
+   },
+   "31": {
+    "observation": "Regular isolated pulses turn into a dense cluster of repeated pulses around 132–152, with another cluster near 272–278.",
+    "score": 88
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 390,
+  "prompt_tokens": 3980,
+  "total_tokens": 4370,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 4,
+  "start": 15981,
+  "end": 16079,
+  "lo": 15581,
+  "step": 3,
+  "n": 300,
+  "candidates": [
+   5,
+   6,
+   16,
+   22,
+   23,
+   24,
+   25,
+   29,
+   31
+  ],
+  "images": [
+   "machine-3-5_iv4_p1.png",
+   "machine-3-5_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "A sharp drop at 145 reaches near zero and persists through the band, followed by a gradual recovery to about 190.",
+    "score": 100
+   },
+   "6": {
+    "observation": "The flat high level collapses at 145 and remains near zero through the band, then recovers in steps to about 201.",
+    "score": 100
+   },
+   "16": {
+    "observation": "No clear change occurs in the band; the prominent spikes appear later around 194–222.",
+    "score": 0
+   },
+   "22": {
+    "observation": "Sharp spikes occur at 145 and 158, but similarly large spikes also occur at 235 and 242.",
+    "score": 55
+   },
+   "23": {
+    "observation": "A brief peak at 144 is followed by a sharp drop at 145 and a gradual recovery extending beyond the band.",
+    "score": 90
+   },
+   "24": {
+    "observation": "Several isolated spikes cluster at 146–158, although comparable spikes also appear elsewhere.",
+    "score": 45
+   },
+   "25": {
+    "observation": "A sharp drop at 145 is followed by a sustained depressed level and gradual recovery beyond the band.",
+    "score": 95
+   },
+   "29": {
+    "observation": "Spikes become larger and more clustered around 145–156, but similar spikes occur elsewhere, including at 235.",
+    "score": 35
+   },
+   "31": {
+    "observation": "A single spike appears at 154, with identical isolated spikes later at 208, 235, and 242.",
+    "score": 20
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 295,
+  "prompt_tokens": 3072,
+  "total_tokens": 3367,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

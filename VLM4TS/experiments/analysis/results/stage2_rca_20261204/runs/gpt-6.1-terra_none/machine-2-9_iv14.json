@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 14,
+  "start": 20544,
+  "end": 20616,
+  "lo": 20144,
+  "step": 3,
+  "n": 291,
+  "candidates": [
+   6,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   24,
+   31
+  ],
+  "images": [
+   "machine-2-9_iv14_p1.png",
+   "machine-2-9_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "A brief spike occurs at index 136, but similar or larger spikes appear at several other indices.",
+    "score": 20
+   },
+   "8": {
+    "observation": "A dominant sharp spike at indices 145–147 is followed by smaller fluctuations extending beyond the band.",
+    "score": 99
+   },
+   "9": {
+    "observation": "There is little change in the band, with much larger spikes occurring later around indices 203–233.",
+    "score": 5
+   },
+   "11": {
+    "observation": "Activity rises around indices 144–157 and continues afterward, with much larger fluctuations later.",
+    "score": 55
+   },
+   "12": {
+    "observation": "A distinct spike at indices 145–146 starts a period of elevated activity, although much larger spikes occur later.",
+    "score": 80
+   },
+   "13": {
+    "observation": "A sharp, row-dominating spike at indices 145–146 is followed by smaller fluctuations.",
+    "score": 98
+   },
+   "14": {
+    "observation": "A sharp spike at index 145 leads into sustained elevated, irregular activity through and beyond the band.",
+    "score": 97
+   },
+   "24": {
+    "observation": "A single pulse at index 149 matches similar pulses around indices 70, 76 and 272–273.",
+    "score": 20
+   },
+   "31": {
+    "observation": "No clear change occurs in the band; the series remains near its low level.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 273,
+  "prompt_tokens": 3072,
+  "total_tokens": 3345,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

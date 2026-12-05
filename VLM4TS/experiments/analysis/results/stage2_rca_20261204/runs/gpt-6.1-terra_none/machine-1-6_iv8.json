@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 8,
+  "start": 4709,
+  "end": 4816,
+  "lo": 4281,
+  "step": 3,
+  "n": 321,
+  "candidates": [
+   0,
+   4,
+   5,
+   8,
+   9,
+   10,
+   15,
+   16,
+   22,
+   24,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv8_p1.png",
+   "machine-1-6_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A brief spike near 155 and a dip around 166 occur amid broader fluctuations, with larger spikes elsewhere.",
+    "score": 20
+   },
+   "4": {
+    "observation": "Sharp drops at 146 and 159 and a smaller drop near 173 each recover, although a similar large drop occurs at 95.",
+    "score": 85
+   },
+   "5": {
+    "observation": "The value drops in stages from about 142 to 175, then recovers slowly through roughly 245, a much longer excursion than earlier dips.",
+    "score": 98
+   },
+   "8": {
+    "observation": "A spike at 155 and elevated values around 158–165 stand out, but much larger spikes occur at 230 and 295.",
+    "score": 55
+   },
+   "9": {
+    "observation": "A very large narrow spike occurs at 155, although similar spikes appear at 230 and 295.",
+    "score": 75
+   },
+   "10": {
+    "observation": "Large narrow spikes occur at 155 and 173, with a smaller one at 148; comparable spikes also occur later.",
+    "score": 85
+   },
+   "15": {
+    "observation": "Several peaks appear around 146, 159 and 173, with the last the row's largest, although smaller peaks occur elsewhere.",
+    "score": 70
+   },
+   "16": {
+    "observation": "An isolated, exceptionally large spike appears at 172, preceded by a smaller spike near 158.",
+    "score": 98
+   },
+   "22": {
+    "observation": "A sharp step up around 158 forms an unusually high plateau through 165 before dropping back near 166.",
+    "score": 98
+   },
+   "24": {
+    "observation": "A sharp rise around 158 creates a high plateau through 165 before returning to its prior level, exceeding the earlier rise near 63–76.",
+    "score": 94
+   },
+   "30": {
+    "observation": "A modest rise around 158–165 is followed by a drop, but comparable variations occur elsewhere.",
+    "score": 40
+   },
+   "31": {
+    "observation": "A sharp rise around 158–165 reaches the row's high range before dropping back near 166, though elevated values also occur earlier.",
+    "score": 72
+   },
+   "32": {
+    "observation": "A narrow spike occurs at 142, but it is much smaller than the similar spike at 122.",
+    "score": 45
+   },
+   "33": {
+    "observation": "A narrow spike at 142–143 stands out from the baseline but resembles a slightly larger spike at 122.",
+    "score": 65
+   },
+   "34": {
+    "observation": "A sharp spike at 158 is followed by an elevated shoulder through 165 and a drop near 166, against a varying background.",
+    "score": 76
+   },
+   "35": {
+    "observation": "A sharp spike at 158 is followed by an elevated shoulder through 165 and a drop near 166, against a varying background.",
+    "score": 76
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 554,
+  "prompt_tokens": 5208,
+  "total_tokens": 5762,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

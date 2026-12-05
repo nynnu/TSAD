@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 1,
+  "start": 376,
+  "end": 420,
+  "lo": 0,
+  "step": 3,
+  "n": 274,
+  "candidates": [
+   1,
+   5,
+   8,
+   11,
+   12,
+   14,
+   15
+  ],
+  "images": [
+   "machine-1-4_iv1_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "No clear change: fluctuations around indices 125–139 resemble those before and after the band.",
+    "score": 5
+   },
+   "5": {
+    "observation": "The level rises around indices 125–135, with a sharp peak at 135, before falling back; smaller elevated periods occur elsewhere.",
+    "score": 65
+   },
+   "8": {
+    "observation": "A distinct cluster of sharp spikes appears at indices 128–138, with the largest at 130 and 134, against an otherwise near-zero baseline.",
+    "score": 95
+   },
+   "11": {
+    "observation": "Large repeated spikes occur at indices 128–138, peaking at 134, far above the small fluctuations elsewhere.",
+    "score": 99
+   },
+   "12": {
+    "observation": "A cluster of spikes at indices 128–138, especially 130 and 134, stands out from the otherwise sparse, small pulses.",
+    "score": 94
+   },
+   "14": {
+    "observation": "Exceptionally large spikes appear at indices 128–138, peaking at 134, while the rest of the series remains near baseline.",
+    "score": 100
+   },
+   "15": {
+    "observation": "The regular small pulses become a cluster of much larger spikes at indices 128–138, especially 130 and 134.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 257,
+  "prompt_tokens": 2484,
+  "total_tokens": 2741,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

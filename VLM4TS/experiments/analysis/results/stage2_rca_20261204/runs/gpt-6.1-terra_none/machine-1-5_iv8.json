@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 8,
+  "start": 15056,
+  "end": 15082,
+  "lo": 14656,
+  "step": 3,
+  "n": 276,
+  "candidates": [
+   1,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "images": [
+   "machine-1-5_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A small spike occurs near index 136, but similar or larger fluctuations occur elsewhere.",
+    "score": 10
+   },
+   "5": {
+    "observation": "The gradual rise ends in a sharp drop at index 137, followed by a gradual recovery.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A sharp spike occurs at index 137, similar to another large spike at index 29.",
+    "score": 65
+   },
+   "10": {
+    "observation": "A sharp spike occurs at index 137, comparable to a spike at index 29.",
+    "score": 60
+   },
+   "11": {
+    "observation": "A prominent isolated spike occurs at index 137, much larger than the usual fluctuations.",
+    "score": 95
+   },
+   "12": {
+    "observation": "A sharp spike occurs at index 137, about twice the size of the other notable spike at index 246.",
+    "score": 90
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 178,
+  "prompt_tokens": 2164,
+  "total_tokens": 2342,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

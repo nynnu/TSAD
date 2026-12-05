@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 15,
+  "start": 22250,
+  "end": 22281,
+  "lo": 21850,
+  "step": 3,
+  "n": 277,
+  "candidates": [
+   0,
+   5,
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "images": [
+   "machine-1-5_iv15_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A small bump near index 139 is comparable to ordinary fluctuations and much smaller than the spike at 75.",
+    "score": 5
+   },
+   "5": {
+    "observation": "The value drops abruptly around index 139 and remains at a much lower level, followed by a gradual recovery.",
+    "score": 98
+   },
+   "9": {
+    "observation": "A sharp, isolated spike at index 139 greatly exceeds the smaller spikes elsewhere.",
+    "score": 98
+   },
+   "10": {
+    "observation": "A sharp spike at index 139 exceeds the other spikes, including a smaller one near 131.",
+    "score": 90
+   },
+   "11": {
+    "observation": "A prominent isolated spike at index 139 stands well above the fluctuations elsewhere.",
+    "score": 98
+   },
+   "12": {
+    "observation": "An exceptionally large isolated spike at index 139 dwarfs the small spikes near 81 and 241.",
+    "score": 100
+   },
+   "23": {
+    "observation": "A brief spike at index 139 stands above typical fluctuations but is much smaller than the spike at 75.",
+    "score": 55
+   },
+   "25": {
+    "observation": "A brief spike at index 139 stands above typical fluctuations but is much smaller than the spike at 75.",
+    "score": 55
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 243,
+  "prompt_tokens": 2752,
+  "total_tokens": 2995,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

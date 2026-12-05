@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 5,
+  "start": 13275,
+  "end": 13398,
+  "lo": 12783,
+  "step": 3,
+  "n": 369,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   11,
+   14,
+   15,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   27,
+   29,
+   30
+  ],
+  "images": [
+   "machine-1-4_iv5_p1.png",
+   "machine-1-4_iv5_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A broad elevated level culminates in a sharp, unique peak at indices 192–196, followed by an abrupt drop.",
+    "score": 99
+   },
+   "1": {
+    "observation": "A distinct narrow cluster of spikes appears at indices 192–196 above the otherwise noisy baseline.",
+    "score": 96
+   },
+   "2": {
+    "observation": "A sharp peak at indices 192–196 rises above the preceding elevated level and quickly decays.",
+    "score": 96
+   },
+   "3": {
+    "observation": "A smooth peak around indices 194–196 is followed by a prolonged decay beyond the band.",
+    "score": 90
+   },
+   "11": {
+    "observation": "A brief spike at index 166 also has a comparable counterpart near 265 and larger activity near 361–368.",
+    "score": 30
+   },
+   "14": {
+    "observation": "A large isolated spike at index 166 is repeated near 265 and exceeded by the late rise at 361–368.",
+    "score": 30
+   },
+   "15": {
+    "observation": "A brief spike at index 166 has a similar counterpart near 265 and larger late activity.",
+    "score": 25
+   },
+   "18": {
+    "observation": "An elevated plateau develops into a pronounced peak at indices 192–196, then drops abruptly.",
+    "score": 91
+   },
+   "19": {
+    "observation": "A prominent peak at indices 192–196 rises sharply above the elevated background and drops abruptly.",
+    "score": 97
+   },
+   "20": {
+    "observation": "A broad rise culminates in a sharp peak at indices 192–196, followed by an abrupt drop.",
+    "score": 89
+   },
+   "21": {
+    "observation": "A broad rise culminates in a distinct sharp peak at indices 192–196, followed by an abrupt drop.",
+    "score": 91
+   },
+   "22": {
+    "observation": "An elevated plateau has a distinct peak at indices 192–196 before dropping back toward the plateau.",
+    "score": 84
+   },
+   "24": {
+    "observation": "A broad elevated region has a distinct peak at indices 192–196 followed by an abrupt drop.",
+    "score": 86
+   },
+   "27": {
+    "observation": "A broad rise culminates in a sharp peak at indices 192–196, followed by an abrupt drop.",
+    "score": 89
+   },
+   "29": {
+    "observation": "Small brief rises near indices 166 and 182 also occur outside the band, with no sustained change.",
+    "score": 5
+   },
+   "30": {
+    "observation": "A broad rise culminates in a distinct peak at indices 192–196, followed by an abrupt drop.",
+    "score": 87
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 494,
+  "prompt_tokens": 5208,
+  "total_tokens": 5702,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

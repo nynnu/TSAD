@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 12,
+  "start": 17931,
+  "end": 18202,
+  "lo": 16847,
+  "step": 7,
+  "n": 349,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   11,
+   12,
+   14,
+   15,
+   16,
+   23,
+   28,
+   29
+  ],
+  "images": [
+   "machine-1-7_iv12_p1.png",
+   "machine-1-7_iv12_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp, isolated positive spike rises at indices 181–184 and quickly returns to baseline.",
+    "score": 99
+   },
+   "1": {
+    "observation": "An exceptionally large, narrow spike occurs at indices 182–185 against an otherwise nearly flat baseline.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A large spike peaks at index 184 and decays rapidly through index 187.",
+    "score": 100
+   },
+   "3": {
+    "observation": "A large spike peaks at index 184 and gradually decays through roughly index 193.",
+    "score": 100
+   },
+   "4": {
+    "observation": "A small but persistent downward step occurs around index 184, with no comparable step elsewhere.",
+    "score": 80
+   },
+   "5": {
+    "observation": "The channel abruptly drops from its maximum to near zero around indices 184–186, then recovers slowly over more than 100 indices.",
+    "score": 99
+   },
+   "6": {
+    "observation": "A sharp peak around indices 183–184 is followed by a drop to a sustained low level and gradual recovery.",
+    "score": 95
+   },
+   "8": {
+    "observation": "A high plateau occurs at indices 181–185, although a smaller spike also appears around index 270.",
+    "score": 92
+   },
+   "11": {
+    "observation": "A broad spike occurs at indices 181–186, with a comparable but smaller spike around index 270.",
+    "score": 85
+   },
+   "12": {
+    "observation": "A flat-topped spike occurs at indices 181–185, with a smaller isolated spike around index 270.",
+    "score": 92
+   },
+   "14": {
+    "observation": "A broad spike occurs at indices 181–185, with a similar but smaller spike around index 270.",
+    "score": 85
+   },
+   "15": {
+    "observation": "A multi-peaked burst occurs at indices 181–185, but a similarly high spike also occurs around index 270.",
+    "score": 80
+   },
+   "16": {
+    "observation": "A single isolated positive spike occurs at index 184 on an otherwise flat baseline.",
+    "score": 99
+   },
+   "23": {
+    "observation": "A sharp dip bottoms out at index 184, then partially recovers to a lower level before rising again later.",
+    "score": 93
+   },
+   "28": {
+    "observation": "A single isolated positive spike occurs at index 184 on an otherwise flat baseline.",
+    "score": 100
+   },
+   "29": {
+    "observation": "An isolated narrow spike at index 184 greatly exceeds the channel's other fluctuations.",
+    "score": 98
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 483,
+  "prompt_tokens": 5208,
+  "total_tokens": 5691,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

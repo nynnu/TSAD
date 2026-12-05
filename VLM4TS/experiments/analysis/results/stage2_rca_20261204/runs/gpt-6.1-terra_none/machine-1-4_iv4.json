@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 4,
+  "start": 11915,
+  "end": 11972,
+  "lo": 11515,
+  "step": 3,
+  "n": 286,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   11,
+   12,
+   14,
+   15,
+   19,
+   25,
+   33
+  ],
+  "images": [
+   "machine-1-4_iv4_p1.png",
+   "machine-1-4_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The elevated level drops sharply around indices 144–146 and remains lower afterward.",
+    "score": 96
+   },
+   "1": {
+    "observation": "After fluctuating at an elevated level, the channel drops sharply around indices 143–147 and stays low.",
+    "score": 94
+   },
+   "2": {
+    "observation": "The channel falls steeply around indices 143–150 from an elevated level and remains lower afterward.",
+    "score": 96
+   },
+   "3": {
+    "observation": "The channel turns downward around index 143 and falls steadily through roughly 160, followed by further decline.",
+    "score": 87
+   },
+   "8": {
+    "observation": "Two narrow spikes occur at indices 138 and 142, but similarly large spikes also occur at 0 and 193.",
+    "score": 58
+   },
+   "11": {
+    "observation": "Two prominent narrow spikes occur at indices 138 and 142, with comparable spikes at 0 and 193.",
+    "score": 70
+   },
+   "12": {
+    "observation": "Two large pulses occur at indices 138 and 142, matching isolated pulses at 0 and 193.",
+    "score": 58
+   },
+   "14": {
+    "observation": "Two exceptionally tall spikes occur at indices 138 and 142, although similarly tall spikes appear at 0 and 193.",
+    "score": 75
+   },
+   "15": {
+    "observation": "Two tall spikes occur at indices 138 and 142 above the regular pulses, but similar spikes appear at 0 and 193.",
+    "score": 65
+   },
+   "19": {
+    "observation": "A brief peak near index 137 is followed by a sharp drop around 144–146 and a persistently lower level.",
+    "score": 97
+   },
+   "25": {
+    "observation": "Several spikes occur around indices 133–138 before the channel settles lower, but larger spikes occur earlier.",
+    "score": 39
+   },
+   "33": {
+    "observation": "A single unusually high spike appears near index 144 while the surrounding oscillations otherwise continue.",
+    "score": 70
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 384,
+  "prompt_tokens": 3980,
+  "total_tokens": 4364,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 2,
+  "start": 13135,
+  "end": 13293,
+  "lo": 12503,
+  "step": 4,
+  "n": 356,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   12,
+   16,
+   17,
+   19,
+   21,
+   22,
+   27,
+   29,
+   32
+  ],
+  "images": [
+   "machine-3-5_iv2_p1.png",
+   "machine-3-5_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Several sharp peaks occur around indices 160, 174 and 187–192, but comparable peaks appear elsewhere.",
+    "score": 40
+   },
+   "1": {
+    "observation": "The elevated, fluctuating level continues through the band, with peaks around 158–190 and a decline near 195.",
+    "score": 20
+   },
+   "2": {
+    "observation": "The elevated level continues through the band, peaking around 189–191 before falling near 195.",
+    "score": 25
+   },
+   "3": {
+    "observation": "The elevated plateau continues through the band, with a broad peak around 189–193 followed by a decline.",
+    "score": 25
+   },
+   "12": {
+    "observation": "The near-maximum plateau continues through the band and drops after about index 197.",
+    "score": 10
+   },
+   "16": {
+    "observation": "A sharp isolated spike at index 189 is much larger than the other spikes in the row.",
+    "score": 95
+   },
+   "17": {
+    "observation": "A sharp isolated spike at index 189 is much larger than the other spikes in the row.",
+    "score": 95
+   },
+   "19": {
+    "observation": "The band contains repeated spikes, including one at 161, but similar or larger spikes occur before it.",
+    "score": 20
+   },
+   "21": {
+    "observation": "The band contains repeated spikes, including one at 161, but similar or larger spikes occur before it.",
+    "score": 20
+   },
+   "22": {
+    "observation": "A prominent spike at indices 192–193 rises above the regular small oscillations and earlier spikes.",
+    "score": 90
+   },
+   "27": {
+    "observation": "Repeated spikes continue through the band, including a peak at 161, but similar activity occurs before it.",
+    "score": 20
+   },
+   "29": {
+    "observation": "The recurring pulses largely disappear from about indices 158–192, then resume near the end of the band.",
+    "score": 85
+   },
+   "32": {
+    "observation": "Two isolated spikes at indices 166 and 172 occur only within the band against an otherwise flat baseline.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 400,
+  "prompt_tokens": 4300,
+  "total_tokens": 4700,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

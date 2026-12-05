@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 10,
+  "start": 5691,
+  "end": 5721,
+  "lo": 5291,
+  "step": 3,
+  "n": 277,
+  "candidates": [
+   0,
+   8,
+   9,
+   10,
+   11,
+   12,
+   29
+  ],
+  "images": [
+   "machine-1-6_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A small spike occurs near index 139, but larger spikes appear near indices 194 and 255.",
+    "score": 20
+   },
+   "8": {
+    "observation": "The signal dips near indices 130–133 and then spikes sharply at 139, with a similarly large spike at 194.",
+    "score": 78
+   },
+   "9": {
+    "observation": "A very sharp spike at index 139 rises from a near-zero baseline, with a comparable spike at 194.",
+    "score": 96
+   },
+   "10": {
+    "observation": "A sharp spike at index 139 rises from a near-zero baseline, though spikes also occur at 194–197.",
+    "score": 91
+   },
+   "11": {
+    "observation": "A brief spike at index 139 stands out, but similar or larger spikes occur at 194 and 255–256.",
+    "score": 48
+   },
+   "12": {
+    "observation": "The signal dips near indices 130–133 and spikes sharply at 139, with a similarly large spike at 194.",
+    "score": 76
+   },
+   "29": {
+    "observation": "The signal rises abruptly around index 133, stays elevated through 142 with a peak at 140, and then drops back.",
+    "score": 88
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 244,
+  "prompt_tokens": 2484,
+  "total_tokens": 2728,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

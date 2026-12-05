@@ -1,0 +1,53 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 12,
+  "start": 15116,
+  "end": 15144,
+  "lo": 14716,
+  "step": 3,
+  "n": 276,
+  "candidates": [
+   9,
+   10,
+   17
+  ],
+  "images": [
+   "machine-2-2_iv12_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "9": {
+    "observation": "A sharp spike occurs at index 134 with a smaller bump near 142, but a comparable spike also occurs at 114.",
+    "score": 55
+   },
+   "10": {
+    "observation": "A sharp spike occurs at index 134 with a smaller bump near 142, but comparable or larger spikes also occur at 41 and 114.",
+    "score": 45
+   },
+   "17": {
+    "observation": "Two isolated spikes occur at indices 136 and 141 within the band, while the rest of the series is flat.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 118,
+  "prompt_tokens": 1256,
+  "total_tokens": 1374,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1253,
+   "cached_tokens": 0
+  }
+ }
+}

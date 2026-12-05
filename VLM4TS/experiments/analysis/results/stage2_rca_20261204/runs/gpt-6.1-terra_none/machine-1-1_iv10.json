@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 10,
+  "start": 18048,
+  "end": 18138,
+  "lo": 17648,
+  "step": 3,
+  "n": 297,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   22
+  ],
+  "images": [
+   "machine-1-1_iv10_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Around index 140, the channel abruptly rises from a low level to a sustained plateau that lasts until about 225.",
+    "score": 95
+   },
+   "8": {
+    "observation": "A uniquely large, narrow spike occurs at 140–141, followed by smaller spikes through the band.",
+    "score": 98
+   },
+   "9": {
+    "observation": "Spikes emerge around 150 and 159–161, but similar or larger spikes recur later, especially at 217.",
+    "score": 75
+   },
+   "11": {
+    "observation": "A burst of large spikes begins around 140 and intensifies at 150–162, with comparable activity later around 202–217.",
+    "score": 78
+   },
+   "12": {
+    "observation": "Large spikes occur at 141, 150–151, and 161–162, although another comparable burst appears around 202–217.",
+    "score": 88
+   },
+   "13": {
+    "observation": "A dominant narrow spike occurs at 140–141, followed by smaller fluctuations during the band.",
+    "score": 98
+   },
+   "14": {
+    "observation": "A large spike at 140–141 and several smaller spikes at 150–159 stand out, though similar spikes also occur later.",
+    "score": 85
+   },
+   "22": {
+    "observation": "The channel declines steeply across the band from around 133 to 163, remains low until roughly 200, and then recovers.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 284,
+  "prompt_tokens": 2752,
+  "total_tokens": 3036,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

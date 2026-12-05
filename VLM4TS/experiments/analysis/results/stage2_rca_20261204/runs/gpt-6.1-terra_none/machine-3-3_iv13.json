@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 13,
+  "start": 12172,
+  "end": 12201,
+  "lo": 11772,
+  "step": 3,
+  "n": 277,
+  "candidates": [
+   10,
+   12,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25,
+   27,
+   30,
+   31,
+   34,
+   35,
+   36,
+   37
+  ],
+  "images": [
+   "machine-3-3_iv13_p1.png",
+   "machine-3-3_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "10": {
+    "observation": "No clear change occurs in the band; the dominant isolated spike is later at index 162.",
+    "score": 0
+   },
+   "12": {
+    "observation": "No clear change occurs in the band beyond ordinary fluctuations; a large spike appears later at index 162.",
+    "score": 1
+   },
+   "19": {
+    "observation": "A sharp, isolated peak at indices 137–140 interrupts the declining baseline.",
+    "score": 97
+   },
+   "20": {
+    "observation": "A narrow peak at indices 137–140 interrupts the declining baseline, although its height remains below earlier levels.",
+    "score": 85
+   },
+   "21": {
+    "observation": "A sharp peak at indices 137–140 interrupts the declining baseline, although earlier values are similarly high.",
+    "score": 88
+   },
+   "22": {
+    "observation": "A pronounced isolated spike at indices 137–140 rises above the declining baseline and reaches the row's maximum.",
+    "score": 99
+   },
+   "24": {
+    "observation": "A pronounced isolated spike at indices 137–140 interrupts the declining baseline and approaches the row's maximum.",
+    "score": 98
+   },
+   "25": {
+    "observation": "A modest bump at indices 137–142 interrupts the decline, but comparable fluctuations occur elsewhere.",
+    "score": 45
+   },
+   "27": {
+    "observation": "A narrow peak at indices 137–140 interrupts the declining baseline, although its height remains below earlier levels.",
+    "score": 85
+   },
+   "30": {
+    "observation": "A sharp peak at indices 137–140 interrupts the declining baseline, although earlier values are similarly high.",
+    "score": 88
+   },
+   "31": {
+    "observation": "A narrow bump at indices 137–140 interrupts the decaying baseline, but a much larger broad peak occurs around indices 88–100.",
+    "score": 65
+   },
+   "34": {
+    "observation": "A sharp isolated spike at indices 137–140 interrupts the decline and reaches the row's maximum.",
+    "score": 96
+   },
+   "35": {
+    "observation": "A sharp isolated spike at indices 137–140 interrupts the decline and reaches the row's maximum.",
+    "score": 96
+   },
+   "36": {
+    "observation": "A sharp isolated spike at indices 137–140 interrupts the decline and reaches the row's maximum.",
+    "score": 96
+   },
+   "37": {
+    "observation": "A sharp isolated spike at indices 137–140 interrupts the decline and reaches the row's maximum.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 459,
+  "prompt_tokens": 4940,
+  "total_tokens": 5399,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

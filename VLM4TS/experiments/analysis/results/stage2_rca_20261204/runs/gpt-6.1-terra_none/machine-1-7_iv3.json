@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 3,
+  "start": 3695,
+  "end": 3756,
+  "lo": 3295,
+  "step": 3,
+  "n": 287,
+  "candidates": [
+   0,
+   5,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   15,
+   32
+  ],
+  "images": [
+   "machine-1-7_iv3_p1.png",
+   "machine-1-7_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike at indices 141–143 rises well above the surrounding level, followed by a smaller bump near 146.",
+    "score": 95
+   },
+   "5": {
+    "observation": "The channel drops abruptly around indices 145–148 and then recovers gradually over the rest of the row.",
+    "score": 95
+   },
+   "8": {
+    "observation": "A very large spike at 141–143 and a smaller bump near 146 greatly exceed the earlier spikes.",
+    "score": 99
+   },
+   "9": {
+    "observation": "Small spikes appear around 141–147, but larger spikes occur later around 163 and 171.",
+    "score": 35
+   },
+   "11": {
+    "observation": "A sharp peak at 142–143 stands well above the channel's other fluctuations, then quickly subsides.",
+    "score": 97
+   },
+   "12": {
+    "observation": "A very large spike at 141–143 and a smaller bump near 146 greatly exceed the earlier spikes.",
+    "score": 99
+   },
+   "13": {
+    "observation": "A narrow, exceptionally large spike at 141 is followed by smaller bumps around 142 and 146.",
+    "score": 99
+   },
+   "14": {
+    "observation": "A prominent peak at 142–143 decays over the next few indices and is much larger than other fluctuations.",
+    "score": 97
+   },
+   "15": {
+    "observation": "A large isolated pulse at 141–144, with a smaller bump near 146, dwarfs the channel's other spikes.",
+    "score": 100
+   },
+   "32": {
+    "observation": "No clear change; the channel remains at its usual upper level throughout the band.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 321,
+  "prompt_tokens": 3392,
+  "total_tokens": 3713,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 1,
+  "start": 232,
+  "end": 271,
+  "lo": 0,
+  "step": 2,
+  "n": 336,
+  "candidates": [
+   0,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   17,
+   23,
+   25
+  ],
+  "images": [
+   "machine-1-6_iv1_p1.png",
+   "machine-1-6_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A brief spike peaks at index 124, with smaller fluctuations nearby, but a larger spike occurs at 327.",
+    "score": 45
+   },
+   "4": {
+    "observation": "No clear change occurs in the band; the next step up is around index 141.",
+    "score": 0
+   },
+   "8": {
+    "observation": "A sharp spike at indices 123–124 rises far above baseline, although a larger spike recurs at 326–328.",
+    "score": 88
+   },
+   "9": {
+    "observation": "A very sharp spike at indices 123–124 is the largest in the row, with a smaller recurrence at 326–328.",
+    "score": 100
+   },
+   "10": {
+    "observation": "A very sharp spike at indices 123–124 exceeds a similar later burst at 326–328.",
+    "score": 98
+   },
+   "11": {
+    "observation": "A modest pulse at indices 123–124 resembles other fluctuations and is exceeded by spikes at 138 and 326–328.",
+    "score": 35
+   },
+   "12": {
+    "observation": "A sharp spike at indices 123–124 reaches the top of the scale, matching a later burst at 326–328.",
+    "score": 93
+   },
+   "14": {
+    "observation": "A brief spike at indices 123–124 stands above typical fluctuations but is much smaller than the later burst at 326–328.",
+    "score": 53
+   },
+   "17": {
+    "observation": "No clear change occurs in the band; an isolated spike appears just afterward at index 137.",
+    "score": 2
+   },
+   "23": {
+    "observation": "A small upward step around index 124 and a brief peak near 129 occur within a gradual rise, with larger changes elsewhere.",
+    "score": 20
+   },
+   "25": {
+    "observation": "A small upward step around index 124 and a brief peak near 129 occur within the band, but larger changes appear later.",
+    "score": 22
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 375,
+  "prompt_tokens": 3712,
+  "total_tokens": 4087,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3709,
+   "cached_tokens": 0
+  }
+ }
+}

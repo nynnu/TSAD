@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 11,
+  "start": 23104,
+  "end": 23282,
+  "lo": 22392,
+  "step": 4,
+  "n": 326,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   9,
+   10,
+   15,
+   18,
+   20,
+   22,
+   23,
+   24,
+   25,
+   27,
+   34,
+   35
+  ],
+  "images": [
+   "machine-2-7_iv11_p1.png",
+   "machine-2-7_iv11_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A very sharp, isolated spike occurs at indices 185–186, followed by a smaller rise around 207–221.",
+    "score": 98
+   },
+   "1": {
+    "observation": "An exceptionally sharp spike appears at indices 185–186 and immediately returns to baseline.",
+    "score": 99
+   },
+   "2": {
+    "observation": "A large spike peaks at index 186 and decays rapidly by about 190.",
+    "score": 97
+   },
+   "3": {
+    "observation": "A large peak at index 186 decays gradually through approximately index 198.",
+    "score": 96
+   },
+   "9": {
+    "observation": "No clear change occurs in the band; the dominant spike is earlier, at index 133.",
+    "score": 1
+   },
+   "10": {
+    "observation": "A sharp rise near index 205 forms a high plateau through about 220 before dropping.",
+    "score": 95
+   },
+   "15": {
+    "observation": "A sharp rise near index 205 forms a high plateau through about 220 before dropping.",
+    "score": 95
+   },
+   "18": {
+    "observation": "A sharp rise near index 205 forms a high plateau through about 220 before dropping.",
+    "score": 93
+   },
+   "20": {
+    "observation": "A sharp rise near index 205 forms a high plateau through about 220 before dropping.",
+    "score": 91
+   },
+   "22": {
+    "observation": "A brief spike occurs near index 185, followed by a broad rise from about 205 to 220 that resembles an earlier peak around index 100.",
+    "score": 72
+   },
+   "23": {
+    "observation": "A brief spike near index 185 is followed by a gradual decline through about 225, although a larger decline occurs earlier around indices 90–117.",
+    "score": 35
+   },
+   "24": {
+    "observation": "A brief spike occurs near index 185, followed by a broad rise from about 205 to 219 that exceeds an earlier peak around index 100.",
+    "score": 78
+   },
+   "25": {
+    "observation": "A brief spike near index 185 is followed by a gradual decline through about 225, although a larger decline occurs earlier around indices 90–117.",
+    "score": 35
+   },
+   "27": {
+    "observation": "A sharp rise near index 205 forms a high plateau through about 220 before dropping.",
+    "score": 91
+   },
+   "34": {
+    "observation": "A broad rise from about index 205 to 219 reaches a level comparable to an earlier peak around index 100.",
+    "score": 58
+   },
+   "35": {
+    "observation": "A broad rise from about index 205 to 219 reaches a level comparable to an earlier peak around index 100.",
+    "score": 58
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 511,
+  "prompt_tokens": 5208,
+  "total_tokens": 5719,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

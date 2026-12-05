@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 3,
+  "start": 15220,
+  "end": 15288,
+  "lo": 14820,
+  "step": 3,
+  "n": 290,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   25,
+   27,
+   30,
+   31,
+   33,
+   35
+  ],
+  "images": [
+   "machine-2-9_iv3_p1.png",
+   "machine-2-9_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The rising signal peaks around index 143, then drops sharply to near baseline by 145.",
+    "score": 99
+   },
+   "1": {
+    "observation": "A noisy rise culminates in a peak around index 143, followed by a sharp drop by 145.",
+    "score": 96
+   },
+   "2": {
+    "observation": "The signal climbs to a peak around index 143, then falls rapidly to baseline by roughly 148.",
+    "score": 99
+   },
+   "3": {
+    "observation": "The signal peaks around index 143 and decays steeply through about index 155.",
+    "score": 98
+   },
+   "18": {
+    "observation": "The signal rises to a peak around index 143 and abruptly falls near baseline by 145.",
+    "score": 99
+   },
+   "19": {
+    "observation": "The signal rises to a peak around index 143 and abruptly falls near baseline by 145.",
+    "score": 99
+   },
+   "20": {
+    "observation": "The signal peaks around index 143 and drops abruptly to near baseline by 145.",
+    "score": 98
+   },
+   "21": {
+    "observation": "The signal peaks around index 143 and drops abruptly to near baseline by 145.",
+    "score": 98
+   },
+   "23": {
+    "observation": "A modest rise peaks around indices 137–143 and drops back near its earlier level by 145, while a larger decline occurs later.",
+    "score": 65
+   },
+   "24": {
+    "observation": "A cluster of high pulses occurs around indices 132–138, although isolated pulses also appear around 64 and 104.",
+    "score": 75
+   },
+   "25": {
+    "observation": "A modest rise peaks around indices 137–143 and drops back near its earlier level by 145, while a larger decline occurs later.",
+    "score": 65
+   },
+   "27": {
+    "observation": "The signal peaks around index 143 and drops abruptly to near baseline by 145.",
+    "score": 98
+   },
+   "30": {
+    "observation": "The signal peaks around index 143 and drops abruptly to near baseline by 145.",
+    "score": 98
+   },
+   "31": {
+    "observation": "The signal rises modestly into the band and drops sharply near index 144, but a larger drop also occurs around index 70.",
+    "score": 70
+   },
+   "33": {
+    "observation": "No clear change occurs in the band; similar irregular spikes appear throughout the row.",
+    "score": 2
+   },
+   "35": {
+    "observation": "The signal briefly peaks around index 137 and falls around 144, but comparable fluctuations and a later decline occur elsewhere.",
+    "score": 55
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 489,
+  "prompt_tokens": 5208,
+  "total_tokens": 5697,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

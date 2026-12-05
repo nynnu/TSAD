@@ -7,11 +7,12 @@ invariances cannot give: whether the difference is abnormal (or a pattern that r
               16 at most (two image pages, a budget cap), 3 at least (the 3rd-channel term of Stage1)
   reference   per candidate channel, the K = 5 non-overlapping stretches of the same length elsewhere in the test with the smallest RAW Euclidean distance to
               the displayed window (matrix-profile nearest neighbours, NOT z-normalised: z-normalisation would make the reference level-blind, the invariance
-              that hides sustained states in Stage1). The window itself +- its length is excluded (trivial matches).
+              that hides sustained states in Stage1). The window itself +- its length is excluded (trivial matches), and so is every stretch touching a
+              Stage1 interval (12-04): the reference is what Stage1 itself calls normal.
   evidence    image: the channel's window (blue) over its 5 neighbours (grey), Stage1 interval shaded, x axis = window index (index-aware);
               text: per channel the 25 indices that deviate most from the neighbours' median, in units of the neighbours' own spread (index-aware, top-25)
   question    per channel: is_anomaly + up to 2 anomalous index ranges + one-line reason. No scores, no ranking, one call per interval, temperature 0.
-Known limit: a fault that recurs (twin freak) finds its twin as reference - the price of any nearest-neighbour reference. Labels only in 'eval'.
+Known limit: a recurring fault that Stage1 missed elsewhere can still serve as reference. Labels only in 'eval'.
   python stage2_zs.py prepare                     Stage1, candidates, neighbours, images, prompts, cost (no API)
   python stage2_zs.py run --execute [--pilot 20] [--model gpt-6.2-sol] [--effort medium]   VLM call (paid); --pilot = a seeded random sample of intervals
   python stage2_zs.py eval [--pilot 20] [--model ...] [--effort ...]                       channel metrics on TP ticks + detection (tick F1 / interval F1) + per-interval table"""
@@ -32,7 +33,8 @@ from paper_stage2 import decide_incidents
 # English prompt (12-04). The Korean GPT-4o run stays in results/stage2_ref_20261130 (its prompts are in its windows.json).
 MODEL = ARGS[ARGS.index("--model")+1] if "--model" in ARGS else "gpt-6.2-sol"; EFFORT = ARGS[ARGS.index("--effort")+1] if "--effort" in ARGS else "medium"
 PRICE = {"gpt-4o": (2.5e-6, 1e-5), "gpt-6.2-sol": (2e-6, 1e-5), "gpt-6.2-astra": (8e-6, 4e-5), "gpt-6.1-terra": (1e-6, 5e-6)}  # USD per token (in, out)
-DATA = RR.MV/"SMD"; OUT = HERE/"results/stage2_en_20261204"; ST1 = HERE/"results/stage2_zs_20261130/stage1"; IMG = OUT/"images"
+# 12-04 (2): references skip Stage1's own intervals; the nearest-reference English run stays in results/stage2_en_20261204.
+DATA = RR.MV/"SMD"; OUT = HERE/"results/stage2_en_clean_20261204";ST1 = HERE/"results/stage2_zs_20261130/stage1"; IMG = OUT/"images"
 RUNS = OUT/"runs"/(MODEL if MODEL.startswith("gpt-4") else f"{MODEL}_{EFFORT}")
 MACHINES = sorted(f.stem for f in (DATA/"interpretation_label").glob("*.txt"))
 Z_IN, MAX_CH, MIN_CH, PER_PAGE, MAX_PTS, TOP_DEV, K = 2.33, 16, 3, 8, 300, 25, 5
@@ -53,15 +55,21 @@ def stage1(m):
     r = dict(S=S, Z=Z.astype(np.float32), mask=dl(S), w=w); ST1.mkdir(parents=True, exist_ok=True); np.savez(f, **r); return r
 
 
-def neighbours(x, lo, hi, k=K):
-    """Starts of the k nearest non-overlapping stretches of x (raw Euclidean, length hi-lo), excluding [lo-n, hi) (the window and its trivial matches)."""
+def neighbours(x, lo, hi, k=K, flagged=None):
+    """Starts of the k nearest non-overlapping stretches of x (raw Euclidean, length hi-lo), excluding [lo-n, hi) (the window and its trivial matches)
+    and, when `flagged` (Stage1's own intervals) is given, every stretch that touches one: the reference must be what Stage1 calls normal, otherwise a
+    fault that recurs finds its twin as reference (12-04: deviation-rule channel F1 0.494 -> 0.564 on 2,850 candidates, stage2_reference_check.py).
+    Falls back to the unfiltered search when fewer than 2 clean stretches exist."""
     n = hi-lo; q = x[lo:hi]; c2 = np.r_[0, np.cumsum(x*x)]; ss = c2[n:]-c2[:-n]
-    d = ss+np.dot(q, q)-2*fftconvolve(x, q[::-1], "valid"); d[max(0, lo-n+1):hi] = np.inf; out = []
+    d = ss+np.dot(q, q)-2*fftconvolve(x, q[::-1], "valid"); d[max(0, lo-n+1):hi] = np.inf
+    if flagged is not None:
+        cf = np.r_[0, np.cumsum(flagged[:len(x)])]; d = np.where((cf[n:]-cf[:-n]) > 0, np.inf, d)
+    out = []
     for s in np.argsort(d, kind="stable"):
         if not np.isfinite(d[s]): break
         if all(abs(s-u) >= n for u in out): out.append(int(s))
         if len(out) == k: break
-    return out
+    return out if len(out) >= 2 or flagged is None else neighbours(x, lo, hi, k)
 
 
 def shift_dist(v, R):
@@ -156,7 +164,7 @@ def prepare():
             cand = sorted(([c for c in order if pk[c] >= Z_IN][:MAX_CH]) or order[:MIN_CH]); cand = cand if len(cand) >= MIN_CH else sorted(order[:MIN_CH])
             lo, hi, step, n, ia, ib = window(T, a, b); items, dev, nbs = [], [], {}
             for c in cand:
-                x = te[:, c]; st = neighbours(x, lo, hi); R = np.stack([x[s:s+hi-lo] for s in st]); med = np.median(R, 0)
+                x = te[:T, c]; st = neighbours(x, lo, hi, flagged=r["mask"][:T].astype(bool)); R = np.stack([x[s:s+hi-lo] for s in st]); med = np.median(R, 0)
                 dz, rmax = deviation(x[lo:hi], R); dzs = blocks(dz, np.zeros_like(dz), step); top = np.sort(np.argsort(-np.abs(dzs))[:TOP_DEV])
                 dev.append(f"ch{c} (grey-to-grey max {rmax:.1f}): "+(", ".join(f"({k}, {dzs[k]:.1f})" for k in top) if np.abs(dzs).max() >= .05 else "0.0 at every index (identical to the grey lines)"))
                 items.append((c, blocks(x[lo:hi], med, step), np.stack([blocks(rr, med, step) for rr in R]))); nbs[c] = st

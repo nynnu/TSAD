@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 23,
+  "start": 19292,
+  "end": 19463,
+  "lo": 18608,
+  "step": 4,
+  "n": 385,
+  "candidates": [
+   1,
+   8,
+   9,
+   10,
+   11,
+   14,
+   15,
+   21,
+   22,
+   24,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv23_p1.png",
+   "machine-1-6_iv23_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "There are brief upward spikes near 191 and 206, but comparable fluctuations occur elsewhere.",
+    "score": 40
+   },
+   "8": {
+    "observation": "The signal drops near zero around 175–185, rises sharply near 191, and drops again near 207, resembling earlier switching behavior.",
+    "score": 35
+   },
+   "9": {
+    "observation": "A large narrow spike occurs at 191 with a smaller spike near 206, although other large spikes occur outside the band.",
+    "score": 70
+   },
+   "10": {
+    "observation": "A prominent narrow spike at 190–191 nearly matches the largest spike elsewhere at 127.",
+    "score": 80
+   },
+   "11": {
+    "observation": "Sharp spikes appear at 187, 191, and 206, although similar isolated spikes occur later.",
+    "score": 75
+   },
+   "14": {
+    "observation": "Sharp spikes occur at 187, 191, and 206, with comparable spikes also appearing later.",
+    "score": 78
+   },
+   "15": {
+    "observation": "The signal repeatedly falls near zero around 171–187 and 206–213, but similar low periods occur elsewhere.",
+    "score": 25
+   },
+   "21": {
+    "observation": "The signal dips around 185–191 and briefly drops again near 206, amid a broader declining trend.",
+    "score": 45
+   },
+   "22": {
+    "observation": "A shallow dip around 180–191 is followed by a recovery through 213, within fluctuations seen elsewhere.",
+    "score": 20
+   },
+   "24": {
+    "observation": "A modest dip around 180–191 recovers by 195, with similar variations elsewhere.",
+    "score": 20
+   },
+   "30": {
+    "observation": "The signal dips around 185–191 and has a sharper brief drop near 206 before recovering.",
+    "score": 50
+   },
+   "31": {
+    "observation": "Brief downward excursions occur near 191 and 206 against a gradually declining level.",
+    "score": 50
+   },
+   "32": {
+    "observation": "A single isolated spike occurs at 213 while the signal is flat elsewhere.",
+    "score": 100
+   },
+   "33": {
+    "observation": "Large isolated upward spikes occur at 206 and 213, preceded by a dip near 191.",
+    "score": 95
+   },
+   "34": {
+    "observation": "A dip develops around 181–191 and a sharp downward spike occurs near 206 before recovery.",
+    "score": 60
+   },
+   "35": {
+    "observation": "A dip develops around 181–191 and a sharp downward spike occurs near 206 before recovery.",
+    "score": 60
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 486,
+  "prompt_tokens": 5208,
+  "total_tokens": 5694,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

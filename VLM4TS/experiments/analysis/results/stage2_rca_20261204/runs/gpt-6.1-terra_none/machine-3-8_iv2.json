@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 2,
+  "start": 3153,
+  "end": 3307,
+  "lo": 2537,
+  "step": 4,
+  "n": 347,
+  "candidates": [
+   5,
+   6,
+   10,
+   15,
+   22,
+   31
+  ],
+  "images": [
+   "machine-3-8_iv2_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "The channel drops sharply around indices 163–165 and remains at a much lower level throughout and after the band.",
+    "score": 98
+   },
+   "6": {
+    "observation": "A brief spike at indices 187–188 resembles other spikes around indices 22, 243, and 296.",
+    "score": 25
+   },
+   "10": {
+    "observation": "A sharp, isolated spike at indices 173–174 is substantially larger than spikes elsewhere in the row.",
+    "score": 99
+   },
+   "15": {
+    "observation": "A sharp, isolated spike at indices 173–174 is substantially larger than spikes elsewhere in the row.",
+    "score": 99
+   },
+   "22": {
+    "observation": "The channel rises sharply around indices 178–192 and stays elevated until about 216, although a similar rise occurs around 285–310.",
+    "score": 65
+   },
+   "31": {
+    "observation": "A modest gradual rise begins around indices 175–192, but larger changes occur elsewhere in the row.",
+    "score": 15
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 204,
+  "prompt_tokens": 2164,
+  "total_tokens": 2368,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

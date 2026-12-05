@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 9,
+  "start": 17341,
+  "end": 17684,
+  "lo": 15969,
+  "step": 8,
+  "n": 386,
+  "candidates": [
+   2,
+   3,
+   6,
+   9,
+   18,
+   23,
+   24,
+   25,
+   26,
+   28,
+   29,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-1_iv9_p1.png",
+   "machine-1-1_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "2": {
+    "observation": "A broad rise peaks around indices 180–191 and drops sharply by 195, with smaller broad rises elsewhere.",
+    "score": 65
+   },
+   "3": {
+    "observation": "A broad rise peaks around indices 180–191 and falls by 196, while smaller similar rises occur elsewhere.",
+    "score": 67
+   },
+   "6": {
+    "observation": "Sharp spikes at 181 and 187–191 rise well above the otherwise nearly flat baseline.",
+    "score": 95
+   },
+   "9": {
+    "observation": "No clear change occurs in the band; prominent spikes appear elsewhere.",
+    "score": 0
+   },
+   "18": {
+    "observation": "A broad rise culminates in a sharp peak at 191, but similar activity appears around indices 36–52 and 313.",
+    "score": 48
+   },
+   "23": {
+    "observation": "An isolated spike at 181 and a much larger pulse at 187–191 stand out from the nearly flat baseline.",
+    "score": 99
+   },
+   "24": {
+    "observation": "A broad rise contains sharp peaks at 181 and 187–191, although smaller rises also occur elsewhere.",
+    "score": 80
+   },
+   "25": {
+    "observation": "An isolated spike at 181 and a much larger pulse at 187–191 stand out from the nearly flat baseline.",
+    "score": 99
+   },
+   "26": {
+    "observation": "A single isolated pulse at 187–191 rises from an otherwise flat baseline.",
+    "score": 100
+   },
+   "28": {
+    "observation": "A small spike at 181 and a dominant pulse at 187–191 appear against an almost flat baseline.",
+    "score": 99
+   },
+   "29": {
+    "observation": "Sharp spikes at 181 and 187–191 dominate an otherwise nearly flat series.",
+    "score": 99
+   },
+   "31": {
+    "observation": "A broad rise contains sharp peaks at 181 and 187–191, with smaller similar activity elsewhere.",
+    "score": 78
+   },
+   "32": {
+    "observation": "A small spike at 181 and a dominant pulse at 187–191 appear against an almost flat baseline.",
+    "score": 99
+   },
+   "33": {
+    "observation": "A small spike at 181 and a dominant pulse at 187–191 appear against an almost flat baseline.",
+    "score": 99
+   },
+   "34": {
+    "observation": "A broad elevated plateau around 174–190 drops sharply by 193, with smaller broad rises elsewhere.",
+    "score": 65
+   },
+   "35": {
+    "observation": "A broad elevated plateau around 174–190 drops sharply by 193, with smaller broad rises elsewhere.",
+    "score": 65
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 492,
+  "prompt_tokens": 5208,
+  "total_tokens": 5700,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

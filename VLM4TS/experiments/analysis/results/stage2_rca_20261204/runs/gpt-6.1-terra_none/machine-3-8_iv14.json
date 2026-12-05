@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 14,
+  "start": 25339,
+  "end": 25486,
+  "lo": 24751,
+  "step": 4,
+  "n": 331,
+  "candidates": [
+   0,
+   5,
+   9,
+   14,
+   18,
+   19,
+   24,
+   29,
+   32,
+   33
+  ],
+  "images": [
+   "machine-3-8_iv14_p1.png",
+   "machine-3-8_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The channel rises in steps from about 145 to a peak near 184, then falls, resembling a larger rise around 15–55.",
+    "score": 60
+   },
+   "5": {
+    "observation": "The gradual upward trend continues through the band, with brief spikes around 164 and 183.",
+    "score": 25
+   },
+   "9": {
+    "observation": "The channel stays near zero throughout the band after a pulse at 144–146, with similar gaps between pulses elsewhere.",
+    "score": 5
+   },
+   "14": {
+    "observation": "The usual oscillations continue through the band, apart from a narrow spike near 177.",
+    "score": 25
+   },
+   "18": {
+    "observation": "The channel rises substantially from around 145 to 184 and then drops sharply, although a similar larger rise occurs around 15–55.",
+    "score": 70
+   },
+   "19": {
+    "observation": "The channel rises substantially from around 145 to 184 and then drops sharply, although a similar larger rise occurs around 15–55.",
+    "score": 70
+   },
+   "24": {
+    "observation": "Repeated pulses occur throughout the band, as they do at many other indices.",
+    "score": 10
+   },
+   "29": {
+    "observation": "The channel is mostly flat in the band except for pulses near 170 and 177, with similar pulses and gaps elsewhere.",
+    "score": 5
+   },
+   "32": {
+    "observation": "An isolated, sharp spike at index 154 interrupts an otherwise flat series.",
+    "score": 100
+   },
+   "33": {
+    "observation": "A sharp spike at index 154 stands well above the usual fluctuations and other spikes.",
+    "score": 95
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 319,
+  "prompt_tokens": 3392,
+  "total_tokens": 3711,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

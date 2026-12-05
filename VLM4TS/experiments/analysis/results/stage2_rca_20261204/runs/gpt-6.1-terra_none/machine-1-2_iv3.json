@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 3,
+  "start": 6857,
+  "end": 7006,
+  "lo": 6261,
+  "step": 4,
+  "n": 336,
+  "candidates": [
+   4,
+   5,
+   13,
+   16,
+   17,
+   18,
+   19,
+   20,
+   27,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-2_iv3_p1.png",
+   "machine-1-2_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "4": {
+    "observation": "A step up occurs just before the band near index 145, followed by a small step down near 171; similar level changes occur elsewhere.",
+    "score": 35
+   },
+   "5": {
+    "observation": "The value rises from a low level around 153 to a variable high level through 173, then abruptly falls near 175.",
+    "score": 75
+   },
+   "13": {
+    "observation": "A sustained cluster of large fluctuations appears around indices 153–176, unlike the mostly isolated spikes elsewhere.",
+    "score": 95
+   },
+   "16": {
+    "observation": "A single spike occurs near index 161, comparable to spikes elsewhere and smaller than the spike near 260.",
+    "score": 10
+   },
+   "17": {
+    "observation": "A single spike occurs near index 171, similar to the spike near 73 and smaller than that near 311.",
+    "score": 8
+   },
+   "18": {
+    "observation": "Several spikes cluster around indices 167–181, but comparable or larger spikes occur elsewhere, especially near 290.",
+    "score": 40
+   },
+   "19": {
+    "observation": "A sustained cluster of elevated values appears around indices 156–176, although larger isolated spikes occur later.",
+    "score": 88
+   },
+   "20": {
+    "observation": "Several spikes cluster around indices 167–181, but comparable or larger spikes occur elsewhere, especially near 290.",
+    "score": 40
+   },
+   "27": {
+    "observation": "A small rise near 153–160 is followed by clustered spikes around 167–181, with larger isolated spikes elsewhere.",
+    "score": 50
+   },
+   "30": {
+    "observation": "An elevated fluctuating patch around indices 151–176 includes several prominent spikes, though larger isolated spikes occur later.",
+    "score": 75
+   },
+   "31": {
+    "observation": "Two narrow spikes appear near indices 171 and 174, matching many earlier spikes.",
+    "score": 12
+   },
+   "32": {
+    "observation": "Several small pulses occur around indices 153–181, but similar pulses are common elsewhere.",
+    "score": 15
+   },
+   "33": {
+    "observation": "A modest rise around indices 155–170 culminates in a sharp peak near 173, but comparable peaks appear elsewhere.",
+    "score": 45
+   },
+   "34": {
+    "observation": "Several identical narrow pulses cluster around indices 161–171, with similar pulses appearing elsewhere.",
+    "score": 35
+   },
+   "35": {
+    "observation": "Several identical narrow pulses cluster around indices 158–178, with similar clusters appearing earlier.",
+    "score": 30
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 479,
+  "prompt_tokens": 4940,
+  "total_tokens": 5419,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

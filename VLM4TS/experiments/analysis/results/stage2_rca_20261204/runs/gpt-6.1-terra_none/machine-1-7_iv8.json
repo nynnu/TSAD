@@ -1,0 +1,58 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 8,
+  "start": 8283,
+  "end": 8338,
+  "lo": 7883,
+  "step": 3,
+  "n": 285,
+  "candidates": [
+   4,
+   16,
+   17,
+   31
+  ],
+  "images": [
+   "machine-1-7_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "4": {
+    "observation": "At index 140, the otherwise nearly flat channel makes a unique, sharp downward spike and immediately recovers.",
+    "score": 100
+   },
+   "16": {
+    "observation": "A sharp upward spike at index 140 is twice the height of the only other spike, near index 274.",
+    "score": 98
+   },
+   "17": {
+    "observation": "An upward spike at index 140 is twice the height of several earlier spikes.",
+    "score": 85
+   },
+   "31": {
+    "observation": "The channel remains near a low level through the band, then rises gradually after about index 151.",
+    "score": 35
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 128,
+  "prompt_tokens": 1524,
+  "total_tokens": 1652,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1521,
+   "cached_tokens": 0
+  }
+ }
+}

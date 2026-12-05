@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 6,
+  "start": 12547,
+  "end": 12976,
+  "lo": 10831,
+  "step": 10,
+  "n": 387,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   9,
+   10,
+   19,
+   22,
+   23,
+   24,
+   25,
+   31,
+   32,
+   33
+  ],
+  "images": [
+   "machine-2-2_iv6_p1.png",
+   "machine-2-2_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp isolated spike occurs at 193, with a similarly large spike at 368.",
+    "score": 90
+   },
+   "1": {
+    "observation": "A very large narrow spike occurs at 193, closely matched by another at 368.",
+    "score": 92
+   },
+   "2": {
+    "observation": "A sharp peak at 193 decays over the next few indices, resembling the event at 368–371.",
+    "score": 92
+   },
+   "3": {
+    "observation": "A large peak at 193 has a gradually decaying tail through about 200, closely resembling the peak at 368.",
+    "score": 92
+   },
+   "5": {
+    "observation": "The ongoing rise is interrupted by a narrow upward spike at 193, while the broader ramp also occurs elsewhere.",
+    "score": 65
+   },
+   "6": {
+    "observation": "A prominent narrow spike at 193 rises above the variable baseline, with a comparable spike at 368.",
+    "score": 88
+   },
+   "9": {
+    "observation": "Small peaks appear near 183 and 197, but larger spikes are frequent outside the band.",
+    "score": 15
+   },
+   "10": {
+    "observation": "A modest spike appears near 197, but several larger spikes occur elsewhere.",
+    "score": 25
+   },
+   "19": {
+    "observation": "A brief spike occurs near 183, but a much larger spike occurs at 323 and smaller peaks appear elsewhere.",
+    "score": 25
+   },
+   "22": {
+    "observation": "A sharp spike at 193 interrupts the regular oscillation, with a similar spike at 368 and another at 96.",
+    "score": 75
+   },
+   "23": {
+    "observation": "A narrow spike at 193 stands out from the baseline, but comparable or larger spikes occur at 94–95 and 368.",
+    "score": 70
+   },
+   "24": {
+    "observation": "The signal rises sharply around 192–194 and remains elevated through about 205, although a similar broad rise occurs near 336–350.",
+    "score": 70
+   },
+   "25": {
+    "observation": "A narrow spike at 193 stands out from the baseline, but comparable or larger spikes occur at 94–95 and 368.",
+    "score": 70
+   },
+   "31": {
+    "observation": "The largest narrow spike occurs at 193, although substantial spikes also occur at 95 and 368.",
+    "score": 82
+   },
+   "32": {
+    "observation": "An exceptionally large spike at 193 interrupts the regular oscillation and is much larger than changes elsewhere.",
+    "score": 99
+   },
+   "33": {
+    "observation": "An exceptionally large spike at 193 interrupts the regular oscillation and is much larger than changes elsewhere.",
+    "score": 99
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 508,
+  "prompt_tokens": 5208,
+  "total_tokens": 5716,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

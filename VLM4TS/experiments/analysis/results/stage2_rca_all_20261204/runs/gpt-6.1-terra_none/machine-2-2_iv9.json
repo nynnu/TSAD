@@ -1,0 +1,196 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 9,
+  "start": 14261,
+  "end": 14683,
+  "lo": 12573,
+  "step": 10,
+  "n": 380,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-2-2_iv9_p1.png",
+   "machine-2-2_iv9_p2.png",
+   "machine-2-2_iv9_p3.png",
+   "machine-2-2_iv9_p4.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp isolated spike at index 194 matches an earlier spike at 19.",
+    "score": 85
+   },
+   "1": {
+    "observation": "A very large narrow spike at index 194 closely repeats the spike at 19.",
+    "score": 88
+   },
+   "2": {
+    "observation": "A sharp peak at 194 decays over the next few indices, closely matching the event at 19–21.",
+    "score": 88
+   },
+   "3": {
+    "observation": "A large peak at 194 decays through about 200, repeating the shape seen at 19–25.",
+    "score": 88
+   },
+   "5": {
+    "observation": "The saturated level drops abruptly at 194 and then gradually recovers, similar to a reset near 104.",
+    "score": 70
+   },
+   "6": {
+    "observation": "A large spike at 194 with a short tail closely resembles the spike at 19.",
+    "score": 85
+   },
+   "8": {
+    "observation": "Values fluctuate somewhat higher around 190–225, but similar variability occurs elsewhere.",
+    "score": 20
+   },
+   "9": {
+    "observation": "A spike at 194 stands out locally but is comparable to many spikes elsewhere.",
+    "score": 35
+   },
+   "10": {
+    "observation": "A spike at 194 is prominent locally but smaller than several spikes elsewhere, including 226.",
+    "score": 35
+   },
+   "11": {
+    "observation": "A modest peak at 194 occurs among similar or larger peaks elsewhere.",
+    "score": 20
+   },
+   "12": {
+    "observation": "A peak at 194 rises above the local baseline but resembles numerous peaks outside the band.",
+    "score": 25
+   },
+   "13": {
+    "observation": "Oscillations continue through the band, with a larger spike just afterward at 226.",
+    "score": 10
+   },
+   "14": {
+    "observation": "Fluctuations are somewhat elevated around 190–225 but are similar to other periods.",
+    "score": 15
+   },
+   "15": {
+    "observation": "A broad modest rise around 160–200 is comparable to changes elsewhere, while the larger spike at 226 is outside the band.",
+    "score": 15
+   },
+   "17": {
+    "observation": "Three brief pulses cluster at 169, 175 and 178, whereas isolated or paired pulses also occur elsewhere.",
+    "score": 45
+   },
+   "18": {
+    "observation": "A sharp spike at 194 sits on a modest elevation and resembles the earlier spike at 19, while 149 is larger.",
+    "score": 60
+   },
+   "19": {
+    "observation": "Small peaks near 170 and 190 are much weaker than the large spike at 149.",
+    "score": 15
+   },
+   "20": {
+    "observation": "A local spike at 194 occurs on a modest broad rise, but larger spikes appear at 19 and 149.",
+    "score": 45
+   },
+   "21": {
+    "observation": "A modest broad rise around 160–200 resembles other elevated periods and lacks a distinct spike at 194.",
+    "score": 15
+   },
+   "22": {
+    "observation": "A sharp spike at 194 matches one at 19, with another cluster just after the band at 221–223.",
+    "score": 75
+   },
+   "23": {
+    "observation": "A very large spike at 194 is followed by a similarly large cluster at 220–223, with smaller earlier spikes at 19 and 104.",
+    "score": 92
+   },
+   "24": {
+    "observation": "A broad elevated episode begins around 160 and subsides near 200, resembling episodes around 18–55 and 305–340.",
+    "score": 30
+   },
+   "25": {
+    "observation": "A very large spike at 194 is followed by a similarly large cluster at 220–223, with smaller earlier spikes at 19 and 104.",
+    "score": 92
+   },
+   "27": {
+    "observation": "A modest broad rise around 160–200 resembles other elevated periods and is dominated by the earlier spike at 149.",
+    "score": 15
+   },
+   "29": {
+    "observation": "Brief pulses occur throughout the row, with no distinctive change in the band.",
+    "score": 5
+   },
+   "30": {
+    "observation": "A broad elevated episode begins around 160 and subsides near 200, resembling episodes around 18–55 and 305–340.",
+    "score": 30
+   },
+   "31": {
+    "observation": "A sharp spike at 194 is followed by another at 220–223, although the earlier spike at 19 is larger.",
+    "score": 80
+   },
+   "32": {
+    "observation": "A small spike at 194 interrupts the regular oscillation but is much smaller than the spike at 19 and comparable to one at 236.",
+    "score": 30
+   },
+   "33": {
+    "observation": "A small spike at 194 interrupts the regular oscillation but is much smaller than the spike at 19.",
+    "score": 30
+   },
+   "34": {
+    "observation": "A broad high plateau begins around 160, dips near 180 and falls after 194, similar to episodes near 18–90 and 305–350.",
+    "score": 25
+   },
+   "35": {
+    "observation": "A broad high plateau begins around 160, dips near 180 and falls after 194, similar to episodes near 18–90 and 305–350.",
+    "score": 25
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 996,
+  "prompt_tokens": 9852,
+  "total_tokens": 10848,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 9849,
+   "cached_tokens": 0
+  }
+ }
+}

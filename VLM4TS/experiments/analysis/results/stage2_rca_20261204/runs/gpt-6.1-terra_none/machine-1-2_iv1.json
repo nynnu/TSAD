@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 1,
+  "start": 4579,
+  "end": 4711,
+  "lo": 4051,
+  "step": 3,
+  "n": 396,
+  "candidates": [
+   4,
+   5,
+   8,
+   10,
+   11,
+   12,
+   14,
+   15,
+   16,
+   17,
+   19,
+   23,
+   25,
+   31,
+   33
+  ],
+  "images": [
+   "machine-1-2_iv1_p1.png",
+   "machine-1-2_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "4": {
+    "observation": "The channel briefly rises near index 192, then steps down sharply around 194 and remains low for the rest of the row.",
+    "score": 99
+   },
+   "5": {
+    "observation": "The channel fluctuates sharply around indices 181–205, including a deep dip near 193–195, before rising to a high plateau around 210–230.",
+    "score": 78
+   },
+   "8": {
+    "observation": "A sharp spike at index 210 is the largest in the row, followed by a smaller spike near 215, although isolated spikes occur elsewhere.",
+    "score": 73
+   },
+   "10": {
+    "observation": "A raised plateau around indices 200–209 leads into a sharp spike at 210, though comparable spikes occur elsewhere.",
+    "score": 72
+   },
+   "11": {
+    "observation": "The channel rises to a sustained high plateau around indices 199–210, distinct from its usual short-lived fluctuations.",
+    "score": 95
+   },
+   "12": {
+    "observation": "The channel rises to a sustained near-maximum plateau around indices 199–209, unlike the isolated spikes elsewhere.",
+    "score": 99
+   },
+   "14": {
+    "observation": "A sharp spike at index 210 and a smaller spike near 215 resemble several spikes elsewhere in the row.",
+    "score": 48
+   },
+   "15": {
+    "observation": "A spike around index 210 occurs amid many similarly sized spikes throughout the row.",
+    "score": 20
+   },
+   "16": {
+    "observation": "Several pulses appear around indices 193–201, with smaller pulses through 228, against an otherwise nearly flat baseline.",
+    "score": 96
+   },
+   "17": {
+    "observation": "A single prominent spike occurs at index 193 against an otherwise nearly flat baseline.",
+    "score": 97
+   },
+   "19": {
+    "observation": "Small spikes near indices 182 and 210 are less prominent than several spikes earlier in the row.",
+    "score": 18
+   },
+   "23": {
+    "observation": "An unusually large peak at indices 193–194 is followed by another elevated peak around 197–198.",
+    "score": 96
+   },
+   "25": {
+    "observation": "An unusually large peak at indices 193–194 is followed by another elevated peak around 197–198.",
+    "score": 96
+   },
+   "31": {
+    "observation": "Three isolated spikes occur around indices 182, 193 and 197, while similar individual spikes also occur at 9 and 99.",
+    "score": 65
+   },
+   "33": {
+    "observation": "A cluster of prominent spikes appears around indices 181–200, although comparable individual spikes occur near 8 and 99.",
+    "score": 67
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 500,
+  "prompt_tokens": 4940,
+  "total_tokens": 5440,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

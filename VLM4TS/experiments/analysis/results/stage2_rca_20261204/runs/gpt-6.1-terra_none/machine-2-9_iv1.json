@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 1,
+  "start": 0,
+  "end": 74,
+  "lo": 0,
+  "step": 2,
+  "n": 237,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   18,
+   19,
+   20,
+   21,
+   24,
+   27,
+   30,
+   31
+  ],
+  "images": [
+   "machine-2-9_iv1_p1.png",
+   "machine-2-9_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A large initial elevation decays toward the usual low level by approximately indices 15–35.",
+    "score": 94
+   },
+   "1": {
+    "observation": "The value is elevated at indices 0–6 and declines by about index 10, although isolated spikes also occur later.",
+    "score": 82
+   },
+   "2": {
+    "observation": "A large initial elevation decays rapidly through about index 15, then approaches the low baseline by index 35.",
+    "score": 97
+   },
+   "3": {
+    "observation": "A sustained high value at index 0 falls smoothly to near baseline over approximately indices 0–35.",
+    "score": 99
+   },
+   "6": {
+    "observation": "A brief, unusually large spike occurs at indices 6–7, while smaller fluctuations continue throughout the row.",
+    "score": 88
+   },
+   "18": {
+    "observation": "A pronounced initial elevation falls sharply through indices 0–7 and then settles near baseline.",
+    "score": 99
+   },
+   "19": {
+    "observation": "A pronounced initial elevation falls sharply through indices 0–7 and then settles near baseline.",
+    "score": 99
+   },
+   "20": {
+    "observation": "A large initial elevation drops sharply through indices 0–7, followed by a gradual tail toward baseline.",
+    "score": 98
+   },
+   "21": {
+    "observation": "A large initial elevation drops sharply through indices 0–7, followed by a gradual tail toward baseline.",
+    "score": 99
+   },
+   "24": {
+    "observation": "A single isolated spike occurs at index 4 against an otherwise flat zero baseline.",
+    "score": 98
+   },
+   "27": {
+    "observation": "A large initial elevation drops sharply through indices 0–7, followed by a gradual tail toward baseline.",
+    "score": 98
+   },
+   "30": {
+    "observation": "A large initial elevation drops sharply through indices 0–7, followed by a gradual tail toward baseline.",
+    "score": 99
+   },
+   "31": {
+    "observation": "An initial elevation decays rapidly to near zero by approximately index 10, with little comparable activity later.",
+    "score": 89
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 395,
+  "prompt_tokens": 4300,
+  "total_tokens": 4695,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

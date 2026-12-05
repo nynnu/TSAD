@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 6,
+  "start": 3521,
+  "end": 3563,
+  "lo": 3121,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   0,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   17,
+   25,
+   29
+  ],
+  "images": [
+   "machine-1-6_iv6_p1.png",
+   "machine-1-6_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Two sharp spikes occur at indices 137–138 and 142, followed by a short elevated tail.",
+    "score": 92
+   },
+   "2": {
+    "observation": "A sharp peak at index 138 decays through approximately 146, exceeding other fluctuations in the row.",
+    "score": 79
+   },
+   "3": {
+    "observation": "A sudden rise at index 138 decays gradually through approximately 147, although comparable levels occur earlier.",
+    "score": 56
+   },
+   "4": {
+    "observation": "No clear change occurs in the band; the channel remains near its low level.",
+    "score": 0
+   },
+   "8": {
+    "observation": "Two exceptionally large spikes appear at indices 137–138 and 142 against an otherwise near-zero baseline.",
+    "score": 100
+   },
+   "9": {
+    "observation": "Two exceptionally large spikes occur at indices 137–138 and 142 against an otherwise near-zero baseline.",
+    "score": 100
+   },
+   "10": {
+    "observation": "Two large spikes occur at indices 137–138 and 142, though smaller isolated spikes also occur around 65 and 217.",
+    "score": 94
+   },
+   "11": {
+    "observation": "A sharp spike at indices 137–138 is followed by smaller fluctuations through about 165, but sizable spikes occur elsewhere.",
+    "score": 58
+   },
+   "12": {
+    "observation": "Two exceptionally large spikes appear at indices 137–138 and 142 against an otherwise near-zero baseline.",
+    "score": 100
+   },
+   "13": {
+    "observation": "Two prominent peaks occur around indices 137–138 and 142, with the latter exceeding other fluctuations.",
+    "score": 85
+   },
+   "14": {
+    "observation": "A sharp spike at indices 137–138 and a smaller peak near 143 stand out from the rest of the row.",
+    "score": 92
+   },
+   "15": {
+    "observation": "No clear change occurs in the band beyond the regular small oscillations seen elsewhere.",
+    "score": 2
+   },
+   "17": {
+    "observation": "A brief spike occurs near index 137, but similar or larger spikes appear elsewhere, notably at 151 and 217.",
+    "score": 20
+   },
+   "25": {
+    "observation": "No clear change occurs in the band; the channel remains near zero.",
+    "score": 0
+   },
+   "29": {
+    "observation": "The channel rises sharply around index 137, peaks at 143–144, and falls back by about 153.",
+    "score": 82
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 465,
+  "prompt_tokens": 4940,
+  "total_tokens": 5405,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

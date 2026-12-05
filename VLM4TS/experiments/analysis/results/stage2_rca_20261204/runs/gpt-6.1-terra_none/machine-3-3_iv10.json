@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 10,
+  "start": 9287,
+  "end": 9387,
+  "lo": 8887,
+  "step": 3,
+  "n": 300,
+  "candidates": [
+   1,
+   9,
+   12,
+   19,
+   20,
+   21,
+   22,
+   24,
+   27,
+   29,
+   30,
+   31,
+   34,
+   35,
+   36,
+   37
+  ],
+  "images": [
+   "machine-3-3_iv10_p1.png",
+   "machine-3-3_iv10_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A brief peak around index 140 interrupts a declining level, but comparable or larger peaks occur earlier.",
+    "score": 35
+   },
+   "9": {
+    "observation": "An exceptionally large, isolated spike occurs at index 164, dwarfing the smaller spikes elsewhere.",
+    "score": 100
+   },
+   "12": {
+    "observation": "A sharp spike at index 164 exceeds the channel's other fluctuations, although smaller spikes recur later.",
+    "score": 90
+   },
+   "19": {
+    "observation": "A prominent narrow spike at indices 139–141 rises well above the declining background.",
+    "score": 90
+   },
+   "20": {
+    "observation": "A sharp peak around index 140 and a smaller peak near 149 interrupt the declining background.",
+    "score": 75
+   },
+   "21": {
+    "observation": "A sharp peak around index 140 and a smaller peak near 149 interrupt the declining background.",
+    "score": 80
+   },
+   "22": {
+    "observation": "A large narrow spike at indices 139–141 stands out sharply from the otherwise smooth declining background.",
+    "score": 92
+   },
+   "24": {
+    "observation": "A large narrow spike at indices 139–141 stands out sharply from the otherwise smooth declining background.",
+    "score": 92
+   },
+   "27": {
+    "observation": "A sharp peak around index 140 and a smaller peak near 149 interrupt the declining background.",
+    "score": 75
+   },
+   "29": {
+    "observation": "A broad pulse peaks around index 145, but similarly large pulses occur around indices 35–50 and 236–239.",
+    "score": 40
+   },
+   "30": {
+    "observation": "A sharp peak around index 140 and a smaller peak near 149 interrupt the declining background.",
+    "score": 80
+   },
+   "31": {
+    "observation": "A prominent narrow spike around index 140 interrupts the smooth decline, with smaller bumps near 149 and 160.",
+    "score": 88
+   },
+   "34": {
+    "observation": "A large narrow spike at indices 139–141 stands out against the smooth declining background.",
+    "score": 93
+   },
+   "35": {
+    "observation": "A large narrow spike at indices 139–141 stands out against the smooth declining background.",
+    "score": 93
+   },
+   "36": {
+    "observation": "A large narrow spike at indices 139–141 stands out against the smooth declining background.",
+    "score": 93
+   },
+   "37": {
+    "observation": "A large narrow spike at indices 139–141 stands out against the smooth declining background.",
+    "score": 93
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 468,
+  "prompt_tokens": 5208,
+  "total_tokens": 5676,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 7,
+  "start": 13598,
+  "end": 13631,
+  "lo": 13198,
+  "step": 3,
+  "n": 278,
+  "candidates": [
+   5,
+   9,
+   10,
+   11,
+   22,
+   23,
+   25,
+   31
+  ],
+  "images": [
+   "machine-2-2_iv7_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "Around indices 140–141, the channel drops sharply from its previously stable level and then recovers slowly over the rest of the row.",
+    "score": 99
+   },
+   "9": {
+    "observation": "A sharp spike at index 140 matches a similarly large spike at index 100 and resembles smaller earlier spikes.",
+    "score": 45
+   },
+   "10": {
+    "observation": "A sharp spike at index 140 and smaller spikes near 134 and 150 occur amid a recurring pattern that includes a similarly large spike at 100.",
+    "score": 50
+   },
+   "11": {
+    "observation": "A narrow spike at index 140 rises well above the channel's usual fluctuations and earlier spikes.",
+    "score": 86
+   },
+   "22": {
+    "observation": "A cluster of peaks around indices 135–140 culminates in a spike at 139 that is much larger than the recurring peaks elsewhere.",
+    "score": 88
+   },
+   "23": {
+    "observation": "A unique, sharp burst peaks at index 139, with smaller shoulders around 134, 138 and 141.",
+    "score": 99
+   },
+   "25": {
+    "observation": "A unique, sharp burst peaks at index 139, with smaller shoulders around 134, 138 and 141.",
+    "score": 99
+   },
+   "31": {
+    "observation": "A unique, narrow spike at index 139 is followed by a smaller peak at 141 and a lower, noisier baseline.",
+    "score": 97
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 285,
+  "prompt_tokens": 2752,
+  "total_tokens": 3037,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

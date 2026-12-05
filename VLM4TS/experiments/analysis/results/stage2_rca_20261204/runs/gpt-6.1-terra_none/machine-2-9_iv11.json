@@ -1,0 +1,94 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 11,
+  "start": 19142,
+  "end": 19333,
+  "lo": 18378,
+  "step": 5,
+  "n": 344,
+  "candidates": [
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   23,
+   29
+  ],
+  "images": [
+   "machine-2-9_iv11_p1.png",
+   "machine-2-9_iv11_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "A sharp spike at 171–172 occurs within the band, but similar spikes appear elsewhere in the row.",
+    "score": 25
+   },
+   "8": {
+    "observation": "A large spike at 157 starts an elevated, fluctuating period through about 220, with further peaks near 173 and 205.",
+    "score": 98
+   },
+   "9": {
+    "observation": "Values rise from near zero around 165 and remain spiky through about 225, peaking sharply at 205.",
+    "score": 92
+   },
+   "10": {
+    "observation": "Regular oscillations persist through the band, followed by a larger spike at 214, while comparable smaller peaks recur elsewhere.",
+    "score": 35
+   },
+   "11": {
+    "observation": "A burst of elevated, irregular peaks begins around 157 and continues to 225, with prominent peaks near 177 and 202–205.",
+    "score": 97
+   },
+   "12": {
+    "observation": "A cluster of spikes appears from about 157 to 225, including peaks at 157 and 177 and a dominant spike at 205.",
+    "score": 98
+   },
+   "13": {
+    "observation": "A sharp spike at 157 is followed by elevated, irregular fluctuations through about 225.",
+    "score": 95
+   },
+   "14": {
+    "observation": "The channel rises abruptly around 157 and remains elevated and fluctuating until about 225, with a prominent peak at 173.",
+    "score": 99
+   },
+   "15": {
+    "observation": "Regular oscillations persist through the band, followed by a larger spike at 214, while comparable smaller peaks recur elsewhere.",
+    "score": 35
+   },
+   "23": {
+    "observation": "The prior downward trend reaches near zero around 170–180, with a small rebound after the band and a much larger step at 232.",
+    "score": 20
+   },
+   "29": {
+    "observation": "A single narrow spike occurs at 170, but an equally large spike also appears at 326.",
+    "score": 30
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 383,
+  "prompt_tokens": 3712,
+  "total_tokens": 4095,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3709,
+   "cached_tokens": 0
+  }
+ }
+}

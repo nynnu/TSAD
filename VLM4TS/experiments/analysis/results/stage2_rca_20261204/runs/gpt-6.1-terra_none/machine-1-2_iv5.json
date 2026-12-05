@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 5,
+  "start": 8326,
+  "end": 8425,
+  "lo": 7926,
+  "step": 3,
+  "n": 300,
+  "candidates": [
+   4,
+   13,
+   16,
+   17,
+   19,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-2_iv5_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "4": {
+    "observation": "The level steps down around indices 143 and 153, remaining low beyond the band until a partial recovery near 214.",
+    "score": 90
+   },
+   "13": {
+    "observation": "A sustained cluster of large, fluctuating elevations appears around indices 133–156, unlike the mostly isolated spikes elsewhere.",
+    "score": 99
+   },
+   "16": {
+    "observation": "A brief spike occurs at index 133 and a smaller one near 143, but similar spikes occur elsewhere.",
+    "score": 35
+   },
+   "17": {
+    "observation": "An isolated sharp spike at index 153 stands out from an otherwise nearly flat series.",
+    "score": 95
+   },
+   "19": {
+    "observation": "The channel rises and fluctuates over indices 133–160, with a pronounced peak near 154–155, although larger isolated spikes occur later.",
+    "score": 87
+   },
+   "31": {
+    "observation": "A sharp spike at index 154 matches another isolated spike near index 94.",
+    "score": 45
+   },
+   "34": {
+    "observation": "Spikes cluster at indices 140–157, whereas similar individual spikes are scattered elsewhere.",
+    "score": 68
+   },
+   "35": {
+    "observation": "Spikes cluster at indices 140–157, although similar individual spikes occur throughout the row.",
+    "score": 65
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 254,
+  "prompt_tokens": 2752,
+  "total_tokens": 3006,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

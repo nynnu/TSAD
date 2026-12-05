@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-5",
+  "interval": 4,
+  "start": 12083,
+  "end": 12304,
+  "lo": 11199,
+  "step": 5,
+  "n": 398,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   12,
+   13,
+   14,
+   23,
+   25,
+   32
+  ],
+  "images": [
+   "machine-2-5_iv4_p1.png",
+   "machine-2-5_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A very sharp, exceptional spike occurs at indices 179–180, followed by a low level through the band.",
+    "score": 97
+   },
+   "1": {
+    "observation": "An isolated, extremely sharp spike peaks at index 180 and immediately returns to baseline.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A large spike peaks at index 180 and decays to baseline over the next few indices.",
+    "score": 100
+   },
+   "3": {
+    "observation": "A large spike peaks at index 180 and gradually decays through approximately index 190.",
+    "score": 100
+   },
+   "8": {
+    "observation": "An isolated, very large narrow spike occurs at index 195.",
+    "score": 99
+   },
+   "9": {
+    "observation": "A narrow spike occurs around index 192, substantially taller than the small spikes elsewhere, although the displayed values round to zero.",
+    "score": 85
+   },
+   "12": {
+    "observation": "A large isolated spike occurs at index 195, with a much smaller spike around index 295.",
+    "score": 98
+   },
+   "13": {
+    "observation": "An exceptionally large, narrow spike occurs at index 195 against an otherwise stable baseline.",
+    "score": 100
+   },
+   "14": {
+    "observation": "A sharp spike at index 195 is followed by a depressed level, but a slightly larger spike also occurs near index 153.",
+    "score": 75
+   },
+   "23": {
+    "observation": "A brief spike at indices 179–180 stands above the local level, though broader level changes occur elsewhere.",
+    "score": 65
+   },
+   "25": {
+    "observation": "A brief spike at indices 179–180 stands above the local level, though broader level changes occur elsewhere.",
+    "score": 65
+   },
+   "32": {
+    "observation": "A small spike occurs around index 195, but comparable or larger spikes occur elsewhere.",
+    "score": 15
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 358,
+  "prompt_tokens": 3980,
+  "total_tokens": 4338,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

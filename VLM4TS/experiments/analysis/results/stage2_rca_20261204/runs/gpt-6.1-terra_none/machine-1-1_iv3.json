@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 3,
+  "start": 12529,
+  "end": 12590,
+  "lo": 12129,
+  "step": 3,
+  "n": 287,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   18,
+   19,
+   20,
+   21,
+   24,
+   27,
+   28,
+   30,
+   31,
+   32,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-1_iv3_p1.png",
+   "machine-1-1_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "After peaks near 133 and 144, the elevated series drops sharply around 145–153 and continues to a low plateau.",
+    "score": 88
+   },
+   "1": {
+    "observation": "The noisy elevated series falls around 145–155 to a low but still spiky level; comparable peaks occur earlier.",
+    "score": 70
+   },
+   "2": {
+    "observation": "After an elevated plateau and peak near 144, the series drops around 145–158 toward a low level.",
+    "score": 82
+   },
+   "3": {
+    "observation": "The elevated plateau ends around 145, followed by a gradual decline through roughly 170.",
+    "score": 77
+   },
+   "18": {
+    "observation": "Peaks near 133 and 144 are followed by a drop around 145–155, although similar peaks occur earlier.",
+    "score": 78
+   },
+   "19": {
+    "observation": "The elevated series peaks near 133 and 144, then drops steeply around 145–153 and settles much lower.",
+    "score": 91
+   },
+   "20": {
+    "observation": "Peaks near 133 and 144 precede a sharp drop around 145–153 to a sustained low level.",
+    "score": 92
+   },
+   "21": {
+    "observation": "Peaks near 133 and 144 precede a sharp drop around 145–153 to a sustained low level.",
+    "score": 92
+   },
+   "24": {
+    "observation": "After spikes near 133 and 144, the series falls abruptly around 145–152 and remains low.",
+    "score": 92
+   },
+   "27": {
+    "observation": "The elevated series peaks near 133 and 144, then falls sharply around 145–153 to a low plateau.",
+    "score": 92
+   },
+   "28": {
+    "observation": "A single narrow spike appears near index 140 within an otherwise flat row, though its absolute magnitude rounds to zero.",
+    "score": 85
+   },
+   "30": {
+    "observation": "The elevated series peaks near 133 and 144, then falls sharply around 145–153 to a low plateau.",
+    "score": 92
+   },
+   "31": {
+    "observation": "The fluctuating elevated series drops abruptly around 148–153 and stays low, while its larger spikes occur earlier.",
+    "score": 83
+   },
+   "32": {
+    "observation": "Small intermittent steps and a peak near 147 occur in the band, but similar fluctuations occur elsewhere.",
+    "score": 10
+   },
+   "34": {
+    "observation": "The series reaches a high plateau around 132–144 and then drops steeply around 145–153 to a sustained low level.",
+    "score": 96
+   },
+   "35": {
+    "observation": "The series reaches a high plateau around 132–144 and then drops steeply around 145–153 to a sustained low level.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 534,
+  "prompt_tokens": 5208,
+  "total_tokens": 5742,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

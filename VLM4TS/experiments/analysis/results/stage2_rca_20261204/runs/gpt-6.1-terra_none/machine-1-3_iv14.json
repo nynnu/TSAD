@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 14,
+  "start": 20178,
+  "end": 20235,
+  "lo": 19778,
+  "step": 3,
+  "n": 286,
+  "candidates": [
+   5,
+   8,
+   11,
+   12,
+   13,
+   14,
+   15,
+   23,
+   25
+  ],
+  "images": [
+   "machine-1-3_iv14_p1.png",
+   "machine-1-3_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "Several sharp upward spikes appear at indices 137–150, with the largest at 141 and 148, interrupting the gradual trend.",
+    "score": 76
+   },
+   "8": {
+    "observation": "A cluster of sharp spikes occurs at indices 137–150, peaking at 140–141; isolated smaller spikes also appear at 41 and 95.",
+    "score": 96
+   },
+   "11": {
+    "observation": "Large spikes cluster at indices 137–150, peaking at 140–141, although substantial isolated spikes also occur at 41 and 95.",
+    "score": 96
+   },
+   "12": {
+    "observation": "A cluster of spikes rises from the near-zero baseline at indices 137–150, with the highest at 140–141 and smaller isolated spikes at 41 and 95.",
+    "score": 96
+   },
+   "13": {
+    "observation": "The regular oscillations become larger around indices 137–150, particularly at 140–141, but remain visible throughout the row.",
+    "score": 65
+   },
+   "14": {
+    "observation": "Large spikes cluster at indices 137–150, peaking at 140–141, with substantial isolated spikes also at 41 and 95.",
+    "score": 96
+   },
+   "15": {
+    "observation": "A cluster of spikes at indices 137–150 rises well above the regular oscillations, peaking at 140–141; smaller isolated spikes occur at 41 and 95.",
+    "score": 97
+   },
+   "23": {
+    "observation": "No clear change occurs in the band; larger fluctuations and a prominent spike appear later, particularly at index 224.",
+    "score": 2
+   },
+   "25": {
+    "observation": "No clear change occurs in the band; larger fluctuations and a prominent spike appear later, particularly at index 224.",
+    "score": 2
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 360,
+  "prompt_tokens": 3072,
+  "total_tokens": 3432,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-2",
+  "interval": 8,
+  "start": 23060,
+  "end": 23451,
+  "lo": 21496,
+  "step": 6,
+  "n": 368,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   11,
+   13,
+   14,
+   17,
+   18,
+   23,
+   25,
+   29,
+   31,
+   33
+  ],
+  "images": [
+   "machine-3-2_iv8_p1.png",
+   "machine-3-2_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Deep drops occur near 268–272 and 300–306, but similar drops appear earlier in the row.",
+    "score": 25
+   },
+   "1": {
+    "observation": "Deep drops near 268–272 and 301–305 precede a sustained lower level from about 321 onward, although earlier drops are similar.",
+    "score": 45
+   },
+   "2": {
+    "observation": "Sharp troughs occur near 269 and 303, followed by a lower level after about 315; comparable troughs occur earlier.",
+    "score": 45
+   },
+   "3": {
+    "observation": "Broad troughs near 270 and 305 are followed by a sustained decline after about 315, though earlier troughs have similar shapes.",
+    "score": 50
+   },
+   "8": {
+    "observation": "An exceptionally large isolated spike occurs at 260, with smaller spikes around 290 and 310, against a history of earlier spikes.",
+    "score": 65
+   },
+   "9": {
+    "observation": "A small cluster of spikes appears around 296–322, but isolated spikes also occur elsewhere and the values are extremely small.",
+    "score": 25
+   },
+   "11": {
+    "observation": "Several spikes appear around 296–301, but similarly large or larger spikes occur earlier.",
+    "score": 20
+   },
+   "13": {
+    "observation": "A large isolated spike occurs near 290, but an even larger spike occurs near 60.",
+    "score": 35
+   },
+   "14": {
+    "observation": "A spike cluster appears around 296–301, but comparable or larger clusters occur earlier.",
+    "score": 20
+   },
+   "17": {
+    "observation": "A single narrow spike occurs near 310, similar to the spike near 90.",
+    "score": 15
+   },
+   "18": {
+    "observation": "The channel becomes more variable around 260–320, with a sharp dip near 270, but similar variability and dips occur earlier.",
+    "score": 25
+   },
+   "23": {
+    "observation": "A pronounced stepwise fall begins near 297 and accelerates around 311–324, followed by a gradual recovery.",
+    "score": 98
+   },
+   "25": {
+    "observation": "A pronounced stepwise fall begins near 297 and accelerates around 311–324, followed by a gradual recovery.",
+    "score": 98
+   },
+   "29": {
+    "observation": "Regular narrow spikes continue through the band much as they do elsewhere in the row.",
+    "score": 5
+   },
+   "31": {
+    "observation": "Pulses become somewhat clustered and wider around 260–300, but similar pulses and clusters occur elsewhere.",
+    "score": 20
+   },
+   "33": {
+    "observation": "A uniquely large spike cluster occurs around 296–299, with a smaller rise near 320–321.",
+    "score": 95
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 522,
+  "prompt_tokens": 5208,
+  "total_tokens": 5730,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

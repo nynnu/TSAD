@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 2,
+  "start": 7616,
+  "end": 7663,
+  "lo": 7216,
+  "step": 3,
+  "n": 283,
+  "candidates": [
+   1,
+   6,
+   8,
+   9,
+   11,
+   12,
+   14,
+   32
+  ],
+  "images": [
+   "machine-1-1_iv2_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A small spike occurs around index 139, but similar or larger fluctuations occur elsewhere.",
+    "score": 15
+   },
+   "6": {
+    "observation": "No clear change; the gradual upward trend continues through indices 133–148.",
+    "score": 0
+   },
+   "8": {
+    "observation": "A sharp, isolated spike occurs at index 140, though a comparable spike appears around index 243.",
+    "score": 78
+   },
+   "9": {
+    "observation": "A very large, isolated spike occurs at index 140 against an otherwise near-zero baseline.",
+    "score": 100
+   },
+   "11": {
+    "observation": "A sharp spike at index 140 stands well above the near-zero local baseline and other fluctuations.",
+    "score": 97
+   },
+   "12": {
+    "observation": "A sharp spike at index 140 rises from a zero baseline and exceeds changes elsewhere in the row.",
+    "score": 98
+   },
+   "14": {
+    "observation": "A sharp spike occurs at index 140, though a similarly large spike appears around index 243.",
+    "score": 78
+   },
+   "32": {
+    "observation": "No clear change; the channel remains flat throughout indices 133–148.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 229,
+  "prompt_tokens": 2752,
+  "total_tokens": 2981,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

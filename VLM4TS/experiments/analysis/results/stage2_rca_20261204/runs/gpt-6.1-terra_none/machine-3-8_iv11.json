@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 11,
+  "start": 22873,
+  "end": 23068,
+  "lo": 22093,
+  "step": 5,
+  "n": 351,
+  "candidates": [
+   5,
+   6,
+   9,
+   10,
+   11,
+   12,
+   15,
+   20,
+   21,
+   24,
+   27,
+   29,
+   30
+  ],
+  "images": [
+   "machine-3-8_iv11_p1.png",
+   "machine-3-8_iv11_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "A sharp step up at index 175 creates a high plateau through roughly 214, followed by a partial drop.",
+    "score": 100
+   },
+   "6": {
+    "observation": "Several spikes occur around 150–192, including a large peak at 180, but similar or larger spikes appear elsewhere.",
+    "score": 30
+   },
+   "9": {
+    "observation": "Small intermittent pulses occur around 156–192, similar to pulses elsewhere and much smaller than the peaks near 297–301.",
+    "score": 10
+   },
+   "10": {
+    "observation": "A pronounced isolated spike at 176 is much larger than the usual oscillations and other spikes.",
+    "score": 90
+   },
+   "11": {
+    "observation": "Small pulses appear around 162–192, but a larger spike occurs earlier near 141.",
+    "score": 20
+   },
+   "12": {
+    "observation": "A prominent peak at 163 and smaller peak near 178 interrupt the regular oscillations, though comparable peaks occur elsewhere.",
+    "score": 35
+   },
+   "15": {
+    "observation": "A pronounced isolated spike at 176 is much larger than the usual oscillations and other spikes.",
+    "score": 90
+   },
+   "20": {
+    "observation": "The channel remains near its minimum throughout the band after declining around 140–155, with similarly low periods elsewhere.",
+    "score": 10
+   },
+   "21": {
+    "observation": "The channel remains near its minimum throughout the band after declining around 140–155, with similarly low periods elsewhere.",
+    "score": 10
+   },
+   "24": {
+    "observation": "Intermittent binary spikes continue through the band, resembling spikes before and after it.",
+    "score": 5
+   },
+   "27": {
+    "observation": "The channel remains near its minimum throughout the band after declining around 140–155, with similarly low periods elsewhere.",
+    "score": 10
+   },
+   "29": {
+    "observation": "Two isolated spikes appear around 169 and 181 after a long quiet period, but similar spikes recur frequently afterward.",
+    "score": 25
+   },
+   "30": {
+    "observation": "The channel remains near its minimum throughout the band after declining around 140–155, with similarly low periods elsewhere.",
+    "score": 10
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 415,
+  "prompt_tokens": 4300,
+  "total_tokens": 4715,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

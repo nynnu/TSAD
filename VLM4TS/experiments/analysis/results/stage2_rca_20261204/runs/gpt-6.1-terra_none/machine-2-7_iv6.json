@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 6,
+  "start": 16512,
+  "end": 16565,
+  "lo": 16112,
+  "step": 3,
+  "n": 285,
+  "candidates": [
+   0,
+   8,
+   11,
+   13,
+   14,
+   32
+  ],
+  "images": [
+   "machine-2-7_iv6_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The channel rises sharply around indices 142–149, then remains highly volatile with similarly large peaks later.",
+    "score": 75
+   },
+   "8": {
+    "observation": "A uniquely large, narrow spike occurs at index 140, followed by smaller activity through the band.",
+    "score": 98
+   },
+   "11": {
+    "observation": "Moderate peaks appear around indices 140–148, but comparable or larger spikes occur later.",
+    "score": 35
+   },
+   "13": {
+    "observation": "A dominant isolated spike at index 140 quickly falls back toward baseline by about 143.",
+    "score": 99
+   },
+   "14": {
+    "observation": "A sharp spike at index 140 and smaller peaks through 150 stand out, although similarly large spikes recur around 163 and 241.",
+    "score": 85
+   },
+   "32": {
+    "observation": "Small discrete peaks occur around indices 142–147, with a similar peak around 158.",
+    "score": 30
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 190,
+  "prompt_tokens": 2164,
+  "total_tokens": 2354,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

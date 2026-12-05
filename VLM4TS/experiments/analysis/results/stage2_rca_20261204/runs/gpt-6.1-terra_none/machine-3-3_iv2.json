@@ -1,0 +1,53 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 2,
+  "start": 2376,
+  "end": 2410,
+  "lo": 1976,
+  "step": 3,
+  "n": 278,
+  "candidates": [
+   8,
+   11,
+   13
+  ],
+  "images": [
+   "machine-3-3_iv2_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A sharp cluster of spikes at indices 137–141 peaks at 140, above the smaller recurring spikes elsewhere.",
+    "score": 92
+   },
+   "11": {
+    "observation": "The channel drops abruptly near indices 137 and 139–141 before recovering, although a similar isolated drop occurs near 67.",
+    "score": 78
+   },
+   "13": {
+    "observation": "A prominent burst at indices 137–141 peaks at 140, standing well above the surrounding low values and other fluctuations.",
+    "score": 98
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 112,
+  "prompt_tokens": 1256,
+  "total_tokens": 1368,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1253,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-1",
+  "interval": 3,
+  "start": 10662,
+  "end": 10744,
+  "lo": 10262,
+  "step": 3,
+  "n": 294,
+  "candidates": [
+   0,
+   1,
+   2,
+   11,
+   18,
+   19,
+   20,
+   21,
+   24,
+   27,
+   30,
+   34,
+   35
+  ],
+  "images": [
+   "machine-3-1_iv3_p1.png",
+   "machine-3-1_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp peak at 144 is followed by an elevated, gradually declining level.",
+    "score": 91
+   },
+   "1": {
+    "observation": "A sharp peak at 144 is followed by a noisier elevated level through and beyond the band.",
+    "score": 88
+   },
+   "2": {
+    "observation": "The channel steps sharply upward at 144 and remains elevated through the band before gradually declining.",
+    "score": 78
+   },
+   "11": {
+    "observation": "Several spikes occur around 139–144, but comparable or larger spikes also appear elsewhere.",
+    "score": 34
+   },
+   "18": {
+    "observation": "A unique sharp peak at 144 is followed by an elevated level that gradually declines.",
+    "score": 93
+   },
+   "19": {
+    "observation": "A unique sharp peak at 144 is followed by an elevated level that gradually declines.",
+    "score": 91
+   },
+   "20": {
+    "observation": "A unique sharp peak at 144 is followed by an elevated level that gradually declines.",
+    "score": 93
+   },
+   "21": {
+    "observation": "A unique sharp peak at 144 is followed by an elevated level that gradually declines.",
+    "score": 92
+   },
+   "24": {
+    "observation": "A brief isolated spike occurs at 155, well above the surrounding low values.",
+    "score": 88
+   },
+   "27": {
+    "observation": "A unique sharp peak at 144 is followed by an elevated level that gradually declines.",
+    "score": 93
+   },
+   "30": {
+    "observation": "A unique sharp peak at 144 is followed by an elevated level that gradually declines.",
+    "score": 92
+   },
+   "34": {
+    "observation": "An isolated, exceptionally large spike occurs at 144 against an otherwise nearly flat baseline.",
+    "score": 100
+   },
+   "35": {
+    "observation": "An isolated, exceptionally large spike occurs at 144 against an otherwise nearly flat baseline.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 352,
+  "prompt_tokens": 4300,
+  "total_tokens": 4652,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 3,
+  "start": 12732,
+  "end": 12987,
+  "lo": 11712,
+  "step": 6,
+  "n": 383,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   12,
+   14,
+   22,
+   23,
+   24,
+   25,
+   29,
+   32,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-5_iv3_p1.png",
+   "machine-1-5_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A singular sharp spike at 176 is followed by a small elevated tail into the band.",
+    "score": 99
+   },
+   "1": {
+    "observation": "An isolated extreme spike at 176–177 rises from an otherwise nearly flat baseline.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A large spike at 176–177 decays rapidly through about 181.",
+    "score": 100
+   },
+   "3": {
+    "observation": "A large peak at 176–177 decays gradually through approximately 190.",
+    "score": 100
+   },
+   "5": {
+    "observation": "The existing upward trend steepens around 170–195 and continues beyond the band toward a plateau.",
+    "score": 45
+   },
+   "6": {
+    "observation": "An extreme narrow spike at 176 is followed by a small elevated tail, far exceeding fluctuations elsewhere.",
+    "score": 97
+   },
+   "12": {
+    "observation": "Sparse pulses around 170 and 200–212 resemble pulses elsewhere in the row.",
+    "score": 5
+   },
+   "14": {
+    "observation": "No clear change: rapid oscillations continue through the band at roughly their usual amplitude.",
+    "score": 2
+   },
+   "22": {
+    "observation": "The level rises sharply around 170–174, remains elevated with a dip near 200, and rises again after 212.",
+    "score": 90
+   },
+   "23": {
+    "observation": "A sharp spike at 176 and a smaller elevated tail stand out, although a comparable burst occurs around 11–14.",
+    "score": 78
+   },
+   "24": {
+    "observation": "The level jumps around 170–174, stays elevated through much of the band, and rises again near 220–228.",
+    "score": 90
+   },
+   "25": {
+    "observation": "A sharp spike at 176 and a smaller elevated tail stand out, although a comparable burst occurs around 11–14.",
+    "score": 78
+   },
+   "29": {
+    "observation": "Two brief pulses occur at 187 and 197, but similar isolated pulses also occur at 67 and 307.",
+    "score": 25
+   },
+   "32": {
+    "observation": "Regular pulses continue through the band, with some extra closely spaced pulses around 180 and 207.",
+    "score": 18
+   },
+   "34": {
+    "observation": "The level rises sharply around 170–174, dips near 200, and rises again after 212 before gradually declining.",
+    "score": 88
+   },
+   "35": {
+    "observation": "The level rises sharply around 170–174, dips near 200, and rises again after 212 before gradually declining.",
+    "score": 88
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 492,
+  "prompt_tokens": 5208,
+  "total_tokens": 5700,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

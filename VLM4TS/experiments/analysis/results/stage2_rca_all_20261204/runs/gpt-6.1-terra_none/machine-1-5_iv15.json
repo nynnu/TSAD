@@ -1,0 +1,191 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 15,
+  "start": 22250,
+  "end": 22281,
+  "lo": 21850,
+  "step": 3,
+  "n": 277,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-5_iv15_p1.png",
+   "machine-1-5_iv15_p2.png",
+   "machine-1-5_iv15_p3.png",
+   "machine-1-5_iv15_p4.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "No clear change in the band; a much larger spike occurs near index 75.",
+    "score": 5
+   },
+   "1": {
+    "observation": "Values fluctuate at a somewhat lower level around indices 133–143, but similar fluctuations occur elsewhere.",
+    "score": 12
+   },
+   "2": {
+    "observation": "The elevated level before the band falls around indices 133–137, though comparable dips occur elsewhere.",
+    "score": 25
+   },
+   "3": {
+    "observation": "The elevated level before the band declines through indices 133–143 and remains relatively low afterward.",
+    "score": 45
+   },
+   "5": {
+    "observation": "A sharp step down occurs at index 139, followed by a sustained low level and slow recovery.",
+    "score": 100
+   },
+   "6": {
+    "observation": "The previously elevated level declines through and after the band, reaching a lower plateau around index 150.",
+    "score": 60
+   },
+   "8": {
+    "observation": "Peaks around the band resemble the recurring spikes throughout the row.",
+    "score": 2
+   },
+   "9": {
+    "observation": "A unique, dominant narrow spike occurs at index 139.",
+    "score": 99
+   },
+   "10": {
+    "observation": "A dominant narrow spike occurs at index 139, following a smaller spike at 131.",
+    "score": 96
+   },
+   "11": {
+    "observation": "A narrow spike at index 139 greatly exceeds the ordinary fluctuations elsewhere.",
+    "score": 98
+   },
+   "12": {
+    "observation": "An isolated, dominant spike occurs at index 139, much larger than the small spikes elsewhere.",
+    "score": 100
+   },
+   "13": {
+    "observation": "The peaks around indices 133–143 continue the recurring oscillatory pattern.",
+    "score": 1
+   },
+   "14": {
+    "observation": "The peaks around the band resemble recurring spikes elsewhere in the row.",
+    "score": 2
+   },
+   "15": {
+    "observation": "Regular oscillations continue through the band without a distinctive change.",
+    "score": 0
+   },
+   "18": {
+    "observation": "No clear change occurs in the band; the dominant spike is around indices 73–75.",
+    "score": 1
+   },
+   "19": {
+    "observation": "No clear change occurs in the band; the dominant spike is at index 75.",
+    "score": 1
+   },
+   "20": {
+    "observation": "No clear change occurs in the band beyond the usual oscillations.",
+    "score": 1
+   },
+   "21": {
+    "observation": "No clear change occurs in the band beyond the usual oscillations.",
+    "score": 1
+   },
+   "22": {
+    "observation": "Several deep dips occur around indices 134–141, but similar dips recur throughout the row.",
+    "score": 8
+   },
+   "23": {
+    "observation": "A narrow spike at index 139 stands above nearby baseline fluctuations, though the spike at 75 is much larger.",
+    "score": 75
+   },
+   "24": {
+    "observation": "Dips and peaks in the band resemble the frequent fluctuations elsewhere.",
+    "score": 2
+   },
+   "25": {
+    "observation": "A narrow spike at index 139 stands above nearby baseline fluctuations, though the spike at 75 is much larger.",
+    "score": 75
+   },
+   "27": {
+    "observation": "No clear change occurs in the band beyond the usual oscillations.",
+    "score": 1
+   },
+   "29": {
+    "observation": "No clear change occurs in the band; the isolated spike is at index 116.",
+    "score": 0
+   },
+   "30": {
+    "observation": "No clear change occurs in the band beyond the usual oscillations.",
+    "score": 1
+   },
+   "31": {
+    "observation": "Rapid swings occur around indices 133–143, but similar irregular swings appear elsewhere.",
+    "score": 5
+   },
+   "32": {
+    "observation": "Regular narrow pulses continue at the band edges, matching the periodic pattern elsewhere.",
+    "score": 0
+   },
+   "33": {
+    "observation": "Peaks around indices 133 and 143 continue the regular periodic pattern.",
+    "score": 0
+   },
+   "34": {
+    "observation": "The oscillating level begins to fall around the band and drops sharply to a sustained low level near index 148.",
+    "score": 85
+   },
+   "35": {
+    "observation": "The oscillating level begins to fall around the band and drops sharply to a sustained low level near index 148.",
+    "score": 85
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 789,
+  "prompt_tokens": 9532,
+  "total_tokens": 10321,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 9529,
+   "cached_tokens": 0
+  }
+ }
+}

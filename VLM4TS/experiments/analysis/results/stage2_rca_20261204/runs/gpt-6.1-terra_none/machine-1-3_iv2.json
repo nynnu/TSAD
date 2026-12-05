@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 2,
+  "start": 1235,
+  "end": 1286,
+  "lo": 835,
+  "step": 3,
+  "n": 284,
+  "candidates": [
+   6,
+   8,
+   11,
+   12,
+   13,
+   14,
+   15,
+   29,
+   35
+  ],
+  "images": [
+   "machine-1-3_iv2_p1.png",
+   "machine-1-3_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "The value drops abruptly around index 137 after a rise, but a similar drop occurs near index 237.",
+    "score": 65
+   },
+   "8": {
+    "observation": "Two exceptionally large, isolated spikes occur at indices 140 and 143–144.",
+    "score": 99
+   },
+   "11": {
+    "observation": "Two large spikes occur at indices 140 and 143–144, far exceeding the smaller fluctuations elsewhere.",
+    "score": 98
+   },
+   "12": {
+    "observation": "Two large pulses at indices 140 and 143–144 stand out from the sparse, smaller pulses elsewhere.",
+    "score": 96
+   },
+   "13": {
+    "observation": "No clear change; the oscillations around indices 133–150 resemble those elsewhere.",
+    "score": 5
+   },
+   "14": {
+    "observation": "Two exceptionally large spikes occur at indices 140 and 143–144 against an otherwise low baseline.",
+    "score": 100
+   },
+   "15": {
+    "observation": "Two large spikes at indices 140 and 143–144 interrupt the regular smaller oscillations.",
+    "score": 98
+   },
+   "29": {
+    "observation": "The channel steps up around index 137 and again near 149, remaining elevated well after the band.",
+    "score": 70
+   },
+   "35": {
+    "observation": "No clear change; the earlier gradual rise levels off around the band without a distinct abrupt shift.",
+    "score": 5
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 270,
+  "prompt_tokens": 3072,
+  "total_tokens": 3342,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

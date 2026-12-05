@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 9,
+  "start": 17851,
+  "end": 17930,
+  "lo": 17451,
+  "step": 3,
+  "n": 293,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "images": [
+   "machine-2-9_iv9_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A near-flat baseline gives way to repeated large spikes around indices 139–159, with similar activity continuing to about 216.",
+    "score": 90
+   },
+   "9": {
+    "observation": "A sharp isolated spike occurs at index 147 with smaller peaks around 155–159, but a comparably large spike recurs at 207.",
+    "score": 65
+   },
+   "11": {
+    "observation": "A large spike at 147 and elevated peaks around 155–159 interrupt the baseline, though similar or larger spikes recur around 207–211.",
+    "score": 75
+   },
+   "12": {
+    "observation": "A sharp spike at 147 and smaller peaks around 155–159 rise from a near-zero baseline, but even larger spikes occur around 207–211.",
+    "score": 70
+   },
+   "13": {
+    "observation": "Repeated peaks appear around 139–159 after a low period, but comparable variation occurs both earlier and later in the row.",
+    "score": 50
+   },
+   "14": {
+    "observation": "A near-flat baseline changes to sustained large fluctuations around 139–159, continuing with similar intensity until about 216.",
+    "score": 90
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 232,
+  "prompt_tokens": 2164,
+  "total_tokens": 2396,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 2,
+  "start": 5614,
+  "end": 5671,
+  "lo": 5214,
+  "step": 3,
+  "n": 286,
+  "candidates": [
+   8,
+   11,
+   12,
+   13,
+   14,
+   15,
+   29
+  ],
+  "images": [
+   "machine-1-4_iv2_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A distinctive cluster of elevated spikes appears at indices 134–148, with another spike at 154.",
+    "score": 95
+   },
+   "11": {
+    "observation": "A large burst of repeated spikes and elevated values occurs at indices 134–148, followed by a spike at 154.",
+    "score": 99
+   },
+   "12": {
+    "observation": "A cluster of unusually large spikes occurs at indices 134–148, with a smaller spike at 154.",
+    "score": 96
+   },
+   "13": {
+    "observation": "The regular oscillations become somewhat irregular around indices 136–149, with a standout spike at 142, but similar oscillations occur elsewhere.",
+    "score": 45
+   },
+   "14": {
+    "observation": "A very large burst of spikes and elevated values occurs at indices 134–148, followed by a spike at 154.",
+    "score": 100
+   },
+   "15": {
+    "observation": "A distinctive burst of elevated spikes appears at indices 134–148, with another spike at 154.",
+    "score": 98
+   },
+   "29": {
+    "observation": "No clear change occurs around the band; the channel remains on a low plateau spanning approximately indices 56–168.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 240,
+  "prompt_tokens": 2484,
+  "total_tokens": 2724,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

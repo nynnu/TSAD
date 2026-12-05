@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 19,
+  "start": 18434,
+  "end": 18565,
+  "lo": 17910,
+  "step": 3,
+  "n": 393,
+  "candidates": [
+   0,
+   2,
+   3,
+   6,
+   10,
+   11,
+   14,
+   15,
+   18,
+   20,
+   21,
+   27,
+   30,
+   32,
+   33
+  ],
+  "images": [
+   "machine-3-3_iv19_p1.png",
+   "machine-3-3_iv19_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike at 189 and a cluster of elevated peaks at 203–216 stand out from the preceding baseline, followed by a drop near 218.",
+    "score": 90
+   },
+   "2": {
+    "observation": "Two modest humps appear around 201 and 215, but comparable or larger rises occur later in the row.",
+    "score": 32
+   },
+   "3": {
+    "observation": "The series rises in two rounded steps around 200–216, although similar or larger increases occur later.",
+    "score": 30
+   },
+   "6": {
+    "observation": "A sharp jump at 189 and a second surge at 203–216 lift the channel far above its previously stable baseline, with elevation persisting after the band.",
+    "score": 98
+   },
+   "10": {
+    "observation": "Small isolated spikes occur around 177 and 207, but similar spikes appear elsewhere and a much larger spike occurs at 36.",
+    "score": 5
+   },
+   "11": {
+    "observation": "The noisy level declines through roughly 175–220, continuing a broader downward trend rather than showing a distinct band-specific change.",
+    "score": 20
+   },
+   "14": {
+    "observation": "Several spikes occur around 203–212, but similar spikes are frequent throughout the row.",
+    "score": 5
+   },
+   "15": {
+    "observation": "Repeated narrow spikes occur within the band, including at 212, but closely similar spikes are common elsewhere.",
+    "score": 3
+   },
+   "18": {
+    "observation": "A sharp spike at 189 is followed by a pronounced cluster of peaks and a high plateau at 203–216, ending abruptly near 218.",
+    "score": 95
+   },
+   "20": {
+    "observation": "A spike at 189 and a stepped rise at 203–216 end in a sharp drop near 218, although the later baseline also rises.",
+    "score": 78
+   },
+   "21": {
+    "observation": "A spike near 189 and a smaller stepped rise at 203–216 are visible, but the channel also has a large early spike and a rising later baseline.",
+    "score": 60
+   },
+   "27": {
+    "observation": "A spike at 189 and a stepped rise at 203–216 end in a sharp drop near 218, although the later baseline also rises.",
+    "score": 78
+   },
+   "30": {
+    "observation": "A spike near 189 and a smaller stepped rise at 203–216 are visible, but the channel also has a large early spike and a rising later baseline.",
+    "score": 60
+   },
+   "32": {
+    "observation": "Large oscillating peaks occur near 175, 195 and 214–216, though substantial peaks also occur before and after the band.",
+    "score": 62
+   },
+   "33": {
+    "observation": "Large oscillating peaks occur near 175, 195 and 213–216, but comparable peaks also appear around 153 and 254.",
+    "score": 55
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 558,
+  "prompt_tokens": 4940,
+  "total_tokens": 5498,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

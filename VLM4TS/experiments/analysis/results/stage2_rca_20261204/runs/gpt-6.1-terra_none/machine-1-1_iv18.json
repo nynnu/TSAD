@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 18,
+  "start": 26094,
+  "end": 26363,
+  "lo": 25018,
+  "step": 7,
+  "n": 346,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   18,
+   22
+  ],
+  "images": [
+   "machine-1-1_iv18_p1.png",
+   "machine-1-1_iv18_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sustained high plateau with sharp intermittent drops appears around indices 156–204, unlike the lower surrounding baseline.",
+    "score": 96
+   },
+   "8": {
+    "observation": "An exceptionally large spike at 156 is followed by smaller repeated spikes through about 200.",
+    "score": 98
+   },
+   "9": {
+    "observation": "A cluster of sharp spikes appears around indices 170–191 against an otherwise nearly flat baseline.",
+    "score": 95
+   },
+   "11": {
+    "observation": "Large spikes and intermittent near-baseline dips occur around indices 156–200, with the strongest peaks at 170 and 173.",
+    "score": 78
+   },
+   "12": {
+    "observation": "An exceptional spike at 156 is followed by a cluster of elevated spikes through about 200.",
+    "score": 99
+   },
+   "13": {
+    "observation": "A very large spike at 156 is followed by smaller intermittent spikes through about 200.",
+    "score": 95
+   },
+   "14": {
+    "observation": "Repeated large spikes and low troughs occur around indices 156–200, standing out from the quieter surrounding values.",
+    "score": 94
+   },
+   "18": {
+    "observation": "The channel gradually falls to a low around indices 175–190 and then rises, following a smooth variation also seen elsewhere.",
+    "score": 10
+   },
+   "22": {
+    "observation": "The channel drops steeply from near its usual ceiling around 150 to a sustained low around 170–193, then recovers by about 204.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 294,
+  "prompt_tokens": 3072,
+  "total_tokens": 3366,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

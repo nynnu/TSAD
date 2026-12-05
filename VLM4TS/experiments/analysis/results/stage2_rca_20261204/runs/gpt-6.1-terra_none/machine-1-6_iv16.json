@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 16,
+  "start": 13271,
+  "end": 13304,
+  "lo": 12871,
+  "step": 3,
+  "n": 278,
+  "candidates": [
+   4,
+   16,
+   17,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv16_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "4": {
+    "observation": "At about index 136, the channel steps sharply upward and stays elevated until a small drop around index 227.",
+    "score": 98
+   },
+   "16": {
+    "observation": "A prominent isolated spike occurs at index 135, returning immediately to baseline.",
+    "score": 100
+   },
+   "17": {
+    "observation": "The channel stays at baseline throughout the band, with intermittent spikes beginning around index 151.",
+    "score": 10
+   },
+   "34": {
+    "observation": "A brief rise near index 135 is followed by a sharp dip at index 140 and a partial rebound.",
+    "score": 85
+   },
+   "35": {
+    "observation": "A brief rise near index 135 is followed by a sharp dip at index 140 and a partial rebound.",
+    "score": 85
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 156,
+  "prompt_tokens": 1844,
+  "total_tokens": 2000,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1841,
+   "cached_tokens": 0
+  }
+ }
+}

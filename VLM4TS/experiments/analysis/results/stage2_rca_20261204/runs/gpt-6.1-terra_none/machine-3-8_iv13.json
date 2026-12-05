@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 13,
+  "start": 24093,
+  "end": 24146,
+  "lo": 23693,
+  "step": 3,
+  "n": 285,
+  "candidates": [
+   5,
+   6,
+   9,
+   11,
+   12,
+   22,
+   23,
+   24,
+   25,
+   29,
+   34,
+   35
+  ],
+  "images": [
+   "machine-3-8_iv13_p1.png",
+   "machine-3-8_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "A brief cluster of upward fluctuations appears around indices 128–141, but similar spikes occur elsewhere on the gradual upward trend.",
+    "score": 20
+   },
+   "6": {
+    "observation": "Several spikes cluster around indices 128–141, but comparable or larger spikes occur throughout the row.",
+    "score": 20
+   },
+   "9": {
+    "observation": "A pulse rises near index 149 and ends around 154, resembling several other pulses in the row.",
+    "score": 15
+   },
+   "11": {
+    "observation": "A pulse rises near index 149 and ends around 154, similar to repeated pulses elsewhere.",
+    "score": 15
+   },
+   "12": {
+    "observation": "Oscillations continue through the band, with a short elevated patch around indices 149–153 similar to activity elsewhere.",
+    "score": 10
+   },
+   "22": {
+    "observation": "The elevated level drops abruptly to near zero around index 142 and remains there for an extended period.",
+    "score": 98
+   },
+   "23": {
+    "observation": "The channel rises sharply from its low level around indices 139–142 to a long high plateau.",
+    "score": 99
+   },
+   "24": {
+    "observation": "Brief spikes occur near indices 139 and 145, but similar spikes are widespread elsewhere.",
+    "score": 5
+   },
+   "25": {
+    "observation": "The channel rises sharply from its low level around indices 139–142 to a long high plateau.",
+    "score": 99
+   },
+   "29": {
+    "observation": "Brief spikes occur near indices 139 and 149, matching recurring spikes elsewhere in the row.",
+    "score": 5
+   },
+   "34": {
+    "observation": "The channel rises steeply around indices 138–143 from a low level to a sustained high plateau.",
+    "score": 98
+   },
+   "35": {
+    "observation": "The channel rises steeply around indices 138–143 from a low level to a sustained high plateau.",
+    "score": 98
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 367,
+  "prompt_tokens": 3980,
+  "total_tokens": 4347,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

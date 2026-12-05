@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 6,
+  "start": 15826,
+  "end": 15895,
+  "lo": 15426,
+  "step": 3,
+  "n": 290,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "images": [
+   "machine-1-1_iv6_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp step up occurs around index 140, followed by a high plateau until about 230.",
+    "score": 100
+   },
+   "8": {
+    "observation": "A sharp spike at 140 and smaller pulses through 150 stand out, although similar spikes recur around 180–223.",
+    "score": 83
+   },
+   "9": {
+    "observation": "A narrow spike occurs around 149–151, but larger spikes recur around 181–204.",
+    "score": 67
+   },
+   "11": {
+    "observation": "A prominent peak appears around 150, followed by fluctuating activity that also occurs extensively around 175–230.",
+    "score": 61
+   },
+   "12": {
+    "observation": "Spikes at 140 and especially 150 stand out from the baseline, although comparable or larger peaks recur around 181–204.",
+    "score": 75
+   },
+   "13": {
+    "observation": "A uniquely large, narrow spike occurs at index 140, with smaller spikes later around 180–223.",
+    "score": 91
+   },
+   "14": {
+    "observation": "A spike at 140 and smaller pulses near 143–146 appear, but larger or similar spikes recur around 182–223.",
+    "score": 61
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 238,
+  "prompt_tokens": 2484,
+  "total_tokens": 2722,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

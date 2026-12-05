@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 8,
+  "start": 18574,
+  "end": 18678,
+  "lo": 18158,
+  "step": 3,
+  "n": 312,
+  "candidates": [
+   0,
+   2,
+   3,
+   6,
+   8,
+   10,
+   13,
+   14,
+   15,
+   18,
+   20,
+   21,
+   27,
+   30,
+   31,
+   33
+  ],
+  "images": [
+   "machine-2-7_iv8_p1.png",
+   "machine-2-7_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The level steps up near 147 and again near 162, then gradually declines after 165.",
+    "score": 85
+   },
+   "2": {
+    "observation": "A small bump appears around 163–170, much smaller than the surge around 245–260.",
+    "score": 25
+   },
+   "3": {
+    "observation": "A small rise occurs around 163–175, dwarfed by the later surge around 245–270.",
+    "score": 25
+   },
+   "6": {
+    "observation": "The signal dips around 147–160 and recovers slightly near 163, within a broader gradual trend.",
+    "score": 20
+   },
+   "8": {
+    "observation": "A sharp spike occurs at 144–145, similar to other spikes around 36 and 58.",
+    "score": 75
+   },
+   "10": {
+    "observation": "The signal jumps near 147, steps up again near 162, and then gradually declines.",
+    "score": 95
+   },
+   "13": {
+    "observation": "A distinctive sharp spike peaks at 144–145 and quickly returns to baseline.",
+    "score": 95
+   },
+   "14": {
+    "observation": "A sharp spike appears around 144–146, but larger spikes also occur around 36 and 58.",
+    "score": 70
+   },
+   "15": {
+    "observation": "The signal jumps near 147, rises again near 162, and then gradually declines.",
+    "score": 95
+   },
+   "18": {
+    "observation": "The signal steps up near 147 and 162, followed by a gradual decline.",
+    "score": 92
+   },
+   "20": {
+    "observation": "The signal steps up near 147 and 162, followed by a gradual decline.",
+    "score": 92
+   },
+   "21": {
+    "observation": "The signal steps up near 147 and 162, followed by a gradual decline.",
+    "score": 90
+   },
+   "27": {
+    "observation": "The signal steps up near 147 and 162, followed by a gradual decline.",
+    "score": 92
+   },
+   "30": {
+    "observation": "The signal steps up near 147 and 162, followed by a gradual decline.",
+    "score": 90
+   },
+   "31": {
+    "observation": "The signal rises near 147, stays elevated until about 163, and then drops back.",
+    "score": 70
+   },
+   "33": {
+    "observation": "A brief spike appears near 146, comparable to one near 124 but smaller than the spike near 248.",
+    "score": 55
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 463,
+  "prompt_tokens": 5208,
+  "total_tokens": 5671,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

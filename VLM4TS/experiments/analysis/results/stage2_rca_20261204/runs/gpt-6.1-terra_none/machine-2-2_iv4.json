@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 4,
+  "start": 10974,
+  "end": 11006,
+  "lo": 10574,
+  "step": 3,
+  "n": 278,
+  "candidates": [
+   1,
+   2,
+   10,
+   22,
+   23,
+   25,
+   31,
+   32
+  ],
+  "images": [
+   "machine-2-2_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A sharp peak occurs near index 140, but a larger peak and several similar peaks occur elsewhere.",
+    "score": 25
+   },
+   "2": {
+    "observation": "A double peak appears around indices 136–141, but comparable peaks occur elsewhere.",
+    "score": 20
+   },
+   "10": {
+    "observation": "A large isolated spike occurs at index 128, before the band, with no clear change inside it.",
+    "score": 15
+   },
+   "22": {
+    "observation": "A sharp peak at indices 136–137 is larger than the recurring spikes elsewhere in the row.",
+    "score": 70
+   },
+   "23": {
+    "observation": "A uniquely large, short plateau appears at indices 134–136.",
+    "score": 100
+   },
+   "25": {
+    "observation": "A uniquely large, short plateau appears at indices 134–136.",
+    "score": 100
+   },
+   "31": {
+    "observation": "A uniquely large spike rises at indices 134–136 and quickly returns to baseline.",
+    "score": 100
+   },
+   "32": {
+    "observation": "Two closely spaced pulses appear around indices 139–141, disrupting the otherwise regular pulse spacing.",
+    "score": 45
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 225,
+  "prompt_tokens": 2752,
+  "total_tokens": 2977,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

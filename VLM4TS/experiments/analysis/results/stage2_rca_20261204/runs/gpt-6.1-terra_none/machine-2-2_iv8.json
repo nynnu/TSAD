@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 8,
+  "start": 14043,
+  "end": 14085,
+  "lo": 13643,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   0,
+   2,
+   9,
+   10,
+   18,
+   19,
+   20,
+   21,
+   23,
+   25,
+   27,
+   30,
+   33
+  ],
+  "images": [
+   "machine-2-2_iv8_p1.png",
+   "machine-2-2_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp isolated spike rises at indices 139–140 and immediately returns to baseline.",
+    "score": 98
+   },
+   "2": {
+    "observation": "A narrow peak appears at index 140 and decays over the next few indices, although other peaks occur elsewhere.",
+    "score": 35
+   },
+   "9": {
+    "observation": "A large sharp spike occurs at indices 139–140, with another comparably large spike at index 237.",
+    "score": 90
+   },
+   "10": {
+    "observation": "A large sharp spike occurs at indices 139–140, but similarly prominent spikes also occur at indices 2 and 237.",
+    "score": 85
+   },
+   "18": {
+    "observation": "A sharp spike at indices 139–140 towers over the channel's usual oscillations.",
+    "score": 96
+   },
+   "19": {
+    "observation": "An exceptionally large isolated spike appears at indices 139–140 and rapidly returns to baseline.",
+    "score": 100
+   },
+   "20": {
+    "observation": "A sharp spike at indices 139–140 rises well above the surrounding oscillations and later variation.",
+    "score": 91
+   },
+   "21": {
+    "observation": "A sharp spike at indices 139–140 stands far above the channel's usual oscillations.",
+    "score": 97
+   },
+   "23": {
+    "observation": "A narrow spike at index 140 is substantially taller than the recurring peaks elsewhere.",
+    "score": 85
+   },
+   "25": {
+    "observation": "A narrow spike at index 140 is markedly larger than the small recurring peaks elsewhere.",
+    "score": 88
+   },
+   "27": {
+    "observation": "A sharp spike at indices 139–140 stands above the surrounding oscillations and later variation.",
+    "score": 90
+   },
+   "30": {
+    "observation": "A brief peak at index 140 rises above nearby oscillations but is comparable to later elevated values.",
+    "score": 30
+   },
+   "33": {
+    "observation": "Peaks near indices 136 and 146 follow the regular recurring spike pattern seen throughout the row.",
+    "score": 2
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 384,
+  "prompt_tokens": 4300,
+  "total_tokens": 4684,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

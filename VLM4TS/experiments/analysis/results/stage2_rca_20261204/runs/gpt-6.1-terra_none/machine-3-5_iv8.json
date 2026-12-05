@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 8,
+  "start": 18174,
+  "end": 18224,
+  "lo": 17774,
+  "step": 3,
+  "n": 284,
+  "candidates": [
+   15,
+   16,
+   17,
+   18,
+   20,
+   25,
+   27,
+   30
+  ],
+  "images": [
+   "machine-3-5_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "15": {
+    "observation": "A brief peak at indices 140–141 stands out modestly, but a comparable peak occurs around 199–200.",
+    "score": 35
+   },
+   "16": {
+    "observation": "A small burst occurs around indices 140–142, but much larger spikes occur around 201–203 and 217.",
+    "score": 40
+   },
+   "17": {
+    "observation": "Small peaks occur around indices 141 and 144, but much larger bursts appear around 201–204 and 217–219.",
+    "score": 35
+   },
+   "18": {
+    "observation": "A sharp, prominent spike at indices 140–141 exceeds a broader rise around 197–200.",
+    "score": 96
+   },
+   "20": {
+    "observation": "A sharp, prominent spike at indices 140–141 exceeds a broader rise around 197–200.",
+    "score": 96
+   },
+   "25": {
+    "observation": "No clear change occurs in the band; small dips around 140 and 146 resemble fluctuations elsewhere.",
+    "score": 3
+   },
+   "27": {
+    "observation": "A sharp spike at indices 140–141 is larger than the broader rise around 197–200.",
+    "score": 83
+   },
+   "30": {
+    "observation": "A sharp spike at indices 140–141 is larger than the broader rise around 197–200.",
+    "score": 87
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 264,
+  "prompt_tokens": 2752,
+  "total_tokens": 3016,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

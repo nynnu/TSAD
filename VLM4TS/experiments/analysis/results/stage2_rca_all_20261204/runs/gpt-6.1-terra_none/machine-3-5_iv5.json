@@ -1,0 +1,191 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 5,
+  "start": 16143,
+  "end": 16343,
+  "lo": 15343,
+  "step": 5,
+  "n": 360,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "images": [
+   "machine-3-5_iv5_p1.png",
+   "machine-3-5_iv5_p2.png",
+   "machine-3-5_iv5_p3.png",
+   "machine-3-5_iv5_p4.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp rise around 163–170 is interrupted by deep dips through 193, followed by a persistently high level.",
+    "score": 80
+   },
+   "1": {
+    "observation": "The channel rises sharply around 163–170, with deep dips through 193 before remaining elevated.",
+    "score": 81
+   },
+   "2": {
+    "observation": "The channel rises around 163–171, oscillates with two pronounced dips through 194, and stays elevated afterward.",
+    "score": 80
+   },
+   "3": {
+    "observation": "A rising transition around 160–172 includes broad dips near 177 and 192 before settling at a high level.",
+    "score": 75
+   },
+   "5": {
+    "observation": "After a large drop at 135, the channel recovers by about 165 and briefly dips again near 188.",
+    "score": 40
+   },
+   "6": {
+    "observation": "After a large drop at 135, the channel recovers sharply around 160–168, with a brief dip near 188.",
+    "score": 45
+   },
+   "8": {
+    "observation": "Activity begins around 164 and becomes sustained, though similar or larger fluctuations continue after the band.",
+    "score": 60
+   },
+   "9": {
+    "observation": "A cluster of elevated spikes appears around 168–199, but comparable spikes also occur elsewhere.",
+    "score": 55
+   },
+   "10": {
+    "observation": "Several spikes cluster around 168–183, but larger isolated spikes occur before the band.",
+    "score": 42
+   },
+   "11": {
+    "observation": "Two prominent isolated spikes occur around 172 and 193 against a fluctuating background.",
+    "score": 60
+   },
+   "12": {
+    "observation": "The channel becomes elevated and highly variable around 164–199, with similar activity persisting afterward.",
+    "score": 64
+   },
+   "13": {
+    "observation": "A distinctive large spike occurs around 173–175, with smaller pulses near 182 and 199.",
+    "score": 90
+   },
+   "14": {
+    "observation": "Fluctuations increase around 160–199, but comparable or larger fluctuations persist afterward.",
+    "score": 40
+   },
+   "15": {
+    "observation": "The channel rises abruptly around 170 and shows several deep dips through 193 before remaining elevated.",
+    "score": 80
+   },
+   "16": {
+    "observation": "A concentrated burst of unusually large spikes occurs around 164–180, with little comparable activity elsewhere.",
+    "score": 98
+   },
+   "17": {
+    "observation": "A series of large spikes appears around 164–195, standing out sharply from the otherwise near-zero baseline.",
+    "score": 98
+   },
+   "18": {
+    "observation": "The channel rises into a high plateau around 172–179 and has sharp spikes around 191–194 before settling lower.",
+    "score": 97
+   },
+   "19": {
+    "observation": "A sharp peak around 169 is followed by a raised, irregular plateau through about 182 and a return toward baseline.",
+    "score": 96
+   },
+   "20": {
+    "observation": "The channel rises into a high plateau around 172–179 and has sharp spikes around 191–194 before settling lower.",
+    "score": 97
+   },
+   "21": {
+    "observation": "A sharp peak around 169 is followed by a raised, irregular plateau through about 182 and a return toward baseline.",
+    "score": 96
+   },
+   "22": {
+    "observation": "A burst of spikes occurs around 167–192, including two large peaks, although large spikes also appear around 134–142.",
+    "score": 78
+   },
+   "23": {
+    "observation": "Following a sharp drop at 135 and partial recovery, the channel shows a brief deep dip near 188.",
+    "score": 50
+   },
+   "24": {
+    "observation": "Several discrete spikes occur around 172–192, including two large ones, but similar spikes also occur before the band.",
+    "score": 70
+   },
+   "25": {
+    "observation": "Following a sharp drop at 134–135 and recovery, the channel shows pronounced dips near 172 and 188.",
+    "score": 60
+   },
+   "27": {
+    "observation": "A broad surge peaks around 173–179, followed by sharp oscillations near 191–194 and a lower persistent level.",
+    "score": 96
+   },
+   "29": {
+    "observation": "A few pulses occur around 169–172 and 188, but similar pulses are frequent before the band.",
+    "score": 40
+   },
+   "30": {
+    "observation": "A broad surge peaks around 172–179, followed by sharp spikes near 191–194 and a lower persistent level.",
+    "score": 97
+   },
+   "31": {
+    "observation": "Three isolated spikes occur around 172, 189, and 192, with one similar spike outside the band near 140.",
+    "score": 83
+   },
+   "32": {
+    "observation": "No clear change occurs in the band; the only visible spike is near 33.",
+    "score": 0
+   },
+   "33": {
+    "observation": "The channel continues its frequent oscillations through the band, with a modest reduction in their upper level.",
+    "score": 15
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 950,
+  "prompt_tokens": 9532,
+  "total_tokens": 10482,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 9529,
+   "cached_tokens": 0
+  }
+ }
+}

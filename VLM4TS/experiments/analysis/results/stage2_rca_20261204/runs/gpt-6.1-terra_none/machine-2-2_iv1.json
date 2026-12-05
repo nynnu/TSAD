@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 1,
+  "start": 2089,
+  "end": 2118,
+  "lo": 1689,
+  "step": 3,
+  "n": 277,
+  "candidates": [
+   5,
+   9,
+   10,
+   13,
+   14,
+   15,
+   23,
+   25,
+   32
+  ],
+  "images": [
+   "machine-2-2_iv1_p1.png",
+   "machine-2-2_iv1_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "The gradually rising level drops abruptly to near zero at index 138 and remains low afterward.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A sharp isolated spike occurs at index 137, much larger than the small spikes elsewhere.",
+    "score": 95
+   },
+   "10": {
+    "observation": "A single sharp spike occurs at index 137 against an otherwise flat baseline.",
+    "score": 99
+   },
+   "13": {
+    "observation": "A peak occurs at index 137, but similar peaks recur throughout the row.",
+    "score": 5
+   },
+   "14": {
+    "observation": "Peaks around indices 137–143 are comparable to recurring irregular peaks elsewhere.",
+    "score": 3
+   },
+   "15": {
+    "observation": "The regular pulse pattern continues through the band without a clear change.",
+    "score": 0
+   },
+   "23": {
+    "observation": "A sharp spike at index 137 greatly exceeds the recurring smaller peaks.",
+    "score": 94
+   },
+   "25": {
+    "observation": "A sharp spike at index 137 greatly exceeds the recurring smaller peaks.",
+    "score": 96
+   },
+   "32": {
+    "observation": "The regular pulse pattern continues through the band without a clear change.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 229,
+  "prompt_tokens": 3072,
+  "total_tokens": 3301,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

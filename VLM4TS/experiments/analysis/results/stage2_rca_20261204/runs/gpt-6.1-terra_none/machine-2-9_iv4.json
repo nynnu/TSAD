@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 4,
+  "start": 15565,
+  "end": 15647,
+  "lo": 15165,
+  "step": 3,
+  "n": 294,
+  "candidates": [
+   1,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   20,
+   27
+  ],
+  "images": [
+   "machine-2-9_iv4_p1.png",
+   "machine-2-9_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A small spike appears near index 138, but similar or larger spikes occur elsewhere and the channel otherwise remains near zero.",
+    "score": 5
+   },
+   "8": {
+    "observation": "A dominant spike occurs at index 144, followed by smaller fluctuations through the band and a later spike near 210.",
+    "score": 99
+   },
+   "9": {
+    "observation": "A sharp, isolated peak at index 152 dwarfs the smaller fluctuations that follow.",
+    "score": 98
+   },
+   "11": {
+    "observation": "The channel rises around index 143 and peaks at 152–153, with elevated fluctuations continuing to roughly 223.",
+    "score": 91
+   },
+   "12": {
+    "observation": "Sharp peaks occur at indices 144 and 152–153, followed by smaller intermittent spikes through roughly 220.",
+    "score": 98
+   },
+   "13": {
+    "observation": "A prominent spike at index 144 stands out above the baseline and the smaller later spike near 210.",
+    "score": 96
+   },
+   "14": {
+    "observation": "A sharp peak at index 144 begins a sustained period of elevated, irregular activity lasting until about index 223.",
+    "score": 96
+   },
+   "20": {
+    "observation": "No clear change occurs in the band; the channel remains near its low baseline.",
+    "score": 0
+   },
+   "27": {
+    "observation": "No clear change occurs in the band; the channel remains near its low baseline.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 280,
+  "prompt_tokens": 3072,
+  "total_tokens": 3352,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

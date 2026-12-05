@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 12,
+  "start": 21118,
+  "end": 21149,
+  "lo": 20718,
+  "step": 3,
+  "n": 277,
+  "candidates": [
+   6,
+   9,
+   10,
+   12,
+   18,
+   19,
+   20,
+   23,
+   24,
+   25,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-5_iv12_p1.png",
+   "machine-1-5_iv12_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "A small bump appears around indices 138–139, but similar bumps occur elsewhere and a much larger spike occurs near 191.",
+    "score": 20
+   },
+   "9": {
+    "observation": "No clear change occurs in the band; the row remains near baseline.",
+    "score": 0
+   },
+   "10": {
+    "observation": "No clear change occurs in the band; the row remains near baseline.",
+    "score": 0
+   },
+   "12": {
+    "observation": "No clear change occurs in the band; a small isolated spike follows near index 148.",
+    "score": 0
+   },
+   "18": {
+    "observation": "A small pulse appears near index 140, much weaker than spikes elsewhere in the row.",
+    "score": 12
+   },
+   "19": {
+    "observation": "A small pulse appears near index 140, but much larger spikes occur around 230–238.",
+    "score": 18
+   },
+   "20": {
+    "observation": "A small pulse appears near index 140 amid regular oscillations, with larger spikes elsewhere.",
+    "score": 12
+   },
+   "23": {
+    "observation": "A sharp, prominent pulse rises at indices 137–139 and returns to baseline, although another large spike occurs near 191.",
+    "score": 98
+   },
+   "24": {
+    "observation": "A narrow peak near index 140 rises above the surrounding oscillations, though other peaks occur elsewhere.",
+    "score": 40
+   },
+   "25": {
+    "observation": "A sharp, prominent pulse rises at indices 137–139 and returns to baseline, although another large spike occurs near 191.",
+    "score": 98
+   },
+   "34": {
+    "observation": "The signal drops to a low plateau around indices 134–170, interrupted by a sharp spike near 140; similar low periods and pulses occur elsewhere.",
+    "score": 35
+   },
+   "35": {
+    "observation": "The signal drops to a low plateau around indices 134–170, interrupted by a sharp spike near 140; similar low periods and pulses occur elsewhere.",
+    "score": 35
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 381,
+  "prompt_tokens": 3980,
+  "total_tokens": 4361,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

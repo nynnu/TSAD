@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 14,
+  "start": 13605,
+  "end": 13644,
+  "lo": 13205,
+  "step": 3,
+  "n": 280,
+  "candidates": [
+   0,
+   19,
+   20,
+   21,
+   22,
+   24,
+   27,
+   30,
+   31,
+   34,
+   35,
+   36,
+   37
+  ],
+  "images": [
+   "machine-3-3_iv14_p1.png",
+   "machine-3-3_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A short spike at indices 140–141 rises from the declining local level, but similar or larger spikes occur earlier.",
+    "score": 35
+   },
+   "19": {
+    "observation": "A uniquely large, sharp spike at indices 140–141 quickly falls back by about 144.",
+    "score": 100
+   },
+   "20": {
+    "observation": "A sharp spike at indices 140–141 interrupts the decline, though its peak is comparable to earlier highs.",
+    "score": 70
+   },
+   "21": {
+    "observation": "A sharp spike at indices 140–141 reaches above the earlier highs and quickly recedes.",
+    "score": 82
+   },
+   "22": {
+    "observation": "A prominent, isolated spike at indices 140–141 rises well above earlier values and quickly recedes.",
+    "score": 97
+   },
+   "24": {
+    "observation": "A prominent narrow spike at indices 140–141 rises above earlier highs and falls back by about 145.",
+    "score": 92
+   },
+   "27": {
+    "observation": "A sharp spike at indices 140–141 interrupts the decline, though its peak is comparable to earlier highs.",
+    "score": 70
+   },
+   "30": {
+    "observation": "A sharp spike at indices 140–141 reaches above the earlier highs and quickly recedes.",
+    "score": 80
+   },
+   "31": {
+    "observation": "A prominent narrow spike at indices 140–141 slightly exceeds earlier highs before returning to the declining level.",
+    "score": 88
+   },
+   "34": {
+    "observation": "A prominent isolated spike at indices 140–141 rises above earlier highs and recedes by about 145.",
+    "score": 94
+   },
+   "35": {
+    "observation": "A prominent isolated spike at indices 140–141 rises above earlier highs and recedes by about 145.",
+    "score": 94
+   },
+   "36": {
+    "observation": "A prominent isolated spike at indices 140–141 rises above earlier highs and recedes by about 145.",
+    "score": 94
+   },
+   "37": {
+    "observation": "A prominent isolated spike at indices 140–141 rises above earlier highs and recedes by about 145.",
+    "score": 94
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 406,
+  "prompt_tokens": 4300,
+  "total_tokens": 4706,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

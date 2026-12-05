@@ -1,0 +1,94 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 6,
+  "start": 13848,
+  "end": 13929,
+  "lo": 13448,
+  "step": 3,
+  "n": 294,
+  "candidates": [
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   22,
+   23,
+   25
+  ],
+  "images": [
+   "machine-1-4_iv6_p1.png",
+   "machine-1-4_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "A pronounced, jagged rise occurs around indices 139–159 before dropping back near its prior level at 160.",
+    "score": 90
+   },
+   "8": {
+    "observation": "A cluster of large pulses appears around indices 139–158, well above the usual small oscillations.",
+    "score": 95
+   },
+   "9": {
+    "observation": "No clear change occurs in the band; the largest spike is earlier at index 125.",
+    "score": 0
+   },
+   "10": {
+    "observation": "No clear change occurs in the band; a spike appears earlier at index 125.",
+    "score": 0
+   },
+   "11": {
+    "observation": "A cluster of exceptionally large pulses appears around indices 139–158, with brief drops toward baseline.",
+    "score": 99
+   },
+   "12": {
+    "observation": "Large intermittent pulses appear around indices 139–158, contrasting with the mostly flat baseline.",
+    "score": 94
+   },
+   "14": {
+    "observation": "Very large pulses cluster around indices 139–158, although a substantial isolated spike also occurs near index 44.",
+    "score": 98
+   },
+   "15": {
+    "observation": "Large pulses appear around indices 139–158, clearly exceeding the regular small oscillations elsewhere.",
+    "score": 96
+   },
+   "22": {
+    "observation": "No clear change occurs in the band; the channel remains near the bottom of a broad decline before rising later.",
+    "score": 1
+   },
+   "23": {
+    "observation": "The channel stays on an existing plateau through most of the band, then drops near index 156 to a level also seen elsewhere.",
+    "score": 15
+   },
+   "25": {
+    "observation": "No clear change occurs in the band beyond small fluctuations near indices 139–143.",
+    "score": 3
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 335,
+  "prompt_tokens": 3712,
+  "total_tokens": 4047,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3709,
+   "cached_tokens": 0
+  }
+ }
+}

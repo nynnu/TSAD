@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 13,
+  "start": 20039,
+  "end": 20087,
+  "lo": 19639,
+  "step": 3,
+  "n": 283,
+  "candidates": [
+   8,
+   11,
+   12,
+   14,
+   15,
+   18,
+   33
+  ],
+  "images": [
+   "machine-1-3_iv13_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A narrow spike at index 141 resembles the spike at 88 and smaller peaks in the larger cluster around 183–196.",
+    "score": 30
+   },
+   "11": {
+    "observation": "A narrow spike at index 141 resembles the spike at 88 and peaks in the larger cluster around 183–196.",
+    "score": 30
+   },
+   "12": {
+    "observation": "A narrow spike at index 141 resembles the spike at 88 and peaks in the larger cluster around 183–196.",
+    "score": 30
+   },
+   "14": {
+    "observation": "A narrow spike at index 141 resembles the spike at 88 and peaks in the larger cluster around 183–196.",
+    "score": 30
+   },
+   "15": {
+    "observation": "A narrow spike at index 141 rises above the regular oscillations but resembles the spike at 88 and peaks around 183–196.",
+    "score": 30
+   },
+   "18": {
+    "observation": "A brief peak around index 133 drops back to a relatively steady level through the band, against a broader drifting background.",
+    "score": 60
+   },
+   "33": {
+    "observation": "A sharp, isolated spike at index 132 immediately precedes the band, after which the channel returns to its usual oscillations.",
+    "score": 98
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 253,
+  "prompt_tokens": 2484,
+  "total_tokens": 2737,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

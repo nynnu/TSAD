@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 7,
+  "start": 16201,
+  "end": 16405,
+  "lo": 15385,
+  "step": 5,
+  "n": 368,
+  "candidates": [
+   2,
+   3,
+   9,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   25,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "images": [
+   "machine-1-1_iv7_p1.png",
+   "machine-1-1_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "2": {
+    "observation": "A broad rise begins near 150, peaks around 175–177, and remains elevated with another peak near 200 before falling.",
+    "score": 94
+   },
+   "3": {
+    "observation": "A broad rise peaks around 176–178, stays elevated through a second peak near 200, and then declines.",
+    "score": 94
+   },
+   "9": {
+    "observation": "Only a tiny blip appears near 181, whereas much larger isolated spikes occur outside the band.",
+    "score": 2
+   },
+   "18": {
+    "observation": "The channel rises into the band, spikes sharply near 175–176, and remains elevated until another peak near 200.",
+    "score": 91
+   },
+   "19": {
+    "observation": "The channel rises before the band, peaks near 176 and 200, and drops sharply after 200.",
+    "score": 92
+   },
+   "20": {
+    "observation": "A sustained rise culminates in a sharp peak near 176 and a smaller elevated peak near 198–200.",
+    "score": 95
+   },
+   "21": {
+    "observation": "A sustained rise peaks sharply near 176 and again near 198–200 before dropping.",
+    "score": 96
+   },
+   "23": {
+    "observation": "A moderately elevated, noisy plateau has sharp peaks near 175 and 200, though comparable fluctuations occur elsewhere.",
+    "score": 65
+   },
+   "24": {
+    "observation": "A prominent rise peaks sharply near 176, stays elevated, and peaks again near 200 before dropping.",
+    "score": 99
+   },
+   "25": {
+    "observation": "A moderately elevated, noisy plateau contains peaks near 175 and 200, with fluctuations also present elsewhere.",
+    "score": 65
+   },
+   "28": {
+    "observation": "Three narrow spikes appear near 175, 192, and 198 against an otherwise flat trace, although the displayed scale rounds to zero.",
+    "score": 91
+   },
+   "29": {
+    "observation": "An elevated plateau has a sharp peak near 176 and a smaller peak near 198 before dropping after 200.",
+    "score": 90
+   },
+   "30": {
+    "observation": "A sustained rise peaks sharply near 176 and remains elevated until a second peak near 200.",
+    "score": 96
+   },
+   "31": {
+    "observation": "A strong rise peaks near 176, remains elevated through a second peak near 198–200, and then falls sharply.",
+    "score": 98
+   },
+   "32": {
+    "observation": "Small absolute-value spikes appear near 176 and 200 with an elevated step between them, although smaller activity occurs elsewhere.",
+    "score": 73
+   },
+   "33": {
+    "observation": "Small absolute-value spikes appear near 175, 192, and 198, but a similar isolated spike also occurs near 21.",
+    "score": 70
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 524,
+  "prompt_tokens": 5208,
+  "total_tokens": 5732,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

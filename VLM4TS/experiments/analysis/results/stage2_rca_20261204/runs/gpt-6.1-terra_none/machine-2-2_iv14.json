@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 14,
+  "start": 21192,
+  "end": 21496,
+  "lo": 19976,
+  "step": 7,
+  "n": 391,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   9,
+   10,
+   18,
+   19,
+   20,
+   21,
+   23,
+   25,
+   27,
+   31
+  ],
+  "images": [
+   "machine-2-2_iv14_p1.png",
+   "machine-2-2_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A dominant sharp spike occurs at 186–187, followed by smaller peaks at 204–207; lesser peaks also occur near 145 and 299.",
+    "score": 98
+   },
+   "1": {
+    "observation": "An isolated, very large narrow spike appears at 186–187 against an otherwise nearly flat baseline.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A large spike at 187 decays rapidly through about 190, with no comparable departure elsewhere.",
+    "score": 100
+   },
+   "3": {
+    "observation": "A large spike at 187 decays gradually through about 195, unlike the otherwise nearly flat row.",
+    "score": 100
+   },
+   "5": {
+    "observation": "The level drops abruptly at 187 and recovers gradually beyond the band, although another drop and recovery occurs around 326.",
+    "score": 94
+   },
+   "6": {
+    "observation": "A prominent narrow spike occurs at 186–187, much larger than the smaller fluctuations elsewhere.",
+    "score": 97
+   },
+   "9": {
+    "observation": "A spike near 204 appears within the band, but similar or larger spikes occur frequently elsewhere, notably at 120 and 326.",
+    "score": 20
+   },
+   "10": {
+    "observation": "A spike near 204 appears within the band, but much larger spikes occur at 120, 149 and 326.",
+    "score": 18
+   },
+   "18": {
+    "observation": "A small peak near 186 and a broader cluster at 201–207 appear in the band, but comparable or larger peaks occur near 145 and 298.",
+    "score": 55
+   },
+   "19": {
+    "observation": "A prominent pair of spikes at 204–207 dominates the row, though a smaller similar spike appears near 299.",
+    "score": 88
+   },
+   "20": {
+    "observation": "A small peak near 186 and a cluster at 201–207 appear in the band, with comparable activity near 145 and 298.",
+    "score": 55
+   },
+   "21": {
+    "observation": "A prominent pair of spikes at 204–207 stands well above baseline, though a smaller similar peak occurs near 299.",
+    "score": 86
+   },
+   "23": {
+    "observation": "A sharp spike at 186–187 and a smaller one near 207 appear in the band, but similar spikes occur near 164 and 299.",
+    "score": 65
+   },
+   "25": {
+    "observation": "A sharp spike at 186–187 and a smaller one near 207 appear in the band, but similar spikes occur near 164 and 299.",
+    "score": 65
+   },
+   "27": {
+    "observation": "A strong pair of peaks at 204–207 stands out, though similar smaller peaks occur near 145 and 298–299.",
+    "score": 75
+   },
+   "31": {
+    "observation": "A sharp spike at 186–187 and a smaller peak near 207 appear in the band, but a similar large spike occurs near 164.",
+    "score": 63
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 574,
+  "prompt_tokens": 5208,
+  "total_tokens": 5782,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

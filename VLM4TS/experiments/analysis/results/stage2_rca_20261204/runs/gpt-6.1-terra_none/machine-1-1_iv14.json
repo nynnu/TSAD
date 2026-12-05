@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 14,
+  "start": 20761,
+  "end": 20884,
+  "lo": 20269,
+  "step": 3,
+  "n": 369,
+  "candidates": [
+   0,
+   3,
+   6,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "images": [
+   "machine-1-1_iv14_p1.png",
+   "machine-1-1_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The channel jumps sharply to a high plateau at index 172, remaining elevated through about 260.",
+    "score": 99
+   },
+   "3": {
+    "observation": "No clear change; the channel stays near a low level through the band and rises much later.",
+    "score": 5
+   },
+   "6": {
+    "observation": "No clear change; the gradual rise continues through the band with only a small spike near 184.",
+    "score": 4
+   },
+   "8": {
+    "observation": "A very large spike at 172 and several smaller spikes around 188–202 interrupt an otherwise near-flat baseline.",
+    "score": 99
+   },
+   "9": {
+    "observation": "Small spikes appear near 182 and 200–204, followed by much larger spikes around 225–256.",
+    "score": 65
+   },
+   "11": {
+    "observation": "Repeated spikes begin around 172 and intensify near 200–204, continuing through about 256.",
+    "score": 92
+   },
+   "12": {
+    "observation": "A large spike at 172 and repeated bursts around 188–204 are followed by further large spikes through 256.",
+    "score": 98
+   },
+   "13": {
+    "observation": "A very large spike at 172 and smaller spikes around 188–202 interrupt an otherwise low baseline.",
+    "score": 98
+   },
+   "14": {
+    "observation": "A large spike at 172 and a cluster of prominent spikes around 188–202 stand out from the surrounding baseline.",
+    "score": 97
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 287,
+  "prompt_tokens": 3072,
+  "total_tokens": 3359,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

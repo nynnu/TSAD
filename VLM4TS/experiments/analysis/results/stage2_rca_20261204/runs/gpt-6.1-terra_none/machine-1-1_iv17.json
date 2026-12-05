@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 17,
+  "start": 25147,
+  "end": 25206,
+  "lo": 24747,
+  "step": 3,
+  "n": 287,
+  "candidates": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   19,
+   21,
+   23,
+   25,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "images": [
+   "machine-1-1_iv17_p1.png",
+   "machine-1-1_iv17_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A narrow peak at 142 interrupts a rising trend, but similarly high levels occur earlier in the row.",
+    "score": 55
+   },
+   "2": {
+    "observation": "The already rising series reaches a broad maximum around 139–144 and then declines.",
+    "score": 78
+   },
+   "3": {
+    "observation": "The gradual rise culminates in a broad peak around 140–145 before reversing into a decline.",
+    "score": 76
+   },
+   "5": {
+    "observation": "The elevated series falls through the band and jumps back to its ceiling around 153, with similar elevated levels earlier.",
+    "score": 45
+   },
+   "6": {
+    "observation": "A sharp, exceptional spike peaks at 143–144, followed by a smaller bump around 153.",
+    "score": 99
+   },
+   "19": {
+    "observation": "A narrow peak at 142 stands out atop the broader rise and subsequent decline.",
+    "score": 86
+   },
+   "21": {
+    "observation": "A sharp peak around 141–142 interrupts the broader rise and is followed by a decline.",
+    "score": 87
+   },
+   "23": {
+    "observation": "A very narrow, prominent spike at 144 rises above the elevated local baseline.",
+    "score": 96
+   },
+   "25": {
+    "observation": "A very narrow, prominent spike at 144 rises above the elevated local baseline.",
+    "score": 96
+   },
+   "27": {
+    "observation": "A sharp peak around 141–142 interrupts the broader rise and is followed by a decline.",
+    "score": 87
+   },
+   "28": {
+    "observation": "An isolated one-point spike appears at 142 against an otherwise flat, near-zero series.",
+    "score": 98
+   },
+   "29": {
+    "observation": "A distinct narrow spike at 142 rises well above the surrounding plateau.",
+    "score": 96
+   },
+   "30": {
+    "observation": "A sharp peak around 141–142 interrupts the broader rise and is followed by a decline.",
+    "score": 88
+   },
+   "31": {
+    "observation": "A prominent peak at 141–142 rises above the preceding elevated, uneven plateau and then decays.",
+    "score": 92
+   },
+   "32": {
+    "observation": "A short spike at 142 and a smaller elevated tail through roughly 145 stand out from the low background.",
+    "score": 88
+   },
+   "33": {
+    "observation": "An isolated sharp spike at 142 rises from an otherwise nearly flat, near-zero background.",
+    "score": 98
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 455,
+  "prompt_tokens": 5208,
+  "total_tokens": 5663,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

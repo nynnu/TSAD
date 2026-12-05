@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 3,
+  "start": 11322,
+  "end": 11425,
+  "lo": 10910,
+  "step": 3,
+  "n": 309,
+  "candidates": [
+   1,
+   2,
+   3,
+   8,
+   11,
+   12,
+   14,
+   15,
+   25,
+   29
+  ],
+  "images": [
+   "machine-1-4_iv3_p1.png",
+   "machine-1-4_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A brief peak occurs around indices 153–157, but comparable fluctuations occur later.",
+    "score": 25
+   },
+   "2": {
+    "observation": "The level rises around indices 152–158, but remains elevated afterward and rises higher near the end.",
+    "score": 15
+   },
+   "3": {
+    "observation": "A gradual step up around indices 152–158 is part of a broader level shift that persists beyond the band.",
+    "score": 12
+   },
+   "8": {
+    "observation": "A cluster of large spikes appears at indices 139–170, with a similar isolated spike near 202.",
+    "score": 95
+   },
+   "11": {
+    "observation": "A cluster of exceptionally large spikes appears at indices 139–170, with one comparable isolated spike near 202.",
+    "score": 98
+   },
+   "12": {
+    "observation": "Frequent large spikes appear at indices 139–170 against a mostly zero baseline, with an isolated comparable spike near 202.",
+    "score": 95
+   },
+   "14": {
+    "observation": "A cluster of exceptionally large spikes appears at indices 139–170, with one comparable isolated spike near 202.",
+    "score": 99
+   },
+   "15": {
+    "observation": "A cluster of large spikes appears at indices 139–170 above the regular small pulses, with one similar spike near 202.",
+    "score": 97
+   },
+   "25": {
+    "observation": "Several peaks occur around indices 145–170, but similar or larger fluctuations recur elsewhere.",
+    "score": 15
+   },
+   "29": {
+    "observation": "The otherwise flat series rises in intermittent steps around indices 133–160, including a higher plateau near 153–159.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 325,
+  "prompt_tokens": 3392,
+  "total_tokens": 3717,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 1,
+  "start": 2121,
+  "end": 2227,
+  "lo": 1697,
+  "step": 3,
+  "n": 318,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   14
+  ],
+  "images": [
+   "machine-1-8_iv1_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Around indices 155–170 the level becomes sharply volatile and rises, but similar high levels and drops persist well beyond the band.",
+    "score": 55
+   },
+   "8": {
+    "observation": "A large spike at index 155 and smaller bursts through about 170 stand out, although isolated spikes occur elsewhere.",
+    "score": 90
+   },
+   "9": {
+    "observation": "A cluster of very large spikes at indices 134–142 straddles the band's start, followed by a return to baseline.",
+    "score": 95
+   },
+   "11": {
+    "observation": "A cluster of very large spikes at indices 134–142 straddles the band's start, with only small fluctuations afterward.",
+    "score": 96
+   },
+   "12": {
+    "observation": "Very large spikes at indices 134–142 straddle the band's start, followed by a smaller spike at 155.",
+    "score": 99
+   },
+   "14": {
+    "observation": "Bursts around indices 134–142 and 155–170 stand out somewhat, but comparable spikes appear elsewhere.",
+    "score": 60
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 212,
+  "prompt_tokens": 2164,
+  "total_tokens": 2376,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

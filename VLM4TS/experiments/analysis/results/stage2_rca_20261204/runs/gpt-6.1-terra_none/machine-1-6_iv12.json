@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 12,
+  "start": 6397,
+  "end": 6432,
+  "lo": 5997,
+  "step": 3,
+  "n": 279,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   17,
+   27,
+   30,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv12_p1.png",
+   "machine-1-6_iv12_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike at indices 138–139 follows a brief dip, but a comparable spike occurs near index 20.",
+    "score": 73
+   },
+   "1": {
+    "observation": "A narrow spike at indices 138–139 rises well above all other fluctuations.",
+    "score": 95
+   },
+   "2": {
+    "observation": "A sharp peak at indices 138–140 stands above the broader rises elsewhere.",
+    "score": 91
+   },
+   "3": {
+    "observation": "A peak at indices 139–141 decays gradually and is only moderately larger than earlier broad peaks.",
+    "score": 67
+   },
+   "8": {
+    "observation": "A narrow, exceptional spike occurs at indices 138–139 before quickly returning to baseline.",
+    "score": 97
+   },
+   "9": {
+    "observation": "An isolated, exceptionally large spike at indices 138–139 rises from an otherwise near-zero baseline.",
+    "score": 100
+   },
+   "10": {
+    "observation": "A large spike at indices 138–139 rises from a near-zero baseline, although another sizable spike occurs at index 217.",
+    "score": 90
+   },
+   "11": {
+    "observation": "A sharp peak at index 139 exceeds smaller spikes near indices 20 and 218.",
+    "score": 88
+   },
+   "12": {
+    "observation": "A sharp spike at indices 138–139 stands well above the channel's usual fluctuations.",
+    "score": 94
+   },
+   "14": {
+    "observation": "A sharp spike at indices 138–139 is substantially larger than the earlier spike near index 20.",
+    "score": 94
+   },
+   "17": {
+    "observation": "A single isolated spike occurs at index 138 against an otherwise flat zero baseline.",
+    "score": 99
+   },
+   "27": {
+    "observation": "A sharp dip near index 138 is followed by a rebound and broad peak around indices 140–145.",
+    "score": 83
+   },
+   "30": {
+    "observation": "A sharp dip near index 138 is followed by a rebound and broad peak around indices 140–145.",
+    "score": 83
+   },
+   "31": {
+    "observation": "A pronounced dip at indices 138–139 is followed by a rebound toward a local peak around index 145.",
+    "score": 88
+   },
+   "34": {
+    "observation": "A sharp dip near index 138 is followed by a rebound above the preceding level around indices 140–145.",
+    "score": 82
+   },
+   "35": {
+    "observation": "A sharp dip near index 138 is followed by a rebound above the preceding level around indices 140–145.",
+    "score": 82
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 482,
+  "prompt_tokens": 5208,
+  "total_tokens": 5690,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

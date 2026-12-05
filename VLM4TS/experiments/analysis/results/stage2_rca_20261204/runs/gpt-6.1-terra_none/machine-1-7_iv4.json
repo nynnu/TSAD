@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 4,
+  "start": 5825,
+  "end": 6135,
+  "lo": 4585,
+  "step": 7,
+  "n": 399,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   9,
+   10,
+   12,
+   22,
+   23,
+   24,
+   25,
+   29,
+   32,
+   33
+  ],
+  "images": [
+   "machine-1-7_iv4_p1.png",
+   "machine-1-7_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Sharp peaks at 181 and 187 occur within the band, but an even larger spike and several others appear around 365–376.",
+    "score": 65
+   },
+   "1": {
+    "observation": "A dominant spike at 181 and a smaller peak at 187 stand well above the otherwise low baseline.",
+    "score": 96
+   },
+   "2": {
+    "observation": "A large peak at 181–183 and a smaller peak at 187–188 exceed the much smaller activity elsewhere.",
+    "score": 96
+   },
+   "3": {
+    "observation": "A broad peak begins at 181 and decays through roughly 190, with only a much smaller peak near 365.",
+    "score": 96
+   },
+   "6": {
+    "observation": "The level drops sharply at 187, dips again around 210 and 217, and remains substantially lower after the band.",
+    "score": 94
+   },
+   "8": {
+    "observation": "A large spike at 181 and smaller peaks at 187 and 194 are accompanied by similarly large spikes around 365–376.",
+    "score": 72
+   },
+   "9": {
+    "observation": "An isolated, overwhelmingly dominant spike occurs at 181, with only a tiny follow-up at 187.",
+    "score": 99
+   },
+   "10": {
+    "observation": "A dominant spike at 181 and a smaller spike at 187 stand far above the few minor spikes elsewhere.",
+    "score": 99
+   },
+   "12": {
+    "observation": "A large spike at 181 and smaller peaks at 187 and 194 resemble another cluster of large spikes around 365–376.",
+    "score": 70
+   },
+   "22": {
+    "observation": "The channel is high at the start of the band and declines gradually toward 221, but similar broad swings occur elsewhere.",
+    "score": 15
+   },
+   "23": {
+    "observation": "A sharp drop at 187 is followed by a lower plateau and additional deep dips at 210 and 217.",
+    "score": 98
+   },
+   "24": {
+    "observation": "The channel peaks near 182 and declines toward 221, but comparable broad peaks and declines appear elsewhere.",
+    "score": 15
+   },
+   "25": {
+    "observation": "Sharp downward spikes at 187 and 217 interrupt a high level, followed by a gradual decline.",
+    "score": 82
+   },
+   "29": {
+    "observation": "Distinct upward spikes occur at 181, 187, 210 and 217, with the largest at 187 and little comparable activity elsewhere.",
+    "score": 99
+   },
+   "32": {
+    "observation": "A narrow spike at 206 stands well above the usual near-zero fluctuations and the smaller spike near 351.",
+    "score": 92
+   },
+   "33": {
+    "observation": "A prominent narrow spike at 206 rises above the small fluctuations and minor peaks elsewhere.",
+    "score": 91
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 531,
+  "prompt_tokens": 5208,
+  "total_tokens": 5739,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

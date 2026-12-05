@@ -1,0 +1,94 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 19,
+  "start": 15027,
+  "end": 15068,
+  "lo": 14627,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   0,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   20,
+   29,
+   30,
+   33
+  ],
+  "images": [
+   "machine-1-6_iv19_p1.png",
+   "machine-1-6_iv19_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Sharp peaks at 136 and 141–142 are followed by an elevated plateau, with a similar isolated peak around 256–257.",
+    "score": 72
+   },
+   "8": {
+    "observation": "A peak at 136 and a larger spike at 141–142 stand out, although another large spike occurs at 256–257.",
+    "score": 88
+   },
+   "9": {
+    "observation": "An exceptionally large, narrow spike at 141–142 dominates the otherwise near-flat row.",
+    "score": 100
+   },
+   "10": {
+    "observation": "An exceptionally large spike at 141–142 dominates the row, although a smaller spike appears at 221.",
+    "score": 99
+   },
+   "11": {
+    "observation": "A sharp isolated spike at 136 stands out, but a larger spike occurs at 256–257.",
+    "score": 78
+   },
+   "12": {
+    "observation": "Sharp peaks at 136 and 141–142 stand out, with a comparably large spike at 256–257.",
+    "score": 84
+   },
+   "14": {
+    "observation": "A sharp spike at 136 and a smaller peak at 142 stand out, but a larger spike occurs at 256–257.",
+    "score": 78
+   },
+   "20": {
+    "observation": "The series rises around 143–146 into a short elevated plateau before resuming its decline, amid substantial changes elsewhere.",
+    "score": 40
+   },
+   "29": {
+    "observation": "The series rises steeply around 141–148 and then falls, although a comparable rise occurs around 63–69.",
+    "score": 65
+   },
+   "30": {
+    "observation": "The series rises around 142–147 and then gradually declines, with substantial level changes elsewhere.",
+    "score": 43
+   },
+   "33": {
+    "observation": "A narrow spike at 134 stands out from the local baseline, but similar or larger spikes occur at 32 and 100.",
+    "score": 55
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 373,
+  "prompt_tokens": 3712,
+  "total_tokens": 4085,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3709,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 15,
+  "start": 22283,
+  "end": 22350,
+  "lo": 21883,
+  "step": 3,
+  "n": 289,
+  "candidates": [
+   0,
+   1,
+   2,
+   5,
+   19,
+   20,
+   21,
+   23,
+   24,
+   25,
+   27,
+   28,
+   29,
+   31,
+   32,
+   33
+  ],
+  "images": [
+   "machine-1-1_iv15_p1.png",
+   "machine-1-1_iv15_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The already elevated trace rises to a local maximum around 146–149, then drops sharply near 150.",
+    "score": 76
+   },
+   "1": {
+    "observation": "A noisy elevated trace peaks around 145–146, but comparable spikes occur before and after the band.",
+    "score": 43
+   },
+   "2": {
+    "observation": "The elevated trace forms a broad peak around 141–149, then falls, with another elevated period around 185–195.",
+    "score": 65
+   },
+   "5": {
+    "observation": "The trace stays at its ceiling from about 127–149 and then falls, but another ceiling plateau occurs around 173–188.",
+    "score": 34
+   },
+   "19": {
+    "observation": "The elevated trace climbs to a peak around 146–149 and drops sharply near 150.",
+    "score": 78
+   },
+   "20": {
+    "observation": "The trace rises to pronounced peaks around 146–149 and drops abruptly near 150.",
+    "score": 82
+   },
+   "21": {
+    "observation": "The trace rises to pronounced peaks around 146–149 and drops abruptly near 150.",
+    "score": 84
+   },
+   "23": {
+    "observation": "Sharp spikes around 143 and 147 stand well above the surrounding fluctuations.",
+    "score": 94
+   },
+   "24": {
+    "observation": "The trace reaches pronounced peaks around 146–149, then drops abruptly near 150.",
+    "score": 87
+   },
+   "25": {
+    "observation": "Sharp spikes around 143 and 147 stand well above the surrounding fluctuations.",
+    "score": 93
+   },
+   "27": {
+    "observation": "The trace rises to pronounced peaks around 146–149 and drops abruptly near 150.",
+    "score": 84
+   },
+   "28": {
+    "observation": "Two isolated, very small nonzero spikes appear near 140 and 149 in an otherwise flat trace.",
+    "score": 90
+   },
+   "29": {
+    "observation": "The elevated trace peaks around 140 and 146–149 before falling, although a similar rise occurs around 108–110.",
+    "score": 62
+   },
+   "31": {
+    "observation": "The trace reaches its strongest peak around 146–149 and drops abruptly near 150, with a smaller peak around 185–187.",
+    "score": 88
+   },
+   "32": {
+    "observation": "Several small discrete spikes cluster around 135–149, including the row maximum near 149, though spikes also occur elsewhere.",
+    "score": 56
+   },
+   "33": {
+    "observation": "A distinctive cluster of sharp, very small spikes occurs around 135–149, much larger than fluctuations elsewhere in the row.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 497,
+  "prompt_tokens": 5208,
+  "total_tokens": 5705,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

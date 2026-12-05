@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 2,
+  "start": 3035,
+  "end": 3120,
+  "lo": 2635,
+  "step": 3,
+  "n": 295,
+  "candidates": [
+   1,
+   2,
+   3,
+   8,
+   12,
+   18,
+   19,
+   20,
+   21,
+   27,
+   30,
+   31
+  ],
+  "images": [
+   "machine-1-8_iv2_p1.png",
+   "machine-1-8_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A noisy elevated hump rises around 140–160 and fades by about 175, although a comparable peak occurs near index 5.",
+    "score": 75
+   },
+   "2": {
+    "observation": "A broad elevated hump appears around 140–162 and decays by about 178, with an earlier comparable peak near index 5.",
+    "score": 85
+   },
+   "3": {
+    "observation": "A prominent broad rise begins around 141, peaks at 151–161, and gradually returns toward baseline by about 185.",
+    "score": 96
+   },
+   "8": {
+    "observation": "A sharp isolated spike occurs at index 144, but a larger similar spike appears at index 30.",
+    "score": 60
+   },
+   "12": {
+    "observation": "A sharp isolated spike occurs at index 144, but a larger similar spike appears at index 30.",
+    "score": 55
+   },
+   "18": {
+    "observation": "A sharp rise around 140–143 leads to a high plateau through 160, followed by a drop and gradual decay.",
+    "score": 98
+   },
+   "19": {
+    "observation": "A steep rise around 140–145 produces a somewhat uneven elevated plateau through 160, followed by a decline.",
+    "score": 95
+   },
+   "20": {
+    "observation": "A sharp rise around 140–143 leads to a high plateau through 160, followed by a drop and gradual decay.",
+    "score": 98
+   },
+   "21": {
+    "observation": "A sharp rise around 140–143 leads to a high plateau through 160, followed by a drop and gradual decay.",
+    "score": 99
+   },
+   "27": {
+    "observation": "A sharp rise around 140–143 leads to a high plateau through 160, followed by a drop and gradual decay.",
+    "score": 98
+   },
+   "30": {
+    "observation": "A sharp rise around 140–143 leads to a high plateau through 160, followed by a drop and gradual decay.",
+    "score": 99
+   },
+   "31": {
+    "observation": "A broad step up around 140–147 remains elevated through 160 before falling, although the series also starts at a similarly high level.",
+    "score": 83
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 418,
+  "prompt_tokens": 3980,
+  "total_tokens": 4398,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

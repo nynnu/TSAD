@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 18,
+  "start": 27332,
+  "end": 27389,
+  "lo": 26932,
+  "step": 3,
+  "n": 286,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   18,
+   33
+  ],
+  "images": [
+   "machine-2-9_iv18_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A very sharp, dominant spike occurs at indices 140–141, with a smaller spike at 185.",
+    "score": 99
+   },
+   "9": {
+    "observation": "An isolated narrow spike occurs at index 140 against an otherwise nearly flat row, although its absolute magnitude is small.",
+    "score": 88
+   },
+   "11": {
+    "observation": "A sharp peak occurs at indices 140–141, but a similarly large peak appears around 221.",
+    "score": 65
+   },
+   "12": {
+    "observation": "A dominant narrow spike occurs at indices 140–141, with a much smaller spike around 185.",
+    "score": 98
+   },
+   "13": {
+    "observation": "A dominant narrow spike occurs at indices 140–141, followed by a smaller spike around 185.",
+    "score": 96
+   },
+   "14": {
+    "observation": "A sharp peak occurs at indices 140–141, with several other sizable spikes around 154, 185 and 221.",
+    "score": 87
+   },
+   "18": {
+    "observation": "No clear change occurs in the band; the prominent elevated hump is much earlier, around indices 30–70.",
+    "score": 2
+   },
+   "33": {
+    "observation": "No clear change occurs in the band; fluctuations there resemble those throughout the row.",
+    "score": 1
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 256,
+  "prompt_tokens": 2752,
+  "total_tokens": 3008,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

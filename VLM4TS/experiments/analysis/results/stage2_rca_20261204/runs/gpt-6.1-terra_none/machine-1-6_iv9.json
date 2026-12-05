@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 9,
+  "start": 4960,
+  "end": 4988,
+  "lo": 4560,
+  "step": 3,
+  "n": 276,
+  "candidates": [
+   0,
+   8,
+   9,
+   10,
+   12,
+   20,
+   21,
+   29,
+   30
+  ],
+  "images": [
+   "machine-1-6_iv9_p1.png",
+   "machine-1-6_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike at 137–138 rises from a low baseline, followed by a smaller elevated shoulder, but similar spikes occur near 62 and 202.",
+    "score": 72
+   },
+   "8": {
+    "observation": "A pronounced narrow spike at 137–138 is followed by a modest shoulder, with a similarly large spike at 202–203.",
+    "score": 89
+   },
+   "9": {
+    "observation": "A sharp isolated pulse at 137–138 stands far above the near-zero baseline, although comparable pulses occur at 62 and 202–203.",
+    "score": 91
+   },
+   "10": {
+    "observation": "A sharp pulse at 137–138 rises far above baseline, but similar spikes also occur at 62, 80, and 202.",
+    "score": 87
+   },
+   "12": {
+    "observation": "A pronounced narrow spike at 137–138 is followed by a modest shoulder, with a similarly large spike at 202–203.",
+    "score": 86
+   },
+   "20": {
+    "observation": "After a trough around 133–136, the channel rises around 138–141 and then gradually declines, resembling broader fluctuations elsewhere.",
+    "score": 38
+   },
+   "21": {
+    "observation": "After a trough around 133–136, the channel rises around 138–141 and then gradually declines, resembling broader fluctuations elsewhere.",
+    "score": 39
+   },
+   "29": {
+    "observation": "A sustained rise begins around 137, remains high through the band, and peaks near 144 before declining; a smaller elevated episode occurs near 60–70.",
+    "score": 82
+   },
+   "30": {
+    "observation": "After a trough around 133–136, the channel rises around 138–141 and then gradually declines, with a similar elevated episode near 65–72.",
+    "score": 40
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 357,
+  "prompt_tokens": 3072,
+  "total_tokens": 3429,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

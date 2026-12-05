@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 10,
+  "start": 8767,
+  "end": 8890,
+  "lo": 8275,
+  "step": 3,
+  "n": 369,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   9,
+   11,
+   14,
+   16,
+   19,
+   23,
+   24,
+   25,
+   29,
+   33
+  ],
+  "images": [
+   "machine-1-7_iv10_p1.png",
+   "machine-1-7_iv10_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike at 180 stands out, although a larger similar spike occurs near 98.",
+    "score": 85
+   },
+   "1": {
+    "observation": "A sharp spike at 180 and a smaller one at 202 appear, but a larger spike occurs near 98.",
+    "score": 87
+   },
+   "2": {
+    "observation": "A spike at 180 decays over several indices, resembling a larger event near 98–103.",
+    "score": 79
+   },
+   "3": {
+    "observation": "A rise at 180 decays gradually through the band, resembling a larger rise and decay near 98.",
+    "score": 73
+   },
+   "6": {
+    "observation": "The channel drops abruptly at 180 and only partly recovers, remaining at a lower level afterward.",
+    "score": 96
+   },
+   "8": {
+    "observation": "A sharp spike at 180 stands well above typical fluctuations, though a larger spike occurs near 98.",
+    "score": 90
+   },
+   "9": {
+    "observation": "A small spike at 180 is visible against an almost flat baseline, but is dwarfed by the spike near 98.",
+    "score": 61
+   },
+   "11": {
+    "observation": "The largest spike occurs at 180, followed by a smaller spike at 202 amid recurring fluctuations.",
+    "score": 94
+   },
+   "14": {
+    "observation": "The largest spike occurs at 180, with a smaller spike at 202 amid recurring fluctuations.",
+    "score": 96
+   },
+   "16": {
+    "observation": "An isolated spike at 193 matches another at 144 and is smaller than the spike near 9.",
+    "score": 30
+   },
+   "19": {
+    "observation": "There is no clear change at 180; modest fluctuations and a later decline resemble behavior elsewhere.",
+    "score": 5
+   },
+   "23": {
+    "observation": "A steep drop at 180 is followed by gradual partial recovery and a sustained lower level.",
+    "score": 98
+   },
+   "24": {
+    "observation": "There is no clear change at 180; modest fluctuations and a later decline resemble behavior elsewhere.",
+    "score": 5
+   },
+   "25": {
+    "observation": "A sharp drop at 180 partially recovers over the following indices, leaving the channel below its preceding level.",
+    "score": 90
+   },
+   "29": {
+    "observation": "An exceptionally large isolated spike at 180 dwarfs all other fluctuations.",
+    "score": 100
+   },
+   "33": {
+    "observation": "No clear change occurs in the band beyond the channel's usual noisy fluctuations.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 474,
+  "prompt_tokens": 5208,
+  "total_tokens": 5682,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

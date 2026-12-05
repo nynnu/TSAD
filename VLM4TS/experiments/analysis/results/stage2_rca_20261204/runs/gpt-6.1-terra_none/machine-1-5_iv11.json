@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 11,
+  "start": 20975,
+  "end": 21023,
+  "lo": 20575,
+  "step": 3,
+  "n": 283,
+  "candidates": [
+   0,
+   6,
+   10,
+   18,
+   20,
+   27,
+   30
+  ],
+  "images": [
+   "machine-1-5_iv11_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A small, sharp spike occurs at index 142, but a much larger excursion occurs at 238–240.",
+    "score": 40
+   },
+   "6": {
+    "observation": "A modest rise and plateau around indices 137–149 resembles other elevations and is dwarfed by the spike at 238–240.",
+    "score": 30
+   },
+   "10": {
+    "observation": "No clear change occurs in the band; isolated spikes appear elsewhere, notably at 84 and 158.",
+    "score": 0
+   },
+   "18": {
+    "observation": "A small rise around 137 is followed by a pronounced, isolated spike at 142, substantially larger than excursions elsewhere.",
+    "score": 100
+   },
+   "20": {
+    "observation": "A small rise around 137 is followed by a dominant sharp spike at 142, with smaller spikes elsewhere.",
+    "score": 98
+   },
+   "27": {
+    "observation": "A sharp peak at 142 stands above the usual oscillations, although similar smaller peaks occur elsewhere.",
+    "score": 55
+   },
+   "30": {
+    "observation": "A sharp peak at 142 stands above the usual oscillations, but comparable peaks occur elsewhere.",
+    "score": 50
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 230,
+  "prompt_tokens": 2484,
+  "total_tokens": 2714,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

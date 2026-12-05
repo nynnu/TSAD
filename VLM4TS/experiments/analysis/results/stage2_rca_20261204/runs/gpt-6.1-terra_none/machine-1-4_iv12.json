@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 12,
+  "start": 20184,
+  "end": 20234,
+  "lo": 19784,
+  "step": 3,
+  "n": 284,
+  "candidates": [
+   8,
+   11,
+   12,
+   14,
+   15
+  ],
+  "images": [
+   "machine-1-4_iv12_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A large peak at 137 is followed by several spikes through 149, with smaller isolated spikes also at 104 and 280.",
+    "score": 85
+   },
+   "11": {
+    "observation": "A sharp peak at 137 and repeated large spikes through 149 stand well above baseline, although isolated spikes also occur at 104 and 280.",
+    "score": 95
+   },
+   "12": {
+    "observation": "A peak at 137 is followed by several spikes through 149, while isolated spikes of similar size occur at 104 and 280.",
+    "score": 85
+   },
+   "14": {
+    "observation": "A very large peak at 137 and repeated spikes through 149 dominate the row, despite isolated large spikes at 104 and 280.",
+    "score": 98
+   },
+   "15": {
+    "observation": "A sharp peak at 137 is followed by several spikes through 149, interrupting the regular small oscillations; isolated spikes also occur at 104 and 280.",
+    "score": 90
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 203,
+  "prompt_tokens": 1844,
+  "total_tokens": 2047,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1841,
+   "cached_tokens": 0
+  }
+ }
+}

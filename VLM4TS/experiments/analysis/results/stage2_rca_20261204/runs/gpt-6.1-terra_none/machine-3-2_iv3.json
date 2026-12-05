@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-2",
+  "interval": 3,
+  "start": 21245,
+  "end": 21282,
+  "lo": 20845,
+  "step": 3,
+  "n": 279,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   18
+  ],
+  "images": [
+   "machine-3-2_iv3_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Around indices 136–140 the signal drops to its floor, then jumps sharply to a sustained higher level near 141–145.",
+    "score": 96
+   },
+   "1": {
+    "observation": "The signal rises around 131–135, drops to its floor near 137–140, and jumps to a higher level around 141–145.",
+    "score": 87
+   },
+   "2": {
+    "observation": "A rise around 132–135 is followed by a dip near 137–140 and a recovery to a higher level around 142–145.",
+    "score": 68
+   },
+   "3": {
+    "observation": "The signal rises around 132–135, dips near 138–140, and resumes a gradual rise through 145, resembling other smooth fluctuations.",
+    "score": 36
+   },
+   "18": {
+    "observation": "The signal falls to its floor around 136–140, then surges sharply near 141–143 and settles at a higher level.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 202,
+  "prompt_tokens": 1844,
+  "total_tokens": 2046,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1841,
+   "cached_tokens": 0
+  }
+ }
+}

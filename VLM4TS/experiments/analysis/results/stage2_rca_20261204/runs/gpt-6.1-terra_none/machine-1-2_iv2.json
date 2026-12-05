@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 2,
+  "start": 5826,
+  "end": 6008,
+  "lo": 5098,
+  "step": 5,
+  "n": 328,
+  "candidates": [
+   2,
+   4,
+   5,
+   6,
+   11,
+   12,
+   14,
+   16,
+   17,
+   19,
+   23,
+   25,
+   31,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-2_iv2_p1.png",
+   "machine-1-2_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "2": {
+    "observation": "Sharp peaks occur near 146 and 164, although a comparable larger burst occurs around 266–273.",
+    "score": 65
+   },
+   "4": {
+    "observation": "The level steps down around 158 and 164, remaining low until about 195.",
+    "score": 70
+   },
+   "5": {
+    "observation": "The channel drops around 143 and oscillates sharply around 157–175, but similar low and volatile periods occur elsewhere.",
+    "score": 40
+   },
+   "6": {
+    "observation": "A burst of elevated oscillations appears around 157–174, although elevated values also persist after about 217.",
+    "score": 65
+   },
+   "11": {
+    "observation": "A distinctive high plateau appears around 165–175 before dropping back.",
+    "score": 95
+   },
+   "12": {
+    "observation": "A sustained near-maximum plateau appears around 165–175, unlike the isolated peaks elsewhere.",
+    "score": 98
+   },
+   "14": {
+    "observation": "Large spikes occur near 146 and 176–177, with smaller spikes also appearing elsewhere.",
+    "score": 75
+   },
+   "16": {
+    "observation": "Small isolated spikes occur near 167 and 180, but larger spikes occur elsewhere.",
+    "score": 10
+   },
+   "17": {
+    "observation": "Large isolated spikes occur near 157 and 164, though a similarly large spike occurs near 77.",
+    "score": 65
+   },
+   "19": {
+    "observation": "Small spikes appear around 160–175, but much larger spikes occur before the band, especially near 140.",
+    "score": 20
+   },
+   "23": {
+    "observation": "A concentrated burst around 157–169 peaks sharply at 164, above fluctuations elsewhere.",
+    "score": 90
+   },
+   "25": {
+    "observation": "A concentrated burst around 157–169 peaks sharply at 164, above fluctuations elsewhere.",
+    "score": 90
+   },
+   "31": {
+    "observation": "A cluster of spikes around 157–174 includes two unusually large peaks at 157 and 164.",
+    "score": 90
+   },
+   "33": {
+    "observation": "A burst of spikes around 157–173 peaks distinctly at 164, above the channel's other fluctuations.",
+    "score": 90
+   },
+   "34": {
+    "observation": "A dense cluster of full-height pulses occurs around 157–168, unlike the sparse smaller pulses elsewhere.",
+    "score": 98
+   },
+   "35": {
+    "observation": "A dense cluster of full-height pulses occurs around 157–168, unlike the sparse smaller pulses elsewhere.",
+    "score": 98
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 477,
+  "prompt_tokens": 5208,
+  "total_tokens": 5685,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 9,
+  "start": 16423,
+  "end": 16519,
+  "lo": 16023,
+  "step": 3,
+  "n": 299,
+  "candidates": [
+   0,
+   2,
+   6,
+   9,
+   10,
+   11,
+   12,
+   18,
+   23,
+   25,
+   29,
+   31
+  ],
+  "images": [
+   "machine-1-5_iv9_p1.png",
+   "machine-1-5_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A brief spike at indices 138–139 rises above the usual oscillating level, followed by a return to baseline.",
+    "score": 55
+   },
+   "2": {
+    "observation": "A small bump around index 152 occurs amid similar or larger fluctuations elsewhere.",
+    "score": 10
+   },
+   "6": {
+    "observation": "A sharp peak at index 139 stands out locally, but comparable peaks occur around indices 57 and 293–298.",
+    "score": 55
+   },
+   "9": {
+    "observation": "A sharp spike at index 161 is the largest in the row, though several similar spikes occur earlier.",
+    "score": 60
+   },
+   "10": {
+    "observation": "A sharp spike at index 161 is slightly larger than several similar earlier spikes.",
+    "score": 50
+   },
+   "11": {
+    "observation": "A prominent isolated spike at index 161 greatly exceeds the smaller fluctuations elsewhere.",
+    "score": 90
+   },
+   "12": {
+    "observation": "A very large narrow spike at index 161 dwarfs the smaller recurring spikes elsewhere.",
+    "score": 95
+   },
+   "18": {
+    "observation": "A spike at indices 137–139 is followed by a drop to a lower, less oscillatory level that persists beyond the band.",
+    "score": 75
+   },
+   "23": {
+    "observation": "An exceptionally large narrow spike at indices 138–139 dominates the row, with a much smaller bump at 161.",
+    "score": 100
+   },
+   "25": {
+    "observation": "An exceptionally large narrow spike at indices 138–139 dominates the row, with a much smaller bump at 161.",
+    "score": 100
+   },
+   "29": {
+    "observation": "A solitary sharp spike at index 138 interrupts an otherwise flat series.",
+    "score": 100
+   },
+   "31": {
+    "observation": "A sharp spike at indices 138–139 is substantially larger than other fluctuations in the row.",
+    "score": 90
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 360,
+  "prompt_tokens": 3980,
+  "total_tokens": 4340,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

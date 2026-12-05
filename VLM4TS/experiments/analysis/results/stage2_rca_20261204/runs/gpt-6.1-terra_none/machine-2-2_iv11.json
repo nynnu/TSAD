@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 11,
+  "start": 14942,
+  "end": 14989,
+  "lo": 14542,
+  "step": 3,
+  "n": 283,
+  "candidates": [
+   1,
+   2,
+   3,
+   22,
+   23,
+   25,
+   32
+  ],
+  "images": [
+   "machine-2-2_iv11_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A sharp, unusually tall spike occurs at indices 140–141, returning rapidly to baseline.",
+    "score": 98
+   },
+   "2": {
+    "observation": "A prominent peak at indices 140–141 is followed by a short decay through about index 146.",
+    "score": 95
+   },
+   "3": {
+    "observation": "A small bump appears around indices 140–145, but it is much smaller than the initial decay at the start of the row.",
+    "score": 45
+   },
+   "22": {
+    "observation": "Small pulses around indices 135–138 resemble recurring pulses elsewhere in the row.",
+    "score": 10
+   },
+   "23": {
+    "observation": "No clear change occurs in the band; the dominant spikes are around indices 79–80 and 87.",
+    "score": 2
+   },
+   "25": {
+    "observation": "No clear change occurs in the band; the dominant spikes are around indices 79–80 and 87.",
+    "score": 2
+   },
+   "32": {
+    "observation": "An unusually tall spike at index 132 immediately precedes the band, while the spikes within it resemble the regular periodic pulses.",
+    "score": 75
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 226,
+  "prompt_tokens": 2484,
+  "total_tokens": 2710,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

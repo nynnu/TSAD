@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 14,
+  "start": 23285,
+  "end": 23360,
+  "lo": 22885,
+  "step": 3,
+  "n": 271,
+  "candidates": [
+   1,
+   4,
+   11,
+   12,
+   16,
+   17,
+   20,
+   21,
+   27,
+   30
+  ],
+  "images": [
+   "machine-1-7_iv14_p1.png",
+   "machine-1-7_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A brief spike at index 132 precedes the band, but comparable or larger spikes occur earlier.",
+    "score": 25
+   },
+   "4": {
+    "observation": "The previously flat level steps down at approximately indices 134, 145 and 150, with further steps later.",
+    "score": 75
+   },
+   "11": {
+    "observation": "A pronounced elevated burst begins around index 145, peaks repeatedly at 147–154, and remains elevated until about 173.",
+    "score": 95
+   },
+   "12": {
+    "observation": "A spike at index 152 occurs within the band, but similar or larger spikes occur at several other times.",
+    "score": 25
+   },
+   "16": {
+    "observation": "A single isolated spike at index 142 interrupts an otherwise flat zero baseline.",
+    "score": 95
+   },
+   "17": {
+    "observation": "A short pulse at indices 148–149 occurs in the band, but similar pulses also appear around 130 and 194–204.",
+    "score": 40
+   },
+   "20": {
+    "observation": "The level drops around indices 148–150 and continues declining afterward, although a larger temporary dip occurs around 32–45.",
+    "score": 60
+   },
+   "21": {
+    "observation": "The level drops around indices 148–150 and continues declining afterward, although a larger temporary dip occurs around 32–45.",
+    "score": 60
+   },
+   "27": {
+    "observation": "The level drops around indices 148–150 and continues declining afterward, although a larger temporary dip occurs around 32–45.",
+    "score": 60
+   },
+   "30": {
+    "observation": "The level drops around indices 148–150 and continues declining afterward, although a larger temporary dip occurs around 32–45.",
+    "score": 60
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 339,
+  "prompt_tokens": 3392,
+  "total_tokens": 3731,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

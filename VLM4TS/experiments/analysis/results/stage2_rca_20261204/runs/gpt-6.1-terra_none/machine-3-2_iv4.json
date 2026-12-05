@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-2",
+  "interval": 4,
+  "start": 21348,
+  "end": 21405,
+  "lo": 20948,
+  "step": 3,
+  "n": 286,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   12,
+   13,
+   18,
+   20
+  ],
+  "images": [
+   "machine-3-2_iv4_p1.png",
+   "machine-3-2_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Repeated sharp drops toward the minimum occur around indices 135–138, 141, and 151, although other deep drops occur later.",
+    "score": 80
+   },
+   "1": {
+    "observation": "The signal plunges around indices 136–139 and 151, with a brief recovery between them; similar dips occur near 188–197.",
+    "score": 75
+   },
+   "2": {
+    "observation": "A pronounced dip occurs around indices 136–140, followed by a rebound and another dip near 151; a comparable dip occurs near 197.",
+    "score": 68
+   },
+   "3": {
+    "observation": "A modest dip around indices 137–140 is followed by a recovery, resembling other fluctuations in the row.",
+    "score": 30
+   },
+   "8": {
+    "observation": "A sharp spike occurs at index 143, but comparable or larger spikes occur around 191–195 and 283.",
+    "score": 65
+   },
+   "9": {
+    "observation": "A narrow spike occurs around index 135, with other spikes earlier in the row.",
+    "score": 45
+   },
+   "12": {
+    "observation": "A sharp spike occurs at index 143, but comparable or larger spikes occur around 191–195 and later in the row.",
+    "score": 65
+   },
+   "13": {
+    "observation": "A very large narrow spike occurs at index 143, standing out except for a similarly large spike near 283.",
+    "score": 88
+   },
+   "18": {
+    "observation": "The signal drops to near its minimum around indices 135–138, 141, and 151, with sharp rebounds between the drops.",
+    "score": 90
+   },
+   "20": {
+    "observation": "A sustained low segment around indices 135–140 is followed by a rebound and further dips near 146 and 151; other dips occur around 188–195.",
+    "score": 82
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 363,
+  "prompt_tokens": 3392,
+  "total_tokens": 3755,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

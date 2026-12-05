@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 14,
+  "start": 22051,
+  "end": 22111,
+  "lo": 21651,
+  "step": 3,
+  "n": 287,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   8,
+   10,
+   14,
+   18,
+   19,
+   20,
+   21,
+   23,
+   25,
+   27,
+   30
+  ],
+  "images": [
+   "machine-1-5_iv14_p1.png",
+   "machine-1-5_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp, isolated spike occurs at indices 140–141 before the channel returns to its usual level.",
+    "score": 96
+   },
+   "1": {
+    "observation": "A brief peak at indices 140–141 rises above the noisy baseline, though a similar peak occurs near 183.",
+    "score": 42
+   },
+   "2": {
+    "observation": "A peak at indices 140–142 stands out from the baseline, but a smaller similar rise occurs near 183.",
+    "score": 55
+   },
+   "3": {
+    "observation": "A broad peak begins around index 140 and decays through 150, with a smaller sustained rise around 183–200.",
+    "score": 58
+   },
+   "6": {
+    "observation": "The channel drops sharply around indices 136–142, then jumps to a sustained high level from about 143 to 160.",
+    "score": 92
+   },
+   "8": {
+    "observation": "A large spike occurs at index 147, but comparable recurring spikes appear throughout the row.",
+    "score": 15
+   },
+   "10": {
+    "observation": "There is no clear change in the band; much larger isolated spikes occur near indices 40 and 205.",
+    "score": 2
+   },
+   "14": {
+    "observation": "A large spike occurs at index 147, but similar recurring spikes appear elsewhere in the row.",
+    "score": 15
+   },
+   "18": {
+    "observation": "A small rise near 136 precedes a prominent isolated spike at indices 139–141.",
+    "score": 99
+   },
+   "19": {
+    "observation": "A sharp isolated spike at index 141 is followed by a smaller elevation around indices 152–158.",
+    "score": 97
+   },
+   "20": {
+    "observation": "A pronounced spike at indices 139–141 interrupts the otherwise regular oscillations.",
+    "score": 95
+   },
+   "21": {
+    "observation": "A sharp spike at indices 140–141 interrupts the regular oscillations, with a smaller bump near 152.",
+    "score": 93
+   },
+   "23": {
+    "observation": "An exceptionally sharp isolated spike occurs at index 141, following a smaller rise at 140.",
+    "score": 99
+   },
+   "25": {
+    "observation": "An exceptionally sharp isolated spike occurs at index 141, following a smaller rise at 140.",
+    "score": 99
+   },
+   "27": {
+    "observation": "A prominent spike at indices 140–141 interrupts the regular oscillations.",
+    "score": 90
+   },
+   "30": {
+    "observation": "A brief peak at indices 140–141 rises noticeably above the regular oscillations.",
+    "score": 83
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 484,
+  "prompt_tokens": 5208,
+  "total_tokens": 5692,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

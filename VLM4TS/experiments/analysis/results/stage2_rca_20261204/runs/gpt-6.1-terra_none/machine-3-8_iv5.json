@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 5,
+  "start": 14744,
+  "end": 14783,
+  "lo": 14344,
+  "step": 3,
+  "n": 280,
+  "candidates": [
+   14,
+   22,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-3-8_iv5_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "14": {
+    "observation": "No clear change; rapid oscillations continue through indices 133–146 much as elsewhere.",
+    "score": 0
+   },
+   "22": {
+    "observation": "The channel rises sharply around indices 133–141 to a unique peak, then drops rapidly by about 145.",
+    "score": 100
+   },
+   "31": {
+    "observation": "The channel begins rising near the end of the band and climbs sharply around indices 146–155, remaining elevated afterward.",
+    "score": 75
+   },
+   "34": {
+    "observation": "The channel reaches a low around indices 137–141, then reverses sharply upward through about index 148.",
+    "score": 90
+   },
+   "35": {
+    "observation": "The channel reaches a low around indices 138–141, then reverses sharply upward through about index 148.",
+    "score": 90
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 167,
+  "prompt_tokens": 1844,
+  "total_tokens": 2011,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 1841,
+   "cached_tokens": 0
+  }
+ }
+}

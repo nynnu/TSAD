@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 14,
+  "start": 21393,
+  "end": 21443,
+  "lo": 20993,
+  "step": 3,
+  "n": 284,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   14,
+   15,
+   30
+  ],
+  "images": [
+   "machine-1-4_iv14_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A sharp isolated spike at index 142 rises well above the usual small periodic peaks.",
+    "score": 88
+   },
+   "9": {
+    "observation": "No clear change in the band; isolated spikes occur elsewhere.",
+    "score": 0
+   },
+   "11": {
+    "observation": "A sharp spike at index 142 greatly exceeds the fluctuations seen elsewhere.",
+    "score": 98
+   },
+   "12": {
+    "observation": "A spike at index 142 is about three times the height of the occasional smaller spikes, including one at 136.",
+    "score": 80
+   },
+   "14": {
+    "observation": "An exceptionally large, isolated spike at index 142 towers over the usual periodic peaks.",
+    "score": 100
+   },
+   "15": {
+    "observation": "A sharp spike at index 142 stands well above the otherwise regular periodic peaks.",
+    "score": 94
+   },
+   "30": {
+    "observation": "The preceding gradual rise levels off around indices 130–150, without a distinct spike at 142.",
+    "score": 15
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 195,
+  "prompt_tokens": 2484,
+  "total_tokens": 2679,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

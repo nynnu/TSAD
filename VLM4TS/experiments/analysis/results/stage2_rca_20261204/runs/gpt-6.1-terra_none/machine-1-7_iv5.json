@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 5,
+  "start": 7108,
+  "end": 7177,
+  "lo": 6708,
+  "step": 3,
+  "n": 290,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   15,
+   19,
+   20,
+   23,
+   24,
+   27
+  ],
+  "images": [
+   "machine-1-7_iv5_p1.png",
+   "machine-1-7_iv5_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A dominant sharp spike occurs at 145, followed by smaller peaks around 148–151.",
+    "score": 98
+   },
+   "1": {
+    "observation": "A sharp peak at 145 is substantially larger than the other spikes in the row.",
+    "score": 90
+   },
+   "2": {
+    "observation": "A prominent peak at 145–146 decays over the following few indices and exceeds similar bumps elsewhere.",
+    "score": 87
+   },
+   "3": {
+    "observation": "A broad peak begins at 145 and decays through about 160, larger than similar rises near 102, 214 and 250.",
+    "score": 83
+   },
+   "8": {
+    "observation": "A cluster of large spikes occurs at 145–151, although comparably large individual spikes recur near 167 and 223.",
+    "score": 78
+   },
+   "9": {
+    "observation": "Several small spikes occur around 134–145, but spikes also appear throughout the row.",
+    "score": 25
+   },
+   "11": {
+    "observation": "A cluster of peaks appears around 134–151, with similarly large peaks elsewhere near 167 and 223.",
+    "score": 58
+   },
+   "12": {
+    "observation": "A cluster of large spikes occurs at 145–151, although comparably large individual spikes recur near 167 and 223.",
+    "score": 78
+   },
+   "13": {
+    "observation": "A dominant two-index peak at 145–146 is followed by smaller spikes around 148–151; later spikes are much smaller.",
+    "score": 94
+   },
+   "14": {
+    "observation": "Several peaks appear around 145–151, but similarly large peaks occur near 167 and 223.",
+    "score": 57
+   },
+   "15": {
+    "observation": "A striking isolated spike at 145–146 greatly exceeds the small spikes elsewhere.",
+    "score": 99
+   },
+   "19": {
+    "observation": "The elevated level drops sharply around 140–145, remains depressed through about 156, and recovers by roughly 170.",
+    "score": 88
+   },
+   "20": {
+    "observation": "The elevated level drops sharply around 140–145, remains depressed through about 156, and recovers by roughly 170.",
+    "score": 88
+   },
+   "23": {
+    "observation": "A modest dip and fluctuations occur around 143–157, but similar variations appear elsewhere.",
+    "score": 28
+   },
+   "24": {
+    "observation": "The elevated level drops sharply around 140–145, remains depressed through about 156, and recovers by roughly 170.",
+    "score": 88
+   },
+   "27": {
+    "observation": "The elevated level drops sharply around 140–145, remains depressed through about 156, and recovers by roughly 170.",
+    "score": 88
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 520,
+  "prompt_tokens": 5208,
+  "total_tokens": 5728,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

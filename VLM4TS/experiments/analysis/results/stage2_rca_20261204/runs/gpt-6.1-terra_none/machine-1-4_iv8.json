@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 8,
+  "start": 16217,
+  "end": 16302,
+  "lo": 15817,
+  "step": 3,
+  "n": 295,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   11,
+   12,
+   14,
+   15,
+   19,
+   20,
+   21,
+   22,
+   27,
+   29,
+   30
+  ],
+  "images": [
+   "machine-1-4_iv8_p1.png",
+   "machine-1-4_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A pronounced surge peaks around indices 143–146, drops sharply at 147, and briefly rebounds around 150–153.",
+    "score": 99
+   },
+   "1": {
+    "observation": "A sharp, noisy rise peaks at index 146 and falls abruptly around 147, with a smaller rebound near 151–153.",
+    "score": 92
+   },
+   "2": {
+    "observation": "A distinct narrow peak rises around indices 140–146 and falls rapidly by 149.",
+    "score": 94
+   },
+   "3": {
+    "observation": "A smooth peak centered around index 146 rises above the preceding trend and decays through the rest of the band.",
+    "score": 88
+   },
+   "8": {
+    "observation": "An isolated spike at index 156 is substantially taller than the recurring pulses elsewhere.",
+    "score": 85
+   },
+   "11": {
+    "observation": "A very large isolated spike at index 156 stands out from the smaller recurring oscillations.",
+    "score": 99
+   },
+   "12": {
+    "observation": "A spike at index 156 is roughly three times the height of the channel's usual pulses.",
+    "score": 88
+   },
+   "14": {
+    "observation": "A very large isolated spike at index 156 dwarfs the recurring pulses elsewhere.",
+    "score": 99
+   },
+   "15": {
+    "observation": "An isolated spike at index 156 is much taller than the otherwise regular pulses.",
+    "score": 97
+   },
+   "19": {
+    "observation": "A pronounced surge peaks around indices 143–146, drops sharply at 147, and rebounds around 150–153.",
+    "score": 98
+   },
+   "20": {
+    "observation": "A peak at indices 143–146 interrupts a broader rise, followed by a sharp drop and smaller rebound around 150–153.",
+    "score": 88
+   },
+   "21": {
+    "observation": "A peak at indices 143–146 interrupts a broader rise, followed by a sharp drop and smaller rebound around 150–153.",
+    "score": 90
+   },
+   "22": {
+    "observation": "A peak around indices 143–146 and abrupt drop at 147 stand out moderately against the broader rise and decline.",
+    "score": 82
+   },
+   "27": {
+    "observation": "A peak at indices 143–146 interrupts a broader rise, followed by a sharp drop and smaller rebound around 150–153.",
+    "score": 88
+   },
+   "29": {
+    "observation": "A small brief step near indices 138–140 is less prominent than the fluctuations around indices 54–83.",
+    "score": 5
+   },
+   "30": {
+    "observation": "A peak at indices 143–146 interrupts a broader rise, followed by a sharp drop and smaller rebound around 150–153.",
+    "score": 86
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 514,
+  "prompt_tokens": 5208,
+  "total_tokens": 5722,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

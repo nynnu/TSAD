@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 1,
+  "start": 4961,
+  "end": 5004,
+  "lo": 4561,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   6,
+   8,
+   9,
+   11,
+   13,
+   14,
+   23,
+   25
+  ],
+  "images": [
+   "machine-2-7_iv1_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "The channel jumps upward around index 133 and then eases down, although similar level changes occur elsewhere.",
+    "score": 55
+   },
+   "8": {
+    "observation": "A uniquely large, narrow spike occurs at index 141.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A narrow isolated spike appears at index 136 against an otherwise nearly flat baseline.",
+    "score": 94
+   },
+   "11": {
+    "observation": "A sharp spike occurs at index 141, but comparable spikes and substantial noise appear elsewhere.",
+    "score": 55
+   },
+   "13": {
+    "observation": "A uniquely large, narrow spike occurs at index 141, followed by a slightly lower baseline.",
+    "score": 99
+   },
+   "14": {
+    "observation": "A sharp spike at index 141 greatly exceeds the smaller spikes elsewhere in the row.",
+    "score": 97
+   },
+   "23": {
+    "observation": "The channel rises in two steps around indices 133–144 and remains elevated afterward, though other level shifts occur elsewhere.",
+    "score": 85
+   },
+   "25": {
+    "observation": "The channel rises in two steps around indices 133–144 and remains elevated afterward, though other level shifts occur elsewhere.",
+    "score": 85
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 234,
+  "prompt_tokens": 2752,
+  "total_tokens": 2986,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

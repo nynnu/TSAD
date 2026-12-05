@@ -1,0 +1,109 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 7,
+  "start": 6400,
+  "end": 6450,
+  "lo": 6000,
+  "step": 3,
+  "n": 284,
+  "candidates": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   27,
+   30,
+   31,
+   34,
+   35,
+   36,
+   37
+  ],
+  "images": [
+   "machine-3-3_iv7_p1.png",
+   "machine-3-3_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "17": {
+    "observation": "A cluster of sharp spikes at indices 136–143 peaks at 141, although similar spikes recur at 226–237.",
+    "score": 85
+   },
+   "18": {
+    "observation": "A brief bump around 142 interrupts the decline, but comparable bumps occur elsewhere.",
+    "score": 25
+   },
+   "19": {
+    "observation": "A sharp, isolated spike peaks at 142 and falls back by about 145.",
+    "score": 99
+   },
+   "20": {
+    "observation": "A narrow spike at 142 rises above the declining local level and subsides by about 145.",
+    "score": 75
+   },
+   "21": {
+    "observation": "A prominent narrow spike peaks at 142 and returns toward the declining baseline by 145.",
+    "score": 88
+   },
+   "22": {
+    "observation": "A pronounced spike at 142–143 rises well above the surrounding decline and quickly subsides.",
+    "score": 96
+   },
+   "24": {
+    "observation": "A sharp spike at 142 rises above the declining baseline and falls back by about 145.",
+    "score": 91
+   },
+   "27": {
+    "observation": "A narrow spike at 142 interrupts the decline and subsides by about 145.",
+    "score": 75
+   },
+   "30": {
+    "observation": "A prominent spike peaks at 142 and falls back to the declining baseline by about 145.",
+    "score": 86
+   },
+   "31": {
+    "observation": "A sharp spike at 142 rises well above the surrounding declining level and quickly subsides.",
+    "score": 92
+   },
+   "34": {
+    "observation": "A pronounced narrow spike at 142–143 interrupts the decline and returns near baseline by 145.",
+    "score": 95
+   },
+   "35": {
+    "observation": "A pronounced narrow spike at 142–143 interrupts the decline and returns near baseline by 145.",
+    "score": 95
+   },
+   "36": {
+    "observation": "A pronounced narrow spike at 142–143 interrupts the decline and returns near baseline by 145.",
+    "score": 95
+   },
+   "37": {
+    "observation": "A pronounced narrow spike at 142–143 interrupts the decline and returns near baseline by 145.",
+    "score": 95
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 406,
+  "prompt_tokens": 4620,
+  "total_tokens": 5026,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4617,
+   "cached_tokens": 0
+  }
+ }
+}

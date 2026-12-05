@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 4,
+  "start": 13602,
+  "end": 13642,
+  "lo": 13202,
+  "step": 3,
+  "n": 280,
+  "candidates": [
+   0,
+   5,
+   9,
+   10,
+   11,
+   12,
+   23,
+   25
+  ],
+  "images": [
+   "machine-1-5_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A brief rise at indices 139–140 reaches a level also seen near indices 19–22.",
+    "score": 20
+   },
+   "5": {
+    "observation": "The value drops sharply around indices 141–142 and then recovers gradually over the remainder of the row.",
+    "score": 98
+   },
+   "9": {
+    "observation": "A narrow spike appears at index 141, though larger spikes occur at indices 167 and 267.",
+    "score": 58
+   },
+   "10": {
+    "observation": "A small spike appears around index 141, but larger spikes occur elsewhere, particularly at indices 167 and 267.",
+    "score": 30
+   },
+   "11": {
+    "observation": "A sharp spike at index 141 stands well above the surrounding fluctuations and other peaks.",
+    "score": 90
+   },
+   "12": {
+    "observation": "A narrow spike at index 141 is about twice the height of the recurring spikes elsewhere.",
+    "score": 78
+   },
+   "23": {
+    "observation": "A pronounced isolated burst peaks around indices 139–140, far above fluctuations elsewhere.",
+    "score": 100
+   },
+   "25": {
+    "observation": "A pronounced isolated burst peaks around indices 139–140, far above fluctuations elsewhere.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 240,
+  "prompt_tokens": 2752,
+  "total_tokens": 2992,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-5",
+  "interval": 6,
+  "start": 18581,
+  "end": 18697,
+  "lo": 18117,
+  "step": 3,
+  "n": 348,
+  "candidates": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   10,
+   15,
+   18,
+   19,
+   20,
+   21,
+   25,
+   27,
+   30,
+   31,
+   32
+  ],
+  "images": [
+   "machine-2-5_iv6_p1.png",
+   "machine-2-5_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The channel steps up near 158 and again near 173, then gradually declines through the band, although similar activity appears earlier and a larger spike occurs later.",
+    "score": 78
+   },
+   "2": {
+    "observation": "A very small rise appears near 173–190, dwarfed by the large spike near 257–273.",
+    "score": 20
+   },
+   "3": {
+    "observation": "A slight sustained rise begins near 175, but is dwarfed by the large peak near 268.",
+    "score": 20
+   },
+   "5": {
+    "observation": "The channel drops sharply near 156 and recovers in a sawtooth pattern through the band, similar to resets elsewhere.",
+    "score": 45
+   },
+   "6": {
+    "observation": "The channel dips to a low around 154–173 and partially recovers, continuing an earlier downward trend.",
+    "score": 35
+   },
+   "10": {
+    "observation": "Two pronounced steps up near 158 and 173 are followed by a gradual decline through the band.",
+    "score": 98
+   },
+   "15": {
+    "observation": "Two pronounced steps up near 158 and 173 are followed by a gradual decline through the band.",
+    "score": 98
+   },
+   "18": {
+    "observation": "The channel rises sharply near 158 and again near 173, then decays through the band.",
+    "score": 97
+   },
+   "19": {
+    "observation": "The channel steps up near 158 and 173, then declines with small fluctuations through the band.",
+    "score": 92
+   },
+   "20": {
+    "observation": "Two sharp increases near 158 and 173 are followed by a gradual decline through the band.",
+    "score": 97
+   },
+   "21": {
+    "observation": "The channel jumps near 158 and 173 and then gradually declines through the band.",
+    "score": 97
+   },
+   "25": {
+    "observation": "The channel rises near 159 and drops abruptly near 173, but comparable shifts occur elsewhere in the row.",
+    "score": 48
+   },
+   "27": {
+    "observation": "Two sharp steps up near 158 and 173 are followed by a gradual decline through the band.",
+    "score": 97
+   },
+   "30": {
+    "observation": "The channel jumps near 158 and 173 and then gradually declines through the band.",
+    "score": 97
+   },
+   "31": {
+    "observation": "The channel rises near 158 and falls back around 173–190, though a much larger spike occurs later.",
+    "score": 65
+   },
+   "32": {
+    "observation": "No clear change: small intermittent spikes and low-level fluctuations occur both inside and outside the band.",
+    "score": 5
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 495,
+  "prompt_tokens": 5208,
+  "total_tokens": 5703,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

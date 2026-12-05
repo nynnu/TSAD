@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 4,
+  "start": 2947,
+  "end": 3088,
+  "lo": 2383,
+  "step": 4,
+  "n": 318,
+  "candidates": [
+   4,
+   6,
+   12,
+   15,
+   16,
+   17,
+   18,
+   25
+  ],
+  "images": [
+   "machine-1-6_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "4": {
+    "observation": "The previously flat high level plunges at indices 148 and 166, recovering after each drop; similar drops recur near 201 and 227.",
+    "score": 95
+   },
+   "6": {
+    "observation": "Sharp dips at indices 148 and 166–169 interrupt the gradual rise, with similar dips later around 201 and 227–234.",
+    "score": 75
+   },
+   "12": {
+    "observation": "No clear change appears in the band; much larger spikes occur elsewhere, especially near 287–291.",
+    "score": 3
+   },
+   "15": {
+    "observation": "Spikes rise above the regular oscillations at indices 148 and 166–169, but comparable spikes recur after the band.",
+    "score": 75
+   },
+   "16": {
+    "observation": "A prominent isolated spike occurs at index 148, with only small peaks near 151 and 169 and a smaller spike around 234.",
+    "score": 98
+   },
+   "17": {
+    "observation": "Repeated spikes begin around index 149 after a mostly flat baseline, though similar spikes recur later in the row.",
+    "score": 75
+   },
+   "18": {
+    "observation": "The elevated signal oscillates around indices 141–176, but its level and fluctuations continue outside the band.",
+    "score": 15
+   },
+   "25": {
+    "observation": "The high baseline drops sharply at indices 148 and 166–169 and recovers, with similar drops around 201 and 227.",
+    "score": 93
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 289,
+  "prompt_tokens": 2752,
+  "total_tokens": 3041,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

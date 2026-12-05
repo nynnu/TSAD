@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 4,
+  "start": 13815,
+  "end": 13867,
+  "lo": 13415,
+  "step": 3,
+  "n": 284,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   19,
+   23,
+   24,
+   25,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "images": [
+   "machine-1-1_iv4_p1.png",
+   "machine-1-1_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The elevated trend peaks around 137–143 and drops around 145–150, but similar fluctuations occur earlier.",
+    "score": 35
+   },
+   "1": {
+    "observation": "The already elevated, noisy series peaks repeatedly around 134–145 before dropping near 147–150.",
+    "score": 25
+   },
+   "2": {
+    "observation": "The elevated series remains near its earlier highs through 145, then drops around 146–150.",
+    "score": 25
+   },
+   "3": {
+    "observation": "The gradual rise reaches a plateau around 134–145 and turns downward around 146–150.",
+    "score": 20
+   },
+   "5": {
+    "observation": "The series jumps from a trough to its ceiling around 137 and stays there through about 150, but similar ceiling episodes occur near 90–115 and 185–190.",
+    "score": 45
+   },
+   "6": {
+    "observation": "A unique, sharp surge starts around 143, remains high through 145, and decays toward baseline by 150.",
+    "score": 100
+   },
+   "19": {
+    "observation": "The elevated trend peaks around 137–143 and drops around 145–150, with comparable fluctuations earlier.",
+    "score": 35
+   },
+   "23": {
+    "observation": "Several modest peaks appear around 137–143, followed by a small drop, amid similar fluctuations elsewhere.",
+    "score": 20
+   },
+   "24": {
+    "observation": "The elevated series has several peaks around 137–143 and falls around 145–150, with a similar earlier peak near 115.",
+    "score": 35
+   },
+   "25": {
+    "observation": "Several modest peaks appear around 137–143, followed by a small drop, amid similar fluctuations elsewhere.",
+    "score": 20
+   },
+   "28": {
+    "observation": "An isolated, narrow spike occurs at 143 against an otherwise nearly flat zero baseline.",
+    "score": 100
+   },
+   "29": {
+    "observation": "A uniquely large, narrow spike occurs at 143, far above the preceding elevated level.",
+    "score": 100
+   },
+   "30": {
+    "observation": "The elevated series peaks around 137–143 and drops around 145–150, with a comparable earlier peak near 115.",
+    "score": 35
+   },
+   "31": {
+    "observation": "A pronounced peak around 140–143 is followed by a drop, although sizable peaks also occur around 115–120.",
+    "score": 40
+   },
+   "32": {
+    "observation": "An isolated, narrow spike occurs at 143, far above the small fluctuations elsewhere.",
+    "score": 100
+   },
+   "33": {
+    "observation": "An isolated, narrow spike occurs at 143 against an otherwise nearly flat zero baseline.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 512,
+  "prompt_tokens": 5208,
+  "total_tokens": 5720,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

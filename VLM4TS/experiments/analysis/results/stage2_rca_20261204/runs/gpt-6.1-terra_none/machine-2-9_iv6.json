@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 6,
+  "start": 16698,
+  "end": 16802,
+  "lo": 16282,
+  "step": 3,
+  "n": 312,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "images": [
+   "machine-2-9_iv6_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A dominant sharp spike at 149 and smaller spikes through 167 appear from a flat baseline, followed by weaker activity to about 232.",
+    "score": 98
+   },
+   "9": {
+    "observation": "A sharp spike at 160 occurs in the band, but comparable isolated spikes recur at 183, 208 and 220–228.",
+    "score": 65
+   },
+   "11": {
+    "observation": "Repeated peaks begin around 154–167, with similar or larger fluctuations continuing through about 230.",
+    "score": 60
+   },
+   "12": {
+    "observation": "Several sharp spikes appear at 149–167, although similarly large spikes recur at 183 and 208–228.",
+    "score": 72
+   },
+   "13": {
+    "observation": "An isolated dominant spike at 149 and smaller peaks around 153–167 stand out from the rest of the row.",
+    "score": 98
+   },
+   "14": {
+    "observation": "A burst of large peaks begins at 148–167, followed by elevated, irregular activity through about 232.",
+    "score": 85
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 212,
+  "prompt_tokens": 2164,
+  "total_tokens": 2376,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

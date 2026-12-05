@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 10,
+  "start": 17981,
+  "end": 18095,
+  "lo": 17525,
+  "step": 3,
+  "n": 342,
+  "candidates": [
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   24
+  ],
+  "images": [
+   "machine-2-9_iv10_p1.png",
+   "machine-2-9_iv10_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "No clear change; a spike at 151 resembles isolated spikes elsewhere in the row.",
+    "score": 5
+   },
+   "8": {
+    "observation": "Large, irregular oscillations continue through 152–189 before returning near baseline around 192, having begun around 114.",
+    "score": 95
+   },
+   "9": {
+    "observation": "Activity rises around the band, with prominent spikes at 182 and 187, although a similarly large spike occurs at 122.",
+    "score": 90
+   },
+   "10": {
+    "observation": "A distinctive large spike occurs at 179 amid recurring smaller spikes throughout the row.",
+    "score": 55
+   },
+   "11": {
+    "observation": "Elevated, irregular activity continues through the band, with large spikes at 182 and 187, then subsides near 192.",
+    "score": 96
+   },
+   "12": {
+    "observation": "Activity rises around the band with especially large spikes at 182 and 187, although a comparable spike occurs at 122.",
+    "score": 95
+   },
+   "13": {
+    "observation": "Strong oscillations persist through 152–189 and drop around 192, but similar fluctuations also appear around 114–135.",
+    "score": 78
+   },
+   "14": {
+    "observation": "Large, irregular oscillations persist through 152–189 and drop near 192, following an earlier onset around 114.",
+    "score": 96
+   },
+   "15": {
+    "observation": "A distinctive large spike occurs at 179 amid recurring smaller spikes throughout the row.",
+    "score": 55
+   },
+   "24": {
+    "observation": "A single spike at 170 matches isolated spikes at several other indices.",
+    "score": 5
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 318,
+  "prompt_tokens": 3392,
+  "total_tokens": 3710,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

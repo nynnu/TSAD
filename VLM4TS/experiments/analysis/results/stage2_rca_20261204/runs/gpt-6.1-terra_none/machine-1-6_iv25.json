@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 25,
+  "start": 21714,
+  "end": 21775,
+  "lo": 21314,
+  "step": 3,
+  "n": 287,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   10,
+   11,
+   14,
+   15,
+   25
+  ],
+  "images": [
+   "machine-1-6_iv25_p1.png",
+   "machine-1-6_iv25_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The high, stable level drops abruptly around index 145 and remains low thereafter.",
+    "score": 99
+   },
+   "1": {
+    "observation": "The fluctuating level falls sharply around indices 143–146 and stays near zero, apart from occasional spikes.",
+    "score": 94
+   },
+   "2": {
+    "observation": "After a brief rise around indices 133–142, the level drops sharply around 145–150 and remains low.",
+    "score": 94
+   },
+   "3": {
+    "observation": "The level peaks around indices 138–143, then falls steeply through 150 and continues declining.",
+    "score": 94
+   },
+   "4": {
+    "observation": "The constant high level steps down abruptly at index 133 and stays flat at the lower level.",
+    "score": 100
+   },
+   "5": {
+    "observation": "The channel dips and fluctuates around indices 133–145, then rises to a higher sustained level after the band.",
+    "score": 72
+   },
+   "6": {
+    "observation": "The level steps down sharply at index 133 and remains low, with only occasional spikes.",
+    "score": 98
+   },
+   "10": {
+    "observation": "A large spike occurs just before the band at index 132, followed by an almost flat near-zero level; similar spikes occur earlier.",
+    "score": 65
+   },
+   "11": {
+    "observation": "The fluctuating level drops to near zero around indices 144–147 and remains mostly low, with intermittent spikes.",
+    "score": 91
+   },
+   "14": {
+    "observation": "A brief rise around indices 138–142 is followed by a sharp drop to near zero around 145–147.",
+    "score": 92
+   },
+   "15": {
+    "observation": "The variable signal drops to zero around indices 143–146 and remains flat thereafter.",
+    "score": 97
+   },
+   "25": {
+    "observation": "The already-low level declines slightly to near zero around index 145; the main drop occurred much earlier around indices 58–60.",
+    "score": 30
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 381,
+  "prompt_tokens": 3980,
+  "total_tokens": 4361,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

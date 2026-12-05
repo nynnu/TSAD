@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 4,
+  "start": 15043,
+  "end": 15083,
+  "lo": 14643,
+  "step": 3,
+  "n": 280,
+  "candidates": [
+   6,
+   8,
+   9,
+   11,
+   13,
+   14,
+   23,
+   25
+  ],
+  "images": [
+   "machine-2-7_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "No clear change; the gradual upward trend continues through indices 133–146 with small fluctuations.",
+    "score": 5
+   },
+   "8": {
+    "observation": "A singular, extremely large narrow spike occurs at index 140, returning immediately to baseline.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A narrow spike occurs around index 135 against a near-zero baseline, though a smaller spike also occurs near index 1.",
+    "score": 80
+   },
+   "11": {
+    "observation": "A brief peak at index 140 rises above the surrounding fluctuations, but comparable peaks occur elsewhere.",
+    "score": 45
+   },
+   "13": {
+    "observation": "A singular, very large narrow spike occurs at index 140, followed by an immediate return to baseline.",
+    "score": 99
+   },
+   "14": {
+    "observation": "A sharp isolated spike at index 140 greatly exceeds the smaller fluctuations elsewhere.",
+    "score": 98
+   },
+   "23": {
+    "observation": "The channel steps sharply upward around index 140 and remains elevated, although a similar step occurs near index 48.",
+    "score": 80
+   },
+   "25": {
+    "observation": "The channel steps sharply upward around index 140 and remains elevated, although a similar step occurs near index 48.",
+    "score": 80
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 246,
+  "prompt_tokens": 2752,
+  "total_tokens": 2998,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

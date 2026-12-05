@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 13,
+  "start": 20613,
+  "end": 20664,
+  "lo": 20213,
+  "step": 3,
+  "n": 284,
+  "candidates": [
+   1,
+   8,
+   9,
+   11,
+   12,
+   14,
+   15,
+   25,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-4_iv13_p1.png",
+   "machine-1-4_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "Values fluctuate at an already elevated level through the band, then decline after about index 150.",
+    "score": 15
+   },
+   "8": {
+    "observation": "Two sharp spikes appear at indices 137 and 142, although similar spikes occur at indices 2–6.",
+    "score": 85
+   },
+   "9": {
+    "observation": "No clear change occurs in the band; isolated spikes appear later around indices 205 and 273.",
+    "score": 0
+   },
+   "11": {
+    "observation": "Two prominent spikes appear at indices 137 and 142, matching a similar cluster at indices 2–6.",
+    "score": 90
+   },
+   "12": {
+    "observation": "Two sharp spikes rise from a mostly flat baseline at indices 137 and 142, with similar spikes at indices 2–6.",
+    "score": 85
+   },
+   "14": {
+    "observation": "Two exceptionally large spikes appear at indices 137 and 142, resembling the cluster at indices 2–6.",
+    "score": 95
+   },
+   "15": {
+    "observation": "Two large spikes interrupt the regular small oscillations at indices 137 and 142, with similar spikes at indices 2–6.",
+    "score": 90
+   },
+   "25": {
+    "observation": "A spike near index 140 occurs amid fluctuations and comparable or larger spikes before and after the band.",
+    "score": 15
+   },
+   "34": {
+    "observation": "The series turns downward around index 136 and continues a gradual decline well beyond the band.",
+    "score": 25
+   },
+   "35": {
+    "observation": "The series turns downward around index 136 and continues a gradual decline well beyond the band.",
+    "score": 25
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 319,
+  "prompt_tokens": 3392,
+  "total_tokens": 3711,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

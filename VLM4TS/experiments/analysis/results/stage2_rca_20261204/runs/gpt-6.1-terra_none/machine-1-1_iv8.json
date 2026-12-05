@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 8,
+  "start": 16939,
+  "end": 16995,
+  "lo": 16539,
+  "step": 3,
+  "n": 286,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14
+  ],
+  "images": [
+   "machine-1-1_iv8_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Around index 142, the channel jumps from a low level to a sustained plateau lasting until roughly index 226.",
+    "score": 95
+   },
+   "8": {
+    "observation": "A sharp, isolated spike occurs at index 141, followed by a smaller bump around indices 142–143.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A sharp spike peaks at index 143, although other large spikes recur around indices 159 and 219.",
+    "score": 78
+   },
+   "11": {
+    "observation": "A burst peaks around indices 143–144, but similarly large, sustained bursts occur around indices 159–175 and 210–220.",
+    "score": 60
+   },
+   "12": {
+    "observation": "Two sharp peaks occur at indices 141 and 143–144, with smaller but substantial bursts also appearing around indices 159–161 and 217–219.",
+    "score": 90
+   },
+   "13": {
+    "observation": "A sharp, isolated spike occurs at index 141, with a small trailing bump around indices 142–145.",
+    "score": 99
+   },
+   "14": {
+    "observation": "A sharp spike occurs at index 141, with smaller spikes elsewhere around indices 161 and 217.",
+    "score": 88
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 248,
+  "prompt_tokens": 2484,
+  "total_tokens": 2732,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

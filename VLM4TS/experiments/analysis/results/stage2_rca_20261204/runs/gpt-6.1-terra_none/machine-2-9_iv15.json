@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 15,
+  "start": 20748,
+  "end": 20880,
+  "lo": 20220,
+  "step": 3,
+  "n": 396,
+  "candidates": [
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   22,
+   23,
+   25,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-2-9_iv15_p1.png",
+   "machine-2-9_iv15_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "Small spikes around 178–183 occur within a longer burst from 119–205, dominated by a much larger spike at 120.",
+    "score": 35
+   },
+   "9": {
+    "observation": "A distinctive cluster of sharp spikes occurs around 178–207, especially at 183 and 207.",
+    "score": 98
+   },
+   "11": {
+    "observation": "Large repeated spikes appear around 178–207, exceeding the elevated fluctuations already present from about 120–170.",
+    "score": 90
+   },
+   "12": {
+    "observation": "A pronounced cluster of spikes at 178–207, especially 178 and 183, stands out strongly from the rest of the row.",
+    "score": 99
+   },
+   "13": {
+    "observation": "A small spike near 181 and minor fluctuations in the band are weaker than the spikes around 120 and 395.",
+    "score": 20
+   },
+   "14": {
+    "observation": "Elevated fluctuations continue through about 205, with a peak near 181, but similar or larger fluctuations occur before the band.",
+    "score": 25
+   },
+   "22": {
+    "observation": "The channel rises sharply around 197–210 and falls to zero near 214, with a similar smaller episode around 315–333.",
+    "score": 65
+   },
+   "23": {
+    "observation": "The channel remains depressed through the band, dips further near 205–210, and recovers sharply around 212–215; a similar dip occurs near 325–332.",
+    "score": 60
+   },
+   "25": {
+    "observation": "The channel remains depressed through the band, dips further near 205–210, and recovers sharply around 212–215; a similar dip occurs near 325–332.",
+    "score": 60
+   },
+   "31": {
+    "observation": "The channel stays near zero during most of the band, then begins a gradual rise that peaks much later near 260.",
+    "score": 5
+   },
+   "34": {
+    "observation": "A low level dips around 208–210 and rebounds sharply near 214–218, resembling another dip and rebound around 325–335.",
+    "score": 40
+   },
+   "35": {
+    "observation": "A low level dips around 208–210 and rebounds sharply near 214–218, resembling another dip and rebound around 325–335.",
+    "score": 40
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 451,
+  "prompt_tokens": 3980,
+  "total_tokens": 4431,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

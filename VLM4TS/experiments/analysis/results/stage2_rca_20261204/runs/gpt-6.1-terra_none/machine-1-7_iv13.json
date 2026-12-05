@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-7",
+  "interval": 13,
+  "start": 19547,
+  "end": 19601,
+  "lo": 19147,
+  "step": 3,
+  "n": 285,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "images": [
+   "machine-1-7_iv13_p1.png",
+   "machine-1-7_iv13_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A large, multi-peaked pulse rises at indices 137–142 and then drops back, far above ordinary fluctuations.",
+    "score": 97
+   },
+   "1": {
+    "observation": "A sharp isolated peak at indices 139–140 quickly subsides by about 143.",
+    "score": 90
+   },
+   "2": {
+    "observation": "A sharp peak at index 140 is followed by a decaying tail through about index 146.",
+    "score": 92
+   },
+   "3": {
+    "observation": "A broad peak begins around index 139 and decays gradually through approximately index 155.",
+    "score": 90
+   },
+   "5": {
+    "observation": "The channel drops abruptly from its upper level at indices 143–146, then recovers slowly over the remainder of the row.",
+    "score": 94
+   },
+   "8": {
+    "observation": "An exceptionally large, near-flat-topped pulse spans indices 137–142 before abruptly returning to baseline.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A sharp spike at index 142 and smaller peaks near 147–149 stand out, although smaller spikes also occur after the band.",
+    "score": 83
+   },
+   "10": {
+    "observation": "A dominant narrow spike occurs at index 142, with smaller peaks near 147–149 and a substantial spike at 157.",
+    "score": 84
+   },
+   "11": {
+    "observation": "A jagged cluster of elevated values at indices 133–142 peaks at 139 and exceeds fluctuations elsewhere.",
+    "score": 94
+   },
+   "12": {
+    "observation": "An exceptionally large, near-flat-topped pulse spans indices 137–142 before abruptly returning to baseline.",
+    "score": 100
+   },
+   "13": {
+    "observation": "A large double-peaked pulse appears at indices 137–142 and is much larger than other fluctuations.",
+    "score": 98
+   },
+   "14": {
+    "observation": "A jagged cluster at indices 133–142 peaks at 139 and stands well above the channel's other variations.",
+    "score": 94
+   },
+   "15": {
+    "observation": "An exceptionally large pulse rises at indices 137–139 and remains elevated through 142 before dropping sharply.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 417,
+  "prompt_tokens": 4300,
+  "total_tokens": 4717,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

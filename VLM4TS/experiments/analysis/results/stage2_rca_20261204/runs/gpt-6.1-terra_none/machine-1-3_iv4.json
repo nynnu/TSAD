@@ -1,0 +1,68 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 4,
+  "start": 5604,
+  "end": 5667,
+  "lo": 5204,
+  "step": 3,
+  "n": 288,
+  "candidates": [
+   8,
+   11,
+   12,
+   14,
+   15,
+   32
+  ],
+  "images": [
+   "machine-1-3_iv4_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "8": {
+    "observation": "A distinctive burst of repeated peaks appears at indices 135–151, with the largest peaks at 135 and 148, against an otherwise nearly flat baseline.",
+    "score": 97
+   },
+   "11": {
+    "observation": "A cluster of large, fluctuating peaks at indices 135–151 rises well above the smaller fluctuations seen elsewhere.",
+    "score": 99
+   },
+   "12": {
+    "observation": "Repeated large spikes occur at indices 135–151, especially at 135 and 148, while only a few much smaller isolated spikes appear elsewhere.",
+    "score": 97
+   },
+   "14": {
+    "observation": "A pronounced cluster of elevated, fluctuating values at indices 135–151 stands far above the otherwise nearly flat baseline.",
+    "score": 100
+   },
+   "15": {
+    "observation": "Large repeated peaks at indices 135–151 interrupt the much smaller regular oscillations seen throughout the rest of the row.",
+    "score": 97
+   },
+   "32": {
+    "observation": "Two brief high pulses occur near indices 145 and 150, but similar pulses appear elsewhere after an earlier level change.",
+    "score": 10
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 222,
+  "prompt_tokens": 2164,
+  "total_tokens": 2386,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2161,
+   "cached_tokens": 0
+  }
+ }
+}

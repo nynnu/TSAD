@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 2,
+  "start": 12288,
+  "end": 12350,
+  "lo": 11888,
+  "step": 3,
+  "n": 288,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   27,
+   30,
+   31,
+   35
+  ],
+  "images": [
+   "machine-2-9_iv2_p1.png",
+   "machine-2-9_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "After a brief dip near 137, the elevated signal falls sharply around 140–148 and remains near zero.",
+    "score": 98
+   },
+   "1": {
+    "observation": "The noisy elevated signal spikes near 144, then drops to near zero by 150.",
+    "score": 89
+   },
+   "2": {
+    "observation": "The elevated signal begins falling around 136 and reaches a low level by 151.",
+    "score": 94
+   },
+   "3": {
+    "observation": "The signal peaks around 130–136, then declines steadily to a low level by about 160.",
+    "score": 93
+   },
+   "5": {
+    "observation": "The signal drops abruptly to a persistent lower level around index 147.",
+    "score": 97
+   },
+   "18": {
+    "observation": "A brief deep dip near 137 is followed by a sharp fall around 140–148 to a sustained low level.",
+    "score": 99
+   },
+   "19": {
+    "observation": "A brief deep dip near 137 is followed by a sharp fall around 140–148 to a sustained low level.",
+    "score": 99
+   },
+   "20": {
+    "observation": "A brief deep dip near 137 is followed by a sharp fall around 140–148 to a sustained low level.",
+    "score": 99
+   },
+   "21": {
+    "observation": "A brief deep dip near 137 is followed by a sharp fall around 140–148 to a sustained low level.",
+    "score": 99
+   },
+   "23": {
+    "observation": "The signal falls from a local peak around 138 to a stable lower level by about 147.",
+    "score": 82
+   },
+   "24": {
+    "observation": "A narrow spike occurs near 137, but similar spikes appear repeatedly before the band.",
+    "score": 15
+   },
+   "27": {
+    "observation": "A brief deep dip near 137 is followed by a sharp fall around 140–148 to a sustained low level.",
+    "score": 99
+   },
+   "30": {
+    "observation": "A brief deep dip near 137 is followed by a sharp fall around 140–148 to a sustained low level.",
+    "score": 99
+   },
+   "31": {
+    "observation": "The elevated signal falls sharply around 140–146 and stays near zero afterward.",
+    "score": 97
+   },
+   "35": {
+    "observation": "The signal fluctuates near 133–145 and gradually dips through about 165, but comparable fluctuations occur elsewhere.",
+    "score": 25
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 459,
+  "prompt_tokens": 4940,
+  "total_tokens": 5399,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

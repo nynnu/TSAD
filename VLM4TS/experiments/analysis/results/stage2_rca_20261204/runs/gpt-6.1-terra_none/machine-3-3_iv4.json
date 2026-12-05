@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 4,
+  "start": 4492,
+  "end": 4612,
+  "lo": 4012,
+  "step": 3,
+  "n": 360,
+  "candidates": [
+   1,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   23,
+   24,
+   25,
+   29,
+   34,
+   35,
+   36
+  ],
+  "images": [
+   "machine-3-3_iv4_p1.png",
+   "machine-3-3_iv4_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A sharp upward spike at index 184 exceeds the smaller fluctuations elsewhere.",
+    "score": 82
+   },
+   "6": {
+    "observation": "At index 184 the channel plunges, then partially recovers by index 200 and remains below its earlier level.",
+    "score": 98
+   },
+   "8": {
+    "observation": "An isolated, exceptionally large upward spike occurs at index 184.",
+    "score": 99
+   },
+   "9": {
+    "observation": "A huge isolated spike occurs at index 184, although another large spike appears at 349.",
+    "score": 94
+   },
+   "10": {
+    "observation": "A huge isolated spike occurs at index 184, with a smaller but still large spike at 349.",
+    "score": 96
+   },
+   "11": {
+    "observation": "A brief downward notch occurs at index 184 amid broader fluctuations and level changes.",
+    "score": 45
+   },
+   "12": {
+    "observation": "A prominent narrow spike occurs at index 184, with a smaller spike also present at 349.",
+    "score": 90
+   },
+   "13": {
+    "observation": "A sharp upward spike at index 184 stands out from the surrounding oscillations.",
+    "score": 84
+   },
+   "14": {
+    "observation": "A brief upward spike at index 184 rises above the channel's frequent oscillations.",
+    "score": 65
+   },
+   "23": {
+    "observation": "At index 184 the channel plunges sharply and then gradually recovers over the following indices.",
+    "score": 100
+   },
+   "24": {
+    "observation": "A brief downward notch at index 184 interrupts a gradual rise, while a much larger upward spike occurs at 325.",
+    "score": 35
+   },
+   "25": {
+    "observation": "A sharp isolated downward spike at index 184 briefly takes the channel to its lowest level.",
+    "score": 88
+   },
+   "29": {
+    "observation": "A sharp spike at index 184 is the largest in the row, but substantial bursts also occur elsewhere.",
+    "score": 68
+   },
+   "34": {
+    "observation": "A brief downward notch at index 184 interrupts a gradual rise, while a larger upward spike occurs at 325.",
+    "score": 35
+   },
+   "35": {
+    "observation": "A brief downward notch at index 184 interrupts a gradual rise, while a larger upward spike occurs at 325.",
+    "score": 35
+   },
+   "36": {
+    "observation": "A brief downward notch at index 184 interrupts a gradual rise, while a larger upward spike occurs at 325.",
+    "score": 35
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 466,
+  "prompt_tokens": 5208,
+  "total_tokens": 5674,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

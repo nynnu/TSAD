@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-9",
+  "interval": 17,
+  "start": 25817,
+  "end": 25963,
+  "lo": 25233,
+  "step": 4,
+  "n": 329,
+  "candidates": [
+   6,
+   8,
+   9,
+   12,
+   13,
+   14,
+   33
+  ],
+  "images": [
+   "machine-2-9_iv17_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "6": {
+    "observation": "A brief peak at indices 171–172 occurs within the band, but comparable or larger spikes appear elsewhere.",
+    "score": 25
+   },
+   "8": {
+    "observation": "An exceptionally large, isolated spike occurs at index 167, followed by smaller intermittent peaks through about 250.",
+    "score": 100
+   },
+   "9": {
+    "observation": "A small brief pulse occurs near index 166, but larger pulses appear later around 203–206 and 235–248.",
+    "score": 25
+   },
+   "12": {
+    "observation": "A dominant sharp spike occurs at index 167, followed by elevated intermittent activity from about 175 to 250.",
+    "score": 94
+   },
+   "13": {
+    "observation": "A uniquely large sharp spike occurs at index 167, with smaller later peaks around 199–241.",
+    "score": 95
+   },
+   "14": {
+    "observation": "A dominant spike at index 167 is followed by sustained irregular elevated activity from about 170 to 250.",
+    "score": 98
+   },
+   "33": {
+    "observation": "A modest peak near index 174 resembles fluctuations elsewhere and is much smaller than the spike near index 38.",
+    "score": 10
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 232,
+  "prompt_tokens": 2484,
+  "total_tokens": 2716,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 3,
+  "start": 12302,
+  "end": 12381,
+  "lo": 11902,
+  "step": 3,
+  "n": 293,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   18,
+   19,
+   20,
+   21,
+   24,
+   27,
+   30,
+   31
+  ],
+  "images": [
+   "machine-3-8_iv3_p1.png",
+   "machine-3-8_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "After a sharp dip and rebound near 138–140, the elevated signal falls to near zero by about 150 and remains low.",
+    "score": 98
+   },
+   "1": {
+    "observation": "The noisy elevated signal dips and rebounds around 138–140, then drops to a much lower level by about 150.",
+    "score": 88
+   },
+   "2": {
+    "observation": "The elevated signal dips near 138, briefly rebounds, and declines to near zero by about 155.",
+    "score": 94
+   },
+   "3": {
+    "observation": "The signal peaks around 128–137 and then declines steadily to near zero by about 160.",
+    "score": 90
+   },
+   "18": {
+    "observation": "A sharp dip and rebound near 138–140 is followed by a rapid fall to near zero by about 150.",
+    "score": 99
+   },
+   "19": {
+    "observation": "A sharp dip and rebound near 138–140 is followed by a rapid fall to near zero by about 150.",
+    "score": 99
+   },
+   "20": {
+    "observation": "A sharp dip and rebound near 138–140 is followed by a rapid fall to near zero by about 150.",
+    "score": 99
+   },
+   "21": {
+    "observation": "A sharp dip and rebound near 138–140 is followed by a rapid fall to near zero by about 150.",
+    "score": 99
+   },
+   "24": {
+    "observation": "Intermittent spikes continue into the band until about 144, but similar spikes occur repeatedly earlier in the row.",
+    "score": 25
+   },
+   "27": {
+    "observation": "A sharp dip and rebound near 138–140 is followed by a rapid fall to near zero by about 150.",
+    "score": 99
+   },
+   "30": {
+    "observation": "A sharp dip and rebound near 138–140 is followed by a rapid fall to near zero by about 150.",
+    "score": 99
+   },
+   "31": {
+    "observation": "The elevated signal drops abruptly around 140–146 and stays near zero for a prolonged period.",
+    "score": 96
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 398,
+  "prompt_tokens": 3980,
+  "total_tokens": 4378,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

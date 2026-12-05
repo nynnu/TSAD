@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 9,
+  "start": 18845,
+  "end": 18995,
+  "lo": 18245,
+  "step": 4,
+  "n": 338,
+  "candidates": [
+   1,
+   2,
+   3,
+   6,
+   10,
+   15,
+   18,
+   20,
+   21,
+   27,
+   28,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-2-7_iv9_p1.png",
+   "machine-2-7_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A sharp, high plateau appears at indices 162–171 and drops back to near zero around 172.",
+    "score": 99
+   },
+   "2": {
+    "observation": "A large pulse rises at indices 162–168, peaks around 169–171, and decays by about 177.",
+    "score": 99
+   },
+   "3": {
+    "observation": "A broad pulse rises from about 162 to a peak near 171, then decays through roughly 184.",
+    "score": 99
+   },
+   "6": {
+    "observation": "The channel jumps to a jagged high plateau at indices 162–171 before returning to its earlier level.",
+    "score": 90
+   },
+   "10": {
+    "observation": "After a brief dip, the channel surges to a high plateau at indices 162–171 and falls near zero around 172, following a smaller earlier peak near 101.",
+    "score": 94
+   },
+   "15": {
+    "observation": "After a brief dip, the channel surges to a high plateau at indices 162–171 and falls near zero around 172, with an earlier large peak near 101.",
+    "score": 93
+   },
+   "18": {
+    "observation": "The channel rises sharply to a high plateau at indices 162–171 and drops near zero around 172, exceeding an earlier peak near 101.",
+    "score": 96
+   },
+   "20": {
+    "observation": "The channel rises sharply to a high plateau at indices 162–171 and drops near zero around 172, exceeding its earlier rise near 101.",
+    "score": 96
+   },
+   "21": {
+    "observation": "The channel rises sharply to a high plateau at indices 162–171 and drops near zero around 172, above an earlier peak near 101.",
+    "score": 95
+   },
+   "27": {
+    "observation": "The channel rises sharply to a high plateau at indices 162–171 and drops near zero around 172, exceeding its earlier rise near 101.",
+    "score": 96
+   },
+   "28": {
+    "observation": "An isolated narrow spike peaks at index 164 and falls back close to zero by about 166.",
+    "score": 97
+   },
+   "29": {
+    "observation": "The channel steps up at about 162, briefly dips near 164, stays high through 171, and returns to baseline at 172; a smaller spike occurs near 60.",
+    "score": 94
+   },
+   "30": {
+    "observation": "The channel rises sharply to a high plateau at indices 162–171 and drops near zero around 172, above an earlier peak near 101.",
+    "score": 95
+   },
+   "31": {
+    "observation": "A distinct high plateau appears at indices 162–171 and drops back near its prior level around 172.",
+    "score": 98
+   },
+   "34": {
+    "observation": "The channel jumps to a high plateau at indices 162–171 and falls around 172, although a broad earlier rise near 54 is also prominent.",
+    "score": 86
+   },
+   "35": {
+    "observation": "The channel jumps to a high plateau at indices 162–171 and falls around 172, although a broad earlier rise near 54 is also prominent.",
+    "score": 86
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 611,
+  "prompt_tokens": 5208,
+  "total_tokens": 5819,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

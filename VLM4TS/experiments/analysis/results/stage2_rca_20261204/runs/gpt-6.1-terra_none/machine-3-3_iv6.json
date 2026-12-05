@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 6,
+  "start": 5430,
+  "end": 5467,
+  "lo": 5030,
+  "step": 3,
+  "n": 279,
+  "candidates": [
+   5,
+   8,
+   10,
+   12,
+   14,
+   15,
+   16
+  ],
+  "images": [
+   "machine-3-3_iv6_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "The value drops sharply around index 141 and recovers gradually through about 166, though similar drops recur near 215 and 266.",
+    "score": 75
+   },
+   "8": {
+    "observation": "A brief spike at indices 139–140 rises above the recurring oscillations elsewhere.",
+    "score": 78
+   },
+   "10": {
+    "observation": "A sharp spike occurs at index 139, although a larger spike also appears at index 9.",
+    "score": 80
+   },
+   "12": {
+    "observation": "A short elevated peak at indices 139–140 stands out from nearby values, but a larger peak occurs at index 9.",
+    "score": 72
+   },
+   "14": {
+    "observation": "A pronounced peak at indices 139–140 rises above the usual oscillations.",
+    "score": 80
+   },
+   "15": {
+    "observation": "A large, isolated spike at indices 139–140 dwarfs the recurring small oscillations.",
+    "score": 98
+   },
+   "16": {
+    "observation": "A single sharp spike at index 139 interrupts an otherwise flat near-zero signal.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 216,
+  "prompt_tokens": 2484,
+  "total_tokens": 2700,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

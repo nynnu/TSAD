@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-5",
+  "interval": 7,
+  "start": 17038,
+  "end": 17188,
+  "lo": 16438,
+  "step": 4,
+  "n": 338,
+  "candidates": [
+   0,
+   2,
+   6,
+   13,
+   16,
+   17,
+   18,
+   20,
+   22,
+   27,
+   29,
+   30
+  ],
+  "images": [
+   "machine-3-5_iv7_p1.png",
+   "machine-3-5_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Repeated deep dips occur around indices 150–187, but similar dips are common elsewhere, especially after the band.",
+    "score": 25
+   },
+   "2": {
+    "observation": "The level dips intermittently around indices 150–187, with similar fluctuations elsewhere.",
+    "score": 15
+   },
+   "6": {
+    "observation": "A sharp drop at indices 151–153 is followed by a mildly depressed plateau through about 170, but larger drops also occur around 125–134.",
+    "score": 55
+   },
+   "13": {
+    "observation": "A brief spike occurs at index 186, but comparable or larger spikes appear later.",
+    "score": 30
+   },
+   "16": {
+    "observation": "A cluster of spikes appears around indices 179–186, though large spikes also occur around 126–133.",
+    "score": 55
+   },
+   "17": {
+    "observation": "A cluster of large spikes culminates at indices 162–163, followed by a marked drop to near zero for the rest of the band and much of the later series.",
+    "score": 90
+   },
+   "18": {
+    "observation": "A pronounced peak at indices 178–179 and several deep dips occur within the band, unlike its earlier fluctuations.",
+    "score": 85
+   },
+   "20": {
+    "observation": "A pronounced peak around index 179 and several deep dips occur within the band, unlike its earlier fluctuations.",
+    "score": 85
+   },
+   "22": {
+    "observation": "The regular oscillation is interrupted by a large spike at index 160 and a near-zero flat stretch until about 178.",
+    "score": 98
+   },
+   "27": {
+    "observation": "Deep dips around indices 150–175 are followed by a sharp peak around 179, although dips also occur elsewhere.",
+    "score": 80
+   },
+   "29": {
+    "observation": "A single spike occurs at index 187, but identical spikes also occur at 255 and 271.",
+    "score": 20
+   },
+   "30": {
+    "observation": "Deep dips around indices 150–175 are followed by a sharp peak around 179, although dips also occur elsewhere.",
+    "score": 80
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 404,
+  "prompt_tokens": 3980,
+  "total_tokens": 4384,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

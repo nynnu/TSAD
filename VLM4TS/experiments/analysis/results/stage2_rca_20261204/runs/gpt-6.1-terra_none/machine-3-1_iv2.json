@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-1",
+  "interval": 2,
+  "start": 5376,
+  "end": 5598,
+  "lo": 4488,
+  "step": 5,
+  "n": 400,
+  "candidates": [
+   9,
+   11,
+   12,
+   15,
+   18,
+   26,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-3-1_iv2_p1.png",
+   "machine-3-1_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "9": {
+    "observation": "Several sharp spikes cluster around indices 177 and 201–219, but similarly large spikes occur elsewhere.",
+    "score": 45
+   },
+   "11": {
+    "observation": "A spike appears around index 207, but comparable or larger spikes occur throughout the row.",
+    "score": 10
+   },
+   "12": {
+    "observation": "Two unusually tall spikes occur around indices 207 and 219, amid recurring smaller spikes elsewhere.",
+    "score": 60
+   },
+   "15": {
+    "observation": "A tall spike occurs around index 207 over the regular oscillation, with similar spikes after the band.",
+    "score": 25
+   },
+   "18": {
+    "observation": "The level rises around indices 204–230, but broad rises and falls also occur elsewhere.",
+    "score": 20
+   },
+   "26": {
+    "observation": "A cluster of isolated pulses appears around indices 188–205, while the rest of the row is flat.",
+    "score": 100
+   },
+   "33": {
+    "observation": "The signal jumps to a high, slightly fluctuating plateau around indices 185–205 and then returns to baseline.",
+    "score": 100
+   },
+   "34": {
+    "observation": "The signal steps sharply upward around index 182, remains elevated with fluctuations until about 205, then drops.",
+    "score": 90
+   },
+   "35": {
+    "observation": "The signal steps sharply upward around index 182, remains elevated with fluctuations until about 205, then drops.",
+    "score": 90
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 279,
+  "prompt_tokens": 3072,
+  "total_tokens": 3351,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

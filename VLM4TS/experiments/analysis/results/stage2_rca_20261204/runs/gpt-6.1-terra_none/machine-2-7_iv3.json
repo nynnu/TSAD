@@ -1,0 +1,94 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 3,
+  "start": 12089,
+  "end": 12309,
+  "lo": 11209,
+  "step": 5,
+  "n": 396,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   13,
+   23,
+   25,
+   31,
+   32
+  ],
+  "images": [
+   "machine-2-7_iv3_p1.png",
+   "machine-2-7_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike at indices 178–180 is much larger than the smaller peaks elsewhere.",
+    "score": 95
+   },
+   "1": {
+    "observation": "An isolated, extremely sharp spike peaks at index 179 and immediately returns to baseline.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A large spike at indices 179–180 decays rapidly back to baseline by about 184.",
+    "score": 99
+   },
+   "3": {
+    "observation": "A large spike beginning at index 179 decays gradually through about index 190.",
+    "score": 99
+   },
+   "8": {
+    "observation": "A narrow spike at index 195 stands well above the channel's smaller fluctuations elsewhere.",
+    "score": 90
+   },
+   "9": {
+    "observation": "A small spike appears around index 192, but a much larger spike occurs outside the band at 262.",
+    "score": 15
+   },
+   "13": {
+    "observation": "An isolated, very large spike at index 195 rises above the otherwise low baseline.",
+    "score": 98
+   },
+   "23": {
+    "observation": "A brief spike at index 179 is followed by a gradual rise, but comparable level changes occur elsewhere.",
+    "score": 45
+   },
+   "25": {
+    "observation": "A brief spike at index 179 is followed by a gradual rise, but comparable level changes occur elsewhere.",
+    "score": 45
+   },
+   "31": {
+    "observation": "A modest spike around index 179 is followed by a lower level, while much larger changes occur later.",
+    "score": 25
+   },
+   "32": {
+    "observation": "A brief spike around index 195 resembles several spikes elsewhere in the row.",
+    "score": 15
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 316,
+  "prompt_tokens": 3712,
+  "total_tokens": 4028,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3709,
+   "cached_tokens": 0
+  }
+ }
+}

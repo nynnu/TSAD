@@ -1,0 +1,78 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 7,
+  "start": 16824,
+  "end": 16866,
+  "lo": 16424,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   0,
+   8,
+   9,
+   11,
+   13,
+   14,
+   18,
+   22
+  ],
+  "images": [
+   "machine-2-7_iv7_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp rise around 136 forms a high plateau through 141, followed by spikes near 145 and 148, resembling earlier bursts.",
+    "score": 75
+   },
+   "8": {
+    "observation": "A narrow spike peaks at 137 with smaller peaks around 142–145, although a larger spike occurs at 36.",
+    "score": 88
+   },
+   "9": {
+    "observation": "Small spikes appear around 136 and 142–145, but much larger spikes occur at 113 and 257.",
+    "score": 22
+   },
+   "11": {
+    "observation": "Several sharp peaks appear around 136 and 142–145, with the largest at 145, though larger spikes occur elsewhere.",
+    "score": 70
+   },
+   "13": {
+    "observation": "Small bursts appear around 135–137 and 142–145, but a much larger spike occurs at 36.",
+    "score": 40
+   },
+   "14": {
+    "observation": "A prominent spike peaks at 137, followed by smaller peaks around 142–145, with comparable spikes earlier in the row.",
+    "score": 95
+   },
+   "18": {
+    "observation": "No clear change occurs in the band; a broad rise begins later, around 160–175.",
+    "score": 0
+   },
+   "22": {
+    "observation": "No clear change occurs in the band; a broad rise begins later, around 160–175.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 276,
+  "prompt_tokens": 2752,
+  "total_tokens": 3028,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2749,
+   "cached_tokens": 0
+  }
+ }
+}

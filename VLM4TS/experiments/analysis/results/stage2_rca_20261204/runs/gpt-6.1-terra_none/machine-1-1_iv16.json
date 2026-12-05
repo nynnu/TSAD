@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 16,
+  "start": 23773,
+  "end": 23814,
+  "lo": 23373,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   0,
+   13,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-1_iv16_p1.png",
+   "machine-1-1_iv16_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A pronounced peak rises around indices 135–139 and recedes by 146, with another substantial peak near 186.",
+    "score": 77
+   },
+   "13": {
+    "observation": "A narrow isolated spike occurs at index 141 amid otherwise noisy fluctuations.",
+    "score": 64
+   },
+   "18": {
+    "observation": "A broad peak forms around indices 136–139, but a comparable peak appears near 186.",
+    "score": 55
+   },
+   "19": {
+    "observation": "A broad peak at indices 136–139 falls back by 146, with a similar later peak near 186.",
+    "score": 62
+   },
+   "20": {
+    "observation": "A sharp peak at indices 136–139 recedes by 146, with a smaller peak near 186.",
+    "score": 78
+   },
+   "21": {
+    "observation": "A sharp peak at indices 136–139 recedes by 146, with a smaller peak near 186.",
+    "score": 79
+   },
+   "23": {
+    "observation": "A modest, noisy hump appears around indices 138–141, while a larger spike occurs near 187.",
+    "score": 35
+   },
+   "24": {
+    "observation": "A prominent sharp peak at indices 136–139 falls back by 146, with a smaller repeat near 186.",
+    "score": 89
+   },
+   "27": {
+    "observation": "A sharp peak at indices 136–139 recedes by 146, with a smaller peak near 186.",
+    "score": 78
+   },
+   "29": {
+    "observation": "An exceptionally sharp peak at indices 137–139 stands well above the local level and the smaller peak near 186.",
+    "score": 97
+   },
+   "30": {
+    "observation": "A sharp peak at indices 136–139 recedes by 146, with a smaller peak near 186.",
+    "score": 80
+   },
+   "31": {
+    "observation": "A very prominent peak at indices 137–139 drops back by 146, with a smaller peak near 186.",
+    "score": 94
+   },
+   "32": {
+    "observation": "Small quantized spikes occur around indices 139 and 145, amid similar fluctuations elsewhere.",
+    "score": 25
+   },
+   "33": {
+    "observation": "A narrow spike at index 145 and a smaller one near 139 stand out from a near-zero baseline, though another spike occurs near 88.",
+    "score": 60
+   },
+   "34": {
+    "observation": "A broad rise peaks around indices 137–139 and declines through 146, with another elevated period around 181–186.",
+    "score": 68
+   },
+   "35": {
+    "observation": "A broad rise peaks around indices 137–139 and declines through 146, with another elevated period around 181–186.",
+    "score": 68
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 524,
+  "prompt_tokens": 5208,
+  "total_tokens": 5732,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

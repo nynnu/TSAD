@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-8",
+  "interval": 6,
+  "start": 16985,
+  "end": 17207,
+  "lo": 16097,
+  "step": 5,
+  "n": 400,
+  "candidates": [
+   3,
+   5,
+   6,
+   8,
+   10,
+   12,
+   15,
+   18,
+   21,
+   24,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-8_iv6_p1.png",
+   "machine-1-8_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "3": {
+    "observation": "A broad rise peaks around 188–197 and then falls, but a similar peak occurs around 282–285.",
+    "score": 25
+   },
+   "5": {
+    "observation": "A sharp dip at 204–206 is followed by a lower, fluctuating level through roughly 225.",
+    "score": 70
+   },
+   "6": {
+    "observation": "A sharp dip at 204–206 is followed by a lower, fluctuating level through roughly 225.",
+    "score": 70
+   },
+   "8": {
+    "observation": "A singular narrow spike appears at index 214 above otherwise small fluctuations.",
+    "score": 95
+   },
+   "10": {
+    "observation": "A sharp spike at index 204 is substantially larger than the recurrent spikes elsewhere.",
+    "score": 95
+   },
+   "12": {
+    "observation": "A solitary spike at index 214 interrupts an otherwise flat zero baseline.",
+    "score": 100
+   },
+   "15": {
+    "observation": "A sharp spike at index 204 greatly exceeds the smaller spikes elsewhere.",
+    "score": 98
+   },
+   "18": {
+    "observation": "A broad rise peaks around 188–190, but a larger rise occurs around 275–284.",
+    "score": 20
+   },
+   "21": {
+    "observation": "A broad rise peaks around 188–190, but a larger rise occurs around 275–284.",
+    "score": 20
+   },
+   "24": {
+    "observation": "A broad rise peaks around 186–191 and declines through the band, with a comparable peak around 281–283.",
+    "score": 30
+   },
+   "29": {
+    "observation": "A broad rise peaks around 185–191 and declines through the band, with another somewhat smaller peak around 280.",
+    "score": 35
+   },
+   "30": {
+    "observation": "A broad rise peaks around 188–190, but a larger rise occurs around 275–284.",
+    "score": 20
+   },
+   "31": {
+    "observation": "A broad rise peaks around 186–191 and declines, while a comparable or larger peak appears around 280–284.",
+    "score": 25
+   },
+   "34": {
+    "observation": "A broad rise peaks around 187–191 and declines, while a larger peak appears around 280–284.",
+    "score": 25
+   },
+   "35": {
+    "observation": "A broad rise peaks around 187–191 and declines, while a larger peak appears around 280–284.",
+    "score": 25
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 455,
+  "prompt_tokens": 4940,
+  "total_tokens": 5395,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

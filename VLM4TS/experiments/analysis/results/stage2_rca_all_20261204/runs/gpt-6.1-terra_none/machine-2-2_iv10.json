@@ -1,0 +1,196 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 10,
+  "start": 14763,
+  "end": 14853,
+  "lo": 14363,
+  "step": 3,
+  "n": 297,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-2-2_iv10_p1.png",
+   "machine-2-2_iv10_p2.png",
+   "machine-2-2_iv10_p3.png",
+   "machine-2-2_iv10_p4.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "No clear change in the band; the dominant spike is at indices 50–51.",
+    "score": 0
+   },
+   "1": {
+    "observation": "No clear change in the band; the dominant spike is at indices 50–52.",
+    "score": 0
+   },
+   "2": {
+    "observation": "No clear change in the band; a large spike and decay occur at indices 50–58.",
+    "score": 0
+   },
+   "3": {
+    "observation": "No clear change in the band; a large spike and prolonged decay occur after index 50.",
+    "score": 0
+   },
+   "5": {
+    "observation": "The ongoing recovery has a small bump around index 140, but the major drop occurred at index 51.",
+    "score": 12
+   },
+   "6": {
+    "observation": "A modest bump appears around index 140, much smaller than the spike at indices 50–51.",
+    "score": 40
+   },
+   "8": {
+    "observation": "Tall peaks occur at indices 145, 152 and 158, but similar repeated peaks appear throughout the row.",
+    "score": 20
+   },
+   "9": {
+    "observation": "A short spike occurs at index 158, but much larger spikes also occur at indices 52, 232 and 252.",
+    "score": 32
+   },
+   "10": {
+    "observation": "A prominent isolated spike occurs at index 158, exceeding similar spikes at indices 52, 232 and 252.",
+    "score": 80
+   },
+   "11": {
+    "observation": "No clear change in the band; larger spikes appear outside it, particularly at index 232.",
+    "score": 1
+   },
+   "12": {
+    "observation": "A small spike occurs at index 158, but larger spikes occur at indices 52 and 232 and smaller pulses recur elsewhere.",
+    "score": 25
+   },
+   "13": {
+    "observation": "The peak at index 158 is somewhat taller than the recurring peaks throughout the row.",
+    "score": 18
+   },
+   "14": {
+    "observation": "Peaks at indices 145 and 152 are tall, but similar peaks recur outside the band.",
+    "score": 12
+   },
+   "15": {
+    "observation": "A slightly taller peak occurs at index 158 amid otherwise regular repeated oscillations.",
+    "score": 12
+   },
+   "17": {
+    "observation": "No clear change in the band; the only visible spikes occur near indices 254 and 258.",
+    "score": 0
+   },
+   "18": {
+    "observation": "No clear change in the band; small oscillations continue at roughly their preceding level.",
+    "score": 0
+   },
+   "19": {
+    "observation": "No clear change in the band; the oscillations resemble those before and after it.",
+    "score": 0
+   },
+   "20": {
+    "observation": "No clear change in the band; small oscillations continue without a distinctive shift.",
+    "score": 0
+   },
+   "21": {
+    "observation": "A modest peak near index 140 occurs within oscillations that also appear elsewhere.",
+    "score": 5
+   },
+   "22": {
+    "observation": "Two sharp spikes occur near indices 140 and 147, standing well above the usual pulses but resembling the spike at index 51.",
+    "score": 94
+   },
+   "23": {
+    "observation": "A very large spike at indices 139–140 and a smaller spike at 147 stand out from the flat baseline, with a comparable earlier spike at 50–51.",
+    "score": 99
+   },
+   "24": {
+    "observation": "A small peak near index 140 is embedded in oscillations similar to those elsewhere.",
+    "score": 5
+   },
+   "25": {
+    "observation": "A very large spike at indices 139–140 and a smaller spike at 147 stand out from the flat baseline, with a comparable earlier spike at 50–51.",
+    "score": 99
+   },
+   "27": {
+    "observation": "A modest peak near index 140 occurs within oscillations similar to those elsewhere.",
+    "score": 5
+   },
+   "29": {
+    "observation": "A single spike occurs at index 148, but identical spikes recur at numerous other indices.",
+    "score": 5
+   },
+   "30": {
+    "observation": "A modest peak near index 140 occurs within oscillations similar to those elsewhere.",
+    "score": 6
+   },
+   "31": {
+    "observation": "A large spike at indices 139–140 and a smaller spike at 147 stand out from the baseline, with a similar earlier spike at 50–51.",
+    "score": 98
+   },
+   "32": {
+    "observation": "Peaks at approximately indices 136, 146 and 156 continue the regular pulse pattern seen elsewhere.",
+    "score": 0
+   },
+   "33": {
+    "observation": "Peaks around indices 136, 146 and 156 resemble the recurring pulses outside the band.",
+    "score": 1
+   },
+   "34": {
+    "observation": "No clear change in the band; the gradual decline and small oscillations continue.",
+    "score": 0
+   },
+   "35": {
+    "observation": "No clear change in the band; the gradual decline and small oscillations continue.",
+    "score": 0
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 935,
+  "prompt_tokens": 9852,
+  "total_tokens": 10787,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 9849,
+   "cached_tokens": 0
+  }
+ }
+}

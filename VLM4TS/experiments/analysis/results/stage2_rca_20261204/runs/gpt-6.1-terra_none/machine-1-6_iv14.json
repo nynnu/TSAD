@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 14,
+  "start": 11457,
+  "end": 11487,
+  "lo": 11057,
+  "step": 3,
+  "n": 277,
+  "candidates": [
+   0,
+   1,
+   2,
+   5,
+   8,
+   9,
+   10,
+   12,
+   14,
+   19,
+   23,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv14_p1.png",
+   "machine-1-6_iv14_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp, row-maximum spike at 136–137 quickly falls back to the prior level.",
+    "score": 83
+   },
+   "1": {
+    "observation": "A sharp spike at 136–137 exceeds other spikes, including the one near 187.",
+    "score": 85
+   },
+   "2": {
+    "observation": "A sharp peak at 137 is followed by a quick decline, though a smaller peak occurs near 187.",
+    "score": 77
+   },
+   "5": {
+    "observation": "A sharp drop at 137 follows a brief peak, but similar drops occur around 106, 165 and 185.",
+    "score": 48
+   },
+   "8": {
+    "observation": "A large isolated spike at 136–137 quickly returns to baseline and exceeds other peaks.",
+    "score": 94
+   },
+   "9": {
+    "observation": "An exceptionally large spike at 136–137 is followed by a smaller secondary pulse at 141.",
+    "score": 100
+   },
+   "10": {
+    "observation": "An exceptionally large isolated spike at 136–137 is followed by a smaller pulse at 141.",
+    "score": 100
+   },
+   "12": {
+    "observation": "A large spike at 136–137 is followed by a dip near 139, with a smaller spike also occurring at 76.",
+    "score": 86
+   },
+   "14": {
+    "observation": "A spike at 136–137 is followed by sharp dips around 139–141, while other spikes occur at 76 and 216.",
+    "score": 80
+   },
+   "19": {
+    "observation": "A brief downward notch around 137 interrupts a broader decline, followed by recovery.",
+    "score": 45
+   },
+   "23": {
+    "observation": "The gradual rise flattens in the band before a sharp step down around 142, followed by further drops near 149 and 187.",
+    "score": 68
+   },
+   "29": {
+    "observation": "An elevated hump beginning near 132 culminates in a sharp peak at 137–138, then falls back.",
+    "score": 85
+   },
+   "30": {
+    "observation": "A short dip at 136–137 interrupts the broader fluctuating trend and quickly recovers.",
+    "score": 47
+   },
+   "31": {
+    "observation": "A sharp downward notch at 136–137 is followed by a quick recovery.",
+    "score": 58
+   },
+   "34": {
+    "observation": "A brief dip near 136–137 is followed by recovery and further fluctuations around 145–152.",
+    "score": 45
+   },
+   "35": {
+    "observation": "A brief dip near 136–137 is followed by recovery and further fluctuations around 145–152.",
+    "score": 45
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 500,
+  "prompt_tokens": 5208,
+  "total_tokens": 5708,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-6",
+  "interval": 17,
+  "start": 13598,
+  "end": 13628,
+  "lo": 13198,
+  "step": 3,
+  "n": 277,
+  "candidates": [
+   0,
+   1,
+   2,
+   8,
+   9,
+   10,
+   11,
+   14,
+   17,
+   29,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-6_iv17_p1.png",
+   "machine-1-6_iv17_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp spike at 138–139 rises well above the nearby declining baseline, then quickly subsides.",
+    "score": 83
+   },
+   "1": {
+    "observation": "A large spike at 138 is followed by another at 142; both stand above the usual fluctuations.",
+    "score": 89
+   },
+   "2": {
+    "observation": "A sharp peak at 138–139 and a smaller peak at 142 interrupt the declining baseline.",
+    "score": 86
+   },
+   "8": {
+    "observation": "An isolated, exceptionally large spike at 138–139 rises above an otherwise relatively stable baseline.",
+    "score": 98
+   },
+   "9": {
+    "observation": "A very large, isolated two-index spike at 138–139 dominates the otherwise near-zero series.",
+    "score": 100
+   },
+   "10": {
+    "observation": "A large spike at 138–139 dominates the band, although another substantial spike occurs at 218.",
+    "score": 94
+   },
+   "11": {
+    "observation": "Distinct peaks at 133 and 138 stand above the usual fluctuations, followed by a short elevated period.",
+    "score": 85
+   },
+   "14": {
+    "observation": "A sharp isolated spike at 138, with a smaller residual at 139, stands out strongly from the baseline.",
+    "score": 96
+   },
+   "17": {
+    "observation": "A spike at 138 occurs among many similar or larger spikes elsewhere in the row.",
+    "score": 25
+   },
+   "29": {
+    "observation": "The series rises sharply from about 138 to a peak at 144, then falls; elevated periods also occur elsewhere.",
+    "score": 76
+   },
+   "34": {
+    "observation": "A dip around 135–139 is followed by a rise through 143–145, within a broader changing baseline.",
+    "score": 40
+   },
+   "35": {
+    "observation": "A dip around 135–139 is followed by a rise through 143–145, within a broader changing baseline.",
+    "score": 40
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 374,
+  "prompt_tokens": 3980,
+  "total_tokens": 4354,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 19,
+  "start": 27540,
+  "end": 27586,
+  "lo": 27140,
+  "step": 3,
+  "n": 282,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-1_iv19_p1.png",
+   "machine-1-1_iv19_p2.png",
+   "machine-1-1_iv19_p3.png",
+   "machine-1-1_iv19_p4.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "Two sharp upward spikes occur around indices 138–140, although a comparable spike also appears near 206.",
+    "score": 70
+   },
+   "1": {
+    "observation": "The noisy series continues declining through indices 133–148 without a distinct event-specific change.",
+    "score": 5
+   },
+   "2": {
+    "observation": "A gradual decline continues through indices 133–148 without a distinct localized change.",
+    "score": 2
+   },
+   "3": {
+    "observation": "The existing gradual decline continues through indices 133–148 and beyond.",
+    "score": 2
+   },
+   "5": {
+    "observation": "The post-spike level decays through indices 133–148, similar to the decay after earlier periodic spikes.",
+    "score": 5
+   },
+   "6": {
+    "observation": "Small fluctuations and a slight decline occur in indices 133–148, following a recurring spike near 127.",
+    "score": 3
+   },
+   "8": {
+    "observation": "An isolated, exceptionally large two-point spike occurs at indices 137–138.",
+    "score": 100
+   },
+   "9": {
+    "observation": "No clear change occurs in indices 133–148; larger isolated spikes occur elsewhere.",
+    "score": 0
+   },
+   "10": {
+    "observation": "A few modest spikes occur near indices 143–148, but similar or larger spikes recur throughout the row.",
+    "score": 5
+   },
+   "11": {
+    "observation": "A prominent narrow spike occurs at indices 137–138, standing above the surrounding low level.",
+    "score": 92
+   },
+   "12": {
+    "observation": "An isolated, very large narrow spike occurs at indices 137–138.",
+    "score": 99
+   },
+   "13": {
+    "observation": "An isolated, exceptionally large narrow spike occurs at indices 137–138.",
+    "score": 100
+   },
+   "14": {
+    "observation": "A conspicuous isolated spike occurs at indices 137–138 against a gradually declining baseline.",
+    "score": 98
+   },
+   "15": {
+    "observation": "A few modest spikes occur near indices 143–148, but similar or larger spikes recur throughout the row.",
+    "score": 5
+   },
+   "18": {
+    "observation": "The gradual decline already underway continues through indices 133–148.",
+    "score": 2
+   },
+   "19": {
+    "observation": "The gradual decline already underway continues through indices 133–148.",
+    "score": 2
+   },
+   "20": {
+    "observation": "The gradual decline already underway continues through indices 133–148.",
+    "score": 2
+   },
+   "21": {
+    "observation": "The gradual decline already underway continues through indices 133–148.",
+    "score": 2
+   },
+   "22": {
+    "observation": "A steep decline begins around index 132 and continues across the band, with low levels persisting afterward.",
+    "score": 30
+   },
+   "23": {
+    "observation": "A noisy gradual decline continues through indices 133–148, having started earlier.",
+    "score": 3
+   },
+   "24": {
+    "observation": "The gradual decline already underway continues through indices 133–148.",
+    "score": 2
+   },
+   "25": {
+    "observation": "A noisy gradual decline continues through indices 133–148, having started earlier.",
+    "score": 3
+   },
+   "26": {
+    "observation": "No clear change; the channel remains flat at zero.",
+    "score": 0
+   },
+   "27": {
+    "observation": "The gradual decline already underway continues through indices 133–148.",
+    "score": 2
+   },
+   "28": {
+    "observation": "No clear change; the channel remains flat at zero.",
+    "score": 0
+   },
+   "29": {
+    "observation": "The channel steps slightly downward around indices 138–148, continuing an earlier decline.",
+    "score": 3
+   },
+   "30": {
+    "observation": "The gradual decline already underway continues through indices 133–148.",
+    "score": 2
+   },
+   "31": {
+    "observation": "The gradual decline already underway continues through indices 133–148.",
+    "score": 2
+   },
+   "32": {
+    "observation": "The channel stays at zero through indices 133–148, as it does for a long surrounding stretch.",
+    "score": 0
+   },
+   "33": {
+    "observation": "No clear change occurs in indices 133–148 relative to the ongoing small fluctuations.",
+    "score": 0
+   },
+   "34": {
+    "observation": "The gradual decline continues through the band, with a small step down near index 148.",
+    "score": 4
+   },
+   "35": {
+    "observation": "The gradual decline continues through the band, with a small step down near index 148.",
+    "score": 4
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 828,
+  "prompt_tokens": 10120,
+  "total_tokens": 10948,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 10117,
+   "cached_tokens": 0
+  }
+ }
+}

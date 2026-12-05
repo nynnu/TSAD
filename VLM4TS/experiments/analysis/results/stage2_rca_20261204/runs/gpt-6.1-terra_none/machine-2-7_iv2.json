@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-7",
+  "interval": 2,
+  "start": 5481,
+  "end": 5549,
+  "lo": 5081,
+  "step": 3,
+  "n": 290,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   19,
+   20,
+   21,
+   24,
+   25,
+   27,
+   29,
+   30,
+   31,
+   34,
+   35
+  ],
+  "images": [
+   "machine-2-7_iv2_p1.png",
+   "machine-2-7_iv2_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The signal rises from about 120 and develops several sharp peaks at 139–146, with its largest spike at 145–146, before falling.",
+    "score": 99
+   },
+   "1": {
+    "observation": "A small rise culminates in a very sharp, isolated spike at 145–146, followed by a rapid return toward baseline.",
+    "score": 98
+   },
+   "2": {
+    "observation": "A rise beginning near 125 culminates in a sharp peak at 146–147, followed by a rapid decline.",
+    "score": 97
+   },
+   "3": {
+    "observation": "The signal rises from about 125, peaks sharply at 146–147, and then decays gradually beyond the band.",
+    "score": 97
+   },
+   "6": {
+    "observation": "A decline already under way before the band continues through it, reaching a low around 155–165.",
+    "score": 40
+   },
+   "19": {
+    "observation": "The signal rises from about 120 to a jagged peak at 145–146 and then gradually declines, although a separate spike occurs near 39.",
+    "score": 90
+   },
+   "20": {
+    "observation": "The signal rises steeply from about 120 to a plateau around 137–147, then declines, but a larger rise occurs near 285–289.",
+    "score": 75
+   },
+   "21": {
+    "observation": "The signal rises steeply from about 120 to a high plateau around 137–147 and then declines, with another large rise near 285–289.",
+    "score": 82
+   },
+   "24": {
+    "observation": "The signal rises steeply from about 120 to a broad peak around 140–148 and then declines, remaining elevated afterward.",
+    "score": 85
+   },
+   "25": {
+    "observation": "The signal falls from around 120, with a steeper drop through 135–158 to its lowest level, before gradually recovering.",
+    "score": 78
+   },
+   "27": {
+    "observation": "The signal rises steeply from about 120 to a plateau around 137–147, then declines, but a larger rise occurs near 285–289.",
+    "score": 75
+   },
+   "29": {
+    "observation": "The channel is mostly high during the band, but similar high and low switches occur extensively elsewhere.",
+    "score": 10
+   },
+   "30": {
+    "observation": "The signal rises steeply from about 120 to a high plateau around 137–147 and then declines, with another large rise near 285–289.",
+    "score": 82
+   },
+   "31": {
+    "observation": "The signal rises from about 120 to a broad, irregular peak around 135–147, then declines in steps.",
+    "score": 88
+   },
+   "34": {
+    "observation": "The signal rises steeply from about 120 to a broad plateau around 137–147, then gradually declines.",
+    "score": 90
+   },
+   "35": {
+    "observation": "The signal rises steeply from about 120 to a broad plateau around 137–147, then gradually declines.",
+    "score": 90
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 583,
+  "prompt_tokens": 5208,
+  "total_tokens": 5791,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

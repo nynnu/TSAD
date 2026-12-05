@@ -1,0 +1,119 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-8",
+  "interval": 12,
+  "start": 23564,
+  "end": 23612,
+  "lo": 23164,
+  "step": 3,
+  "n": 283,
+  "candidates": [
+   0,
+   2,
+   3,
+   6,
+   9,
+   11,
+   13,
+   18,
+   19,
+   20,
+   21,
+   24,
+   27,
+   29,
+   30,
+   31
+  ],
+  "images": [
+   "machine-3-8_iv12_p1.png",
+   "machine-3-8_iv12_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The elevated level peaks around 139–140 and drops sharply by 145.",
+    "score": 95
+   },
+   "2": {
+    "observation": "The elevated level peaks around 140, then falls sharply through 146 with a small rebound near 151.",
+    "score": 97
+   },
+   "3": {
+    "observation": "The elevated level peaks around 140–141 and then declines steadily through and beyond the band.",
+    "score": 94
+   },
+   "6": {
+    "observation": "A brief spike occurs at 138, but comparable spikes appear near 75, 201 and 267.",
+    "score": 35
+   },
+   "9": {
+    "observation": "Two unusually large spikes occur at 138 and 144–145, exceeding the smaller spikes elsewhere.",
+    "score": 88
+   },
+   "11": {
+    "observation": "A narrow spike occurs around 144–145, but similarly sized spikes occur near 28–31 and 203–204.",
+    "score": 30
+   },
+   "13": {
+    "observation": "Several sharp peaks occur around 139–148, but similar repeated peaks appear throughout the row.",
+    "score": 15
+   },
+   "18": {
+    "observation": "The elevated level peaks near 140 and drops abruptly by 145.",
+    "score": 99
+   },
+   "19": {
+    "observation": "The elevated level peaks near 140 and drops abruptly by 145.",
+    "score": 99
+   },
+   "20": {
+    "observation": "The elevated level peaks near 140 and drops abruptly by 145.",
+    "score": 98
+   },
+   "21": {
+    "observation": "The elevated level peaks near 140 and drops abruptly by 145.",
+    "score": 99
+   },
+   "24": {
+    "observation": "A cluster of on-off pulses occurs around 134–148, but similar pulses and clusters appear elsewhere.",
+    "score": 25
+   },
+   "27": {
+    "observation": "The elevated level peaks near 140 and drops abruptly by 145.",
+    "score": 98
+   },
+   "29": {
+    "observation": "A single spike occurs near 145, matching many isolated spikes elsewhere.",
+    "score": 5
+   },
+   "30": {
+    "observation": "The elevated level peaks near 140 and drops abruptly by 145.",
+    "score": 99
+   },
+   "31": {
+    "observation": "The elevated level peaks around 139–140 and falls sharply by 145.",
+    "score": 90
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 434,
+  "prompt_tokens": 5208,
+  "total_tokens": 5642,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 5205,
+   "cached_tokens": 0
+  }
+ }
+}

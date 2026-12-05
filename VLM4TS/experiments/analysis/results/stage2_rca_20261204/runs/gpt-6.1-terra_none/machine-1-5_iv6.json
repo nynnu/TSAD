@@ -1,0 +1,109 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-5",
+  "interval": 6,
+  "start": 14202,
+  "end": 14294,
+  "lo": 13802,
+  "step": 3,
+  "n": 298,
+  "candidates": [
+   0,
+   1,
+   2,
+   6,
+   11,
+   12,
+   18,
+   19,
+   22,
+   24,
+   29,
+   32,
+   34,
+   35
+  ],
+  "images": [
+   "machine-1-5_iv6_p1.png",
+   "machine-1-5_iv6_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A small rise begins around 125 and persists through the band, with a bump near 159, but much larger spikes occur at 88–89 and 239–242.",
+    "score": 35
+   },
+   "1": {
+    "observation": "No clear change is visible in the band; the dominant spike occurs around 239–242.",
+    "score": 5
+   },
+   "2": {
+    "observation": "No clear change is visible in the band; the prominent spike and decay occur around 239–248.",
+    "score": 0
+   },
+   "6": {
+    "observation": "Small fluctuations occur around 125–170, but similar changes occur elsewhere and a much larger spike occurs at 239–244.",
+    "score": 15
+   },
+   "11": {
+    "observation": "A brief peak occurs around 144–145, but comparable spikes appear elsewhere in this noisy row.",
+    "score": 35
+   },
+   "12": {
+    "observation": "Two brief spikes appear at 140 and 144, with a similar spike at 217 and a larger one at 241.",
+    "score": 45
+   },
+   "18": {
+    "observation": "The channel rises sharply around 122–135 and remains elevated and oscillatory through the band, although elevated activity also continues later.",
+    "score": 80
+   },
+   "19": {
+    "observation": "A modest rise and fluctuations appear around 125–163, including a bump at 159, but larger or comparable changes occur elsewhere.",
+    "score": 35
+   },
+   "22": {
+    "observation": "The channel rises steeply around 121–135 to a high, sustained oscillatory level through the band, with another elevated period later.",
+    "score": 98
+   },
+   "24": {
+    "observation": "A steep rise around 125–135 leads to sustained oscillations through the band, although similar oscillations recur later at lower levels.",
+    "score": 90
+   },
+   "29": {
+    "observation": "A single narrow spike occurs at 158, but an equally large spike also occurs at 234.",
+    "score": 40
+   },
+   "32": {
+    "observation": "No clear change occurs in the band; the narrow spikes follow the same regular pattern seen elsewhere.",
+    "score": 5
+   },
+   "34": {
+    "observation": "A steep rise around 125–132 leads to a sustained high oscillatory plateau through the band, with another elevated period around 200–240.",
+    "score": 92
+   },
+   "35": {
+    "observation": "A steep rise around 125–132 leads to a sustained high oscillatory plateau through the band, with another elevated period around 200–240.",
+    "score": 92
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 492,
+  "prompt_tokens": 4620,
+  "total_tokens": 5112,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4617,
+   "cached_tokens": 0
+  }
+ }
+}

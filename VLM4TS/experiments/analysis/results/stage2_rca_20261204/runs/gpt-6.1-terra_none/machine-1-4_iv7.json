@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-4",
+  "interval": 7,
+  "start": 14923,
+  "end": 14965,
+  "lo": 14523,
+  "step": 3,
+  "n": 281,
+  "candidates": [
+   1,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   15,
+   29,
+   33
+  ],
+  "images": [
+   "machine-1-4_iv7_p1.png",
+   "machine-1-4_iv7_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A brief peak occurs near index 140, amid a broader decline and other comparable fluctuations.",
+    "score": 35
+   },
+   "8": {
+    "observation": "A sharp spike at index 139 rises well above the usual recurring pulses.",
+    "score": 90
+   },
+   "9": {
+    "observation": "A spike at index 147 occurs alongside similar isolated spikes elsewhere, including near 155 and 162.",
+    "score": 20
+   },
+   "10": {
+    "observation": "A spike at index 147 is followed by similar spikes near 155 and 162, with another near 62.",
+    "score": 20
+   },
+   "11": {
+    "observation": "A sharp isolated spike at index 139 greatly exceeds the usual fluctuations.",
+    "score": 99
+   },
+   "12": {
+    "observation": "A spike at index 139 is distinctly taller than the recurring pulses elsewhere.",
+    "score": 85
+   },
+   "14": {
+    "observation": "A sharp spike at index 139 greatly exceeds the recurring pulses throughout the row.",
+    "score": 99
+   },
+   "15": {
+    "observation": "A sharp spike at index 139 greatly exceeds the regular pulses elsewhere.",
+    "score": 98
+   },
+   "29": {
+    "observation": "A single brief spike at index 141 interrupts an otherwise flat series.",
+    "score": 96
+   },
+   "33": {
+    "observation": "A sharp spike at index 141 stands above the baseline, although a smaller spike also occurs near 73.",
+    "score": 93
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 274,
+  "prompt_tokens": 3392,
+  "total_tokens": 3666,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}

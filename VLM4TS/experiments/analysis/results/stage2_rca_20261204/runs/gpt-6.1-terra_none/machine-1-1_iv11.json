@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-1",
+  "interval": 11,
+  "start": 18265,
+  "end": 18335,
+  "lo": 17865,
+  "step": 3,
+  "n": 290,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   11,
+   12,
+   13,
+   14,
+   18,
+   21,
+   22,
+   25,
+   27
+  ],
+  "images": [
+   "machine-1-1_iv11_p1.png",
+   "machine-1-1_iv11_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "The elevated plateau drops abruptly near index 154, at the end of the band, although a similar abrupt rise occurred near 68.",
+    "score": 78
+   },
+   "1": {
+    "observation": "A small, noisy bump appears around indices 143–153, followed by a much larger rise peaking near 202.",
+    "score": 32
+   },
+   "2": {
+    "observation": "A modest bump appears around indices 145–153 before a larger rise peaks near 203.",
+    "score": 30
+   },
+   "3": {
+    "observation": "A smooth bump appears around indices 145–154, followed by a much larger rise peaking near 203.",
+    "score": 28
+   },
+   "8": {
+    "observation": "Small spikes occur near indices 146 and 152, but a much larger spike occurs near 68.",
+    "score": 30
+   },
+   "9": {
+    "observation": "A sharp spike at index 144 is the row's largest, with a smaller spike near 135 and substantial spikes elsewhere.",
+    "score": 90
+   },
+   "11": {
+    "observation": "Large spikes occur near indices 135–136 and 144–145, but similarly large bursts appear around 78–89.",
+    "score": 72
+   },
+   "12": {
+    "observation": "A prominent spike at index 144 and a smaller burst near 135–136 resemble other large spikes near 68 and 89.",
+    "score": 80
+   },
+   "13": {
+    "observation": "Small spikes occur near indices 146 and 152, dwarfed by the spike near 68.",
+    "score": 25
+   },
+   "14": {
+    "observation": "Several spikes appear around indices 130–152, including peaks near 146 and 152, but comparable spikes occur earlier.",
+    "score": 48
+   },
+   "18": {
+    "observation": "The channel begins a gradual rise around indices 133–156 that continues to a much larger peak near 202.",
+    "score": 20
+   },
+   "21": {
+    "observation": "The channel begins a gradual rise around indices 133–156 that continues to a much larger peak near 202.",
+    "score": 20
+   },
+   "22": {
+    "observation": "The channel rises sharply from its prolonged low level around indices 130–140, reaching its usual ceiling during the band.",
+    "score": 85
+   },
+   "25": {
+    "observation": "A modest noisy rise starts around indices 143–156 and continues to a larger peak near 202.",
+    "score": 22
+   },
+   "27": {
+    "observation": "The channel begins a gradual rise around indices 133–156 that continues to a much larger peak near 202.",
+    "score": 20
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 498,
+  "prompt_tokens": 4940,
+  "total_tokens": 5438,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

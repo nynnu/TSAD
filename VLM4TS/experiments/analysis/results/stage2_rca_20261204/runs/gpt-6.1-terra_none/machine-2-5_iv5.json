@@ -1,0 +1,73 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-5",
+  "interval": 5,
+  "start": 14218,
+  "end": 14276,
+  "lo": 13818,
+  "step": 3,
+  "n": 286,
+  "candidates": [
+   5,
+   6,
+   9,
+   12,
+   29,
+   31,
+   33
+  ],
+  "images": [
+   "machine-2-5_iv5_p1.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "The channel rises sharply to a peak around indices 147–150, then drops, exceeding an earlier rise near 125.",
+    "score": 85
+   },
+   "6": {
+    "observation": "A sharp jump around indices 147–150 interrupts a low baseline, although similarly high levels occur earlier in the row.",
+    "score": 78
+   },
+   "9": {
+    "observation": "A single isolated spike appears at index 141 against an otherwise nearly flat baseline.",
+    "score": 94
+   },
+   "12": {
+    "observation": "Spikes appear at indices 136 and 141–142, with the largest at 141 substantially exceeding the isolated spike at 36.",
+    "score": 96
+   },
+   "29": {
+    "observation": "Brief downward switches around indices 142 and 147–149 resemble frequent switches elsewhere in the row.",
+    "score": 10
+   },
+   "31": {
+    "observation": "Several brief peaks around indices 137–141 interrupt a gradual decline, reaching levels similar to the earlier broad peak.",
+    "score": 55
+   },
+   "33": {
+    "observation": "A distinctive cluster of large spikes appears at indices 137–141 against an otherwise nearly flat baseline.",
+    "score": 100
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 230,
+  "prompt_tokens": 2484,
+  "total_tokens": 2714,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 2481,
+   "cached_tokens": 0
+  }
+ }
+}

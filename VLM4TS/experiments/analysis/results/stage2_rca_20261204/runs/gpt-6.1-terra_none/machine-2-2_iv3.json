@@ -1,0 +1,104 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-2",
+  "interval": 3,
+  "start": 10363,
+  "end": 10451,
+  "lo": 9963,
+  "step": 3,
+  "n": 296,
+  "candidates": [
+   1,
+   2,
+   6,
+   9,
+   10,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   25,
+   31
+  ],
+  "images": [
+   "machine-2-2_iv3_p1.png",
+   "machine-2-2_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "A brief peak occurs at 135–136, but comparable or larger peaks appear around 169–175.",
+    "score": 20
+   },
+   "2": {
+    "observation": "A peak at 136 and smaller humps around 140 and 155 occur within the band, with similar peaks elsewhere.",
+    "score": 20
+   },
+   "6": {
+    "observation": "Two rises peak near 140 and 154–155, but similar elevated episodes occur around 50, 79 and 185–190.",
+    "score": 25
+   },
+   "9": {
+    "observation": "A sharp spike occurs at 140, but similar or larger spikes also occur at 50, 199 and 259.",
+    "score": 20
+   },
+   "10": {
+    "observation": "A sharp spike occurs at 140, but several comparable or larger spikes occur outside the band.",
+    "score": 15
+   },
+   "18": {
+    "observation": "A narrow peak at 140 rises above the usual oscillation, though smaller peaks also occur near 50 and 96.",
+    "score": 40
+   },
+   "19": {
+    "observation": "A sharp peak at 140–141 is the largest in the row, although a substantial similar spike occurs at 50.",
+    "score": 50
+   },
+   "20": {
+    "observation": "A brief peak at 140 interrupts the regular oscillation but is only moderately above its usual range.",
+    "score": 20
+   },
+   "21": {
+    "observation": "A brief peak at 140 stands above the regular oscillation, with a smaller similar peak at 50.",
+    "score": 30
+   },
+   "22": {
+    "observation": "A sharp spike at 155 is much larger than the recurring smaller pulses elsewhere.",
+    "score": 90
+   },
+   "23": {
+    "observation": "An isolated, exceptionally large spike occurs at 153–155 against an otherwise nearly flat baseline.",
+    "score": 100
+   },
+   "25": {
+    "observation": "An isolated, exceptionally large spike occurs at 153–155 against an otherwise nearly flat baseline.",
+    "score": 100
+   },
+   "31": {
+    "observation": "A prominent isolated spike at 154–155 greatly exceeds the small fluctuations elsewhere.",
+    "score": 98
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 410,
+  "prompt_tokens": 4300,
+  "total_tokens": 4710,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4297,
+   "cached_tokens": 0
+  }
+ }
+}

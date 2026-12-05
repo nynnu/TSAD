@@ -1,0 +1,84 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-2",
+  "interval": 9,
+  "start": 20185,
+  "end": 20295,
+  "lo": 19745,
+  "step": 3,
+  "n": 330,
+  "candidates": [
+   5,
+   10,
+   11,
+   12,
+   14,
+   17,
+   22,
+   29,
+   31
+  ],
+  "images": [
+   "machine-1-2_iv9_p1.png",
+   "machine-1-2_iv9_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "The channel drops sharply to its minimum around index 164, then ramps to its maximum by about 174 and remains elevated after the band.",
+    "score": 85
+   },
+   "10": {
+    "observation": "A spike at 156 precedes a high plateau around 163–174, followed by several spikes through about 190.",
+    "score": 99
+   },
+   "11": {
+    "observation": "After a spike near 156, the channel rises to an unusually high plateau around 164–174 and then falls.",
+    "score": 99
+   },
+   "12": {
+    "observation": "A spike near 156 is followed by a near-maximum plateau around 163–174, unlike the otherwise near-zero baseline.",
+    "score": 100
+   },
+   "14": {
+    "observation": "There is a modest spike at 156 and a larger spike just after the band at 185, but comparable spikes also occur near 101–105.",
+    "score": 45
+   },
+   "17": {
+    "observation": "A brief spike appears at 163, but a larger spike occurs at 37 and another appears at 238.",
+    "score": 20
+   },
+   "22": {
+    "observation": "A prominent isolated spike occurs at 150, with a smaller spike near 180; another substantial spike occurs at 315.",
+    "score": 75
+   },
+   "29": {
+    "observation": "A single isolated spike at 163 interrupts an otherwise flat baseline.",
+    "score": 95
+   },
+   "31": {
+    "observation": "A brief spike at 163 matches identical spikes at 43, 56, and 145.",
+    "score": 25
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 307,
+  "prompt_tokens": 3072,
+  "total_tokens": 3379,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3069,
+   "cached_tokens": 0
+  }
+ }
+}

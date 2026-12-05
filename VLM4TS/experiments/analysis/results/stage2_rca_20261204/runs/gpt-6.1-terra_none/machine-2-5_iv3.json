@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-2-5",
+  "interval": 3,
+  "start": 9442,
+  "end": 9583,
+  "lo": 8878,
+  "step": 4,
+  "n": 318,
+  "candidates": [
+   5,
+   6,
+   8,
+   11,
+   12,
+   14,
+   19,
+   23,
+   24,
+   25,
+   29,
+   32
+  ],
+  "images": [
+   "machine-2-5_iv3_p1.png",
+   "machine-2-5_iv3_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "A sharp rise around indices 170–173 is followed by a gradual decline, although comparable peaks occur elsewhere.",
+    "score": 70
+   },
+   "6": {
+    "observation": "A sharp step up around indices 170–173 reaches the row's highest level and is followed by a long decline.",
+    "score": 94
+   },
+   "8": {
+    "observation": "A narrow spike at index 150 stands well above baseline, but a larger spike occurs at 104.",
+    "score": 76
+   },
+   "11": {
+    "observation": "A cluster of unusually large spikes appears around indices 149–156, with the largest at 156.",
+    "score": 98
+   },
+   "12": {
+    "observation": "Several spikes cluster around indices 149–156, although a larger isolated spike occurs at 104.",
+    "score": 84
+   },
+   "14": {
+    "observation": "An exceptional narrow spike occurs at index 150, followed by smaller spikes around 151 and 156.",
+    "score": 99
+   },
+   "19": {
+    "observation": "Brief spikes occur near indices 141 and 173–180, but similar spikes appear elsewhere.",
+    "score": 46
+   },
+   "23": {
+    "observation": "The channel rises to a high plateau near indices 136–141 and stays elevated through the band, continuing an earlier upward trend.",
+    "score": 42
+   },
+   "24": {
+    "observation": "The channel remains near its low baseline throughout indices 141–176, with only small fluctuations.",
+    "score": 8
+   },
+   "25": {
+    "observation": "The channel rises to a high plateau near indices 136–141 and stays elevated through the band, continuing an earlier upward trend.",
+    "score": 42
+   },
+   "29": {
+    "observation": "The channel switches repeatedly between two levels around indices 138–180, then spends more time at the upper level.",
+    "score": 48
+   },
+   "32": {
+    "observation": "Brief spikes occur near indices 141 and 173–180, with some smaller activity elsewhere.",
+    "score": 51
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 380,
+  "prompt_tokens": 3980,
+  "total_tokens": 4360,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 21,
+  "start": 20861,
+  "end": 20911,
+  "lo": 20461,
+  "step": 3,
+  "n": 284,
+  "candidates": [
+   9,
+   10,
+   12,
+   13,
+   15,
+   22,
+   24,
+   25,
+   26,
+   29,
+   31,
+   34,
+   35,
+   36,
+   37
+  ],
+  "images": [
+   "machine-3-3_iv21_p1.png",
+   "machine-3-3_iv21_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "9": {
+    "observation": "A sharp, isolated spike at index 146 dwarfs the smaller spikes elsewhere.",
+    "score": 100
+   },
+   "10": {
+    "observation": "A sharp, isolated spike at index 146 greatly exceeds the small fluctuations elsewhere.",
+    "score": 99
+   },
+   "12": {
+    "observation": "A narrow spike at index 146 is the row's largest, amid fluctuations that also occur elsewhere.",
+    "score": 72
+   },
+   "13": {
+    "observation": "No clear change; small oscillations around indices 133–149 resemble those elsewhere.",
+    "score": 5
+   },
+   "15": {
+    "observation": "A cluster of rapid spikes occurs around indices 138–155, but similarly high spikes recur throughout the row.",
+    "score": 28
+   },
+   "22": {
+    "observation": "The channel oscillates around indices 133–149 while declining, with comparable fluctuations later and a larger spike near 121–122.",
+    "score": 15
+   },
+   "24": {
+    "observation": "The channel oscillates around indices 133–149 while declining, with comparable fluctuations later and a larger spike near 121–122.",
+    "score": 15
+   },
+   "25": {
+    "observation": "A brief bump around indices 138–143 is followed by a drop, within a broader declining trend.",
+    "score": 18
+   },
+   "26": {
+    "observation": "A solitary spike at index 137 rises from an otherwise flat baseline.",
+    "score": 100
+   },
+   "29": {
+    "observation": "A pronounced pulse rises around indices 139–142, but similar or larger pulses occur near indices 82–85.",
+    "score": 52
+   },
+   "31": {
+    "observation": "Small dips and oscillations occur around indices 133–146 during an existing decline, much smaller than the rise near 75–84.",
+    "score": 12
+   },
+   "34": {
+    "observation": "Oscillations around indices 133–149 continue beyond the band and are less distinctive than the spike near 121–122.",
+    "score": 15
+   },
+   "35": {
+    "observation": "Oscillations around indices 133–149 continue beyond the band and are less distinctive than the spike near 121–122.",
+    "score": 15
+   },
+   "36": {
+    "observation": "Oscillations around indices 133–149 continue beyond the band and are less distinctive than the spike near 121–122.",
+    "score": 15
+   },
+   "37": {
+    "observation": "Oscillations around indices 133–149 continue beyond the band and are less distinctive than the spike near 121–122.",
+    "score": 15
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 482,
+  "prompt_tokens": 4940,
+  "total_tokens": 5422,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 4937,
+   "cached_tokens": 0
+  }
+ }
+}

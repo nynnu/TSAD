@@ -1,0 +1,99 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 16,
+  "start": 16187,
+  "end": 16225,
+  "lo": 15787,
+  "step": 3,
+  "n": 280,
+  "candidates": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   18,
+   20,
+   21,
+   22,
+   24,
+   27,
+   30
+  ],
+  "images": [
+   "machine-3-3_iv16_p1.png",
+   "machine-3-3_iv16_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "0": {
+    "observation": "A sharp isolated spike occurs at index 139 and quickly returns to its previous level.",
+    "score": 89
+   },
+   "1": {
+    "observation": "An exceptionally large, narrow spike occurs at index 139, followed by a smaller bump around 147–150.",
+    "score": 100
+   },
+   "2": {
+    "observation": "A sharp spike at index 139 decays through 145, followed by a smaller bump around 147–152.",
+    "score": 98
+   },
+   "3": {
+    "observation": "A sharp rise peaks at index 139 and decays gradually, with a secondary bump around 147–152.",
+    "score": 93
+   },
+   "5": {
+    "observation": "The channel continues recovering from a deep drop at index 120 and reaches its usual ceiling around 138–145, a pattern also seen elsewhere.",
+    "score": 10
+   },
+   "18": {
+    "observation": "A brief spike at index 139 rises above the local level and quickly subsides.",
+    "score": 70
+   },
+   "20": {
+    "observation": "A brief spike at index 139 is visible, although a comparable spike occurs around index 239.",
+    "score": 57
+   },
+   "21": {
+    "observation": "A modest peak at index 139 and a smaller bump around 142 are overshadowed by a larger spike near 239.",
+    "score": 38
+   },
+   "22": {
+    "observation": "Small peaks around indices 139 and 142 contrast with a much larger spike near 239–240.",
+    "score": 23
+   },
+   "24": {
+    "observation": "A modest peak at index 139 and a second bump around 142 are smaller than the spike near 239–240.",
+    "score": 32
+   },
+   "27": {
+    "observation": "A brief spike at index 139 is visible, although a comparable spike occurs around index 239.",
+    "score": 57
+   },
+   "30": {
+    "observation": "A modest peak at index 139 and a smaller bump around 142 are overshadowed by a larger spike near 239.",
+    "score": 38
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 388,
+  "prompt_tokens": 3980,
+  "total_tokens": 4368,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3977,
+   "cached_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-1-3",
+  "interval": 8,
+  "start": 13850,
+  "end": 13928,
+  "lo": 13450,
+  "step": 3,
+  "n": 293,
+  "candidates": [
+   5,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   19,
+   20
+  ],
+  "images": [
+   "machine-1-3_iv8_p1.png",
+   "machine-1-3_iv8_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "5": {
+    "observation": "A sharp cluster rises around indices 140–154, peaking at 147, although the opening values are also elevated.",
+    "score": 91
+   },
+   "8": {
+    "observation": "A dense cluster of large spikes appears around indices 140–154, unlike the isolated earlier spikes near 13 and 57.",
+    "score": 96
+   },
+   "9": {
+    "observation": "No clear change occurs in the band; the main isolated spike is earlier at index 123.",
+    "score": 0
+   },
+   "10": {
+    "observation": "No clear change occurs in the band; the main isolated spike is earlier at index 123.",
+    "score": 0
+   },
+   "11": {
+    "observation": "A large sustained burst with several peaks appears around indices 140–154, much broader than the earlier isolated spikes.",
+    "score": 99
+   },
+   "12": {
+    "observation": "A cluster of large step-like spikes appears around indices 140–154, whereas earlier spikes are isolated.",
+    "score": 97
+   },
+   "13": {
+    "observation": "The regular oscillations become larger and more elevated around indices 140–154, but similar oscillations occur throughout the row.",
+    "score": 65
+   },
+   "14": {
+    "observation": "A large sustained burst with multiple peaks appears around indices 140–154, much broader than the earlier isolated spikes.",
+    "score": 99
+   },
+   "15": {
+    "observation": "A cluster of large step-like spikes appears around indices 140–154, rising well above the usual periodic pulses and earlier isolated spikes.",
+    "score": 98
+   },
+   "19": {
+    "observation": "No clear change occurs in the band; the channel remains near the low level reached before it.",
+    "score": 2
+   },
+   "20": {
+    "observation": "No clear change occurs in the band; the channel remains near the low level reached before it.",
+    "score": 2
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 356,
+  "prompt_tokens": 3712,
+  "total_tokens": 4068,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3709,
+   "cached_tokens": 0
+  }
+ }
+}

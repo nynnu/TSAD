@@ -1,0 +1,89 @@
+{
+ "model": "gpt-6.1-terra",
+ "effort": "none",
+ "window": {
+  "entity": "machine-3-3",
+  "interval": 22,
+  "start": 22958,
+  "end": 23039,
+  "lo": 22558,
+  "step": 3,
+  "n": 294,
+  "candidates": [
+   1,
+   12,
+   13,
+   22,
+   24,
+   25,
+   34,
+   35,
+   36,
+   37
+  ],
+  "images": [
+   "machine-3-3_iv22_p1.png",
+   "machine-3-3_iv22_p2.png"
+  ]
+ },
+ "response": {
+  "channels": {
+   "1": {
+    "observation": "No clear change occurs in the band; the dominant spikes occur later at indices 201–206.",
+    "score": 5
+   },
+   "12": {
+    "observation": "Two conspicuous sharp spikes occur at indices 145 and 155 amid smaller fluctuations.",
+    "score": 95
+   },
+   "13": {
+    "observation": "Fluctuations become somewhat larger around indices 143–155, but similar oscillations occur before and after the band.",
+    "score": 35
+   },
+   "22": {
+    "observation": "The level rises abruptly around index 133 and oscillates through 160, although comparable levels occur later.",
+    "score": 70
+   },
+   "24": {
+    "observation": "A step up around index 133 is followed by repeated peaks through 158, before dropping near 160.",
+    "score": 85
+   },
+   "25": {
+    "observation": "A modest rise and several fluctuations occur around indices 137–155, but larger changes also occur earlier.",
+    "score": 20
+   },
+   "34": {
+    "observation": "An abrupt rise at index 133 leads to repeated pronounced peaks through 158, followed by a drop around 160.",
+    "score": 93
+   },
+   "35": {
+    "observation": "An abrupt rise at index 133 leads to repeated pronounced peaks through 158, followed by a drop around 160.",
+    "score": 93
+   },
+   "36": {
+    "observation": "An abrupt rise at index 133 leads to repeated pronounced peaks through 158, followed by a drop around 160.",
+    "score": 93
+   },
+   "37": {
+    "observation": "An abrupt rise at index 133 leads to repeated pronounced peaks through 158, followed by a drop around 160.",
+    "score": 93
+   }
+  }
+ },
+ "usage": {
+  "completion_tokens": 323,
+  "prompt_tokens": 3392,
+  "total_tokens": 3715,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": 3389,
+   "cached_tokens": 0
+  }
+ }
+}
