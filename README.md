@@ -1,4 +1,6 @@
-# Zero-Shot Anomaly Detection and Channel Diagnosis in Multivariate Time Series with Vision Models
+# ZViAD: Zero-Shot Visual Anomaly Detection in Multivariate Time Series
+
+ZViAD detects anomalies in multivariate time series, identifies **when** they occur and **which** channels are affected, and explains **why** those channels stand out.
 
 **Nayeon Kim and Nayoung Kim** · Advisor: Sungyong Baik
 
@@ -6,7 +8,7 @@ Department of Data Science, Hanyang University · Graduation Project, 2026
 
 [Paper (PDF)](docs/final/paper.pdf) · [Poster (PDF)](docs/final/poster.pdf) · [Results](results/) · [Run guide (Korean)](docs/run.md)
 
-When dozens of server metrics change at once, **when did the anomaly occur, and which channels should an operator inspect first?** This project uses a frozen vision model to detect anomalous intervals in time-series plots. For each interval, it ranks the channels and describes the changes visible in their traces.
+The [paper](docs/final/paper.pdf), *Zero-Shot Anomaly Detection and Channel Diagnosis in Multivariate Time Series with Vision Models*, uses a frozen vision encoder to detect anomalous intervals in line plots. For each interval, ZViAD combines statistical deviations with observations from a vision-language model (VLM) to rank channels for inspection.
 
 On 17 SMD servers, combining statistical and vision-language model (VLM) rankings raised **HR@100 from 0.681 to 0.748**. This measures channel recovery at labeled time steps inside detected intervals. It excludes events missed by the detector.
 
@@ -142,8 +144,8 @@ The position check extends each side of the interval by 10% of the plot width. T
 ### 1. Install and test
 
 ```bash
-git clone https://github.com/gnaynn/ZeroShot-TSAD-Channel-Localization.git
-cd ZeroShot-TSAD-Channel-Localization
+git clone https://github.com/gnaynn/ZViAD.git
+cd ZViAD
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -167,7 +169,7 @@ If the data already exists elsewhere, set `TSAD_DATA` to the **parent of the SMD
 
 ### 3. Restore scores and model responses
 
-The [experiment snapshot](https://github.com/gnaynn/ZeroShot-TSAD-Channel-Localization/tree/a865331b8b75ef66256f0a7aa7a4d052da9f933d) contains 17 score files and 238 VLM responses. A ZIP download lacks the Git history needed to retrieve them.
+The [experiment snapshot](https://github.com/gnaynn/ZViAD/tree/a865331b8b75ef66256f0a7aa7a4d052da9f933d) contains 17 score files and 238 VLM responses. A ZIP download lacks the Git history needed to retrieve them.
 
 ```bash
 git cat-file -e a865331b8b75ef66256f0a7aa7a4d052da9f933d 2>/dev/null || git fetch origin structure-review-20261111
