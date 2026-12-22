@@ -1,64 +1,9 @@
-# Virtual environments
+.DS_Store
+.env*
 .venv/
-venv/
-env/
-
-# Python cache
 __pycache__/
-*.pyc
-*.pyo
-
-# Results (generated locally)
-comparison_results/
-
-# API keys / credentials
-.env
-credentials.yml
-LLM-TSAD/src/credentials.yml
-
-# Claude memory
-.claude/
-
-# Temp files
-*.tmp
-*.log
-
-# IDE
-.vscode/
-
-# Study files
-study/
-
-# macOS
-.DS_Store
-
-# 큰 계산 결과 (코드로 다시 만들 수 있음) — 24~26주차, 10월 분석
-MTSAD/experiments/24주차_원인분석/**/*.npz
-MTSAD/experiments/24주차_원인분석/**/*.npy
-MTSAD/experiments/25주차/**/*.npz
-MTSAD/experiments/26주차/**/*.npz
-MTSAD/experiments/26주차/**/*.npy
-MTSAD/experiments/10월_분석/**/*.npz
-MTSAD/experiments/10월_분석/**/*.npy
-MTSAD/experiments/10월_분석/**/*.pkl
-
-# 10월_분석 큰 CSV (GitHub 100MB/50MB 제한)
-MTSAD/experiments/10월_분석/spike_atlas/spikes_smd.csv
-MTSAD/experiments/10월_분석/spike_atlas/step5_test_features.csv
-MTSAD/experiments/10월_분석/spike_atlas/step6_test_cochannel.csv
-
-# 저장소에 올리지 않음 (로컬 보관): 외부 코드, 원본 VLM4TS, 문서, AI 지시문
-.DS_Store
-reference/
-archive/
-docs/
-MTSAD/claude.md
-MTSAD/agent.md
-MTSAD/src/
-MTSAD/tests/
-MTSAD/asset/
-MTSAD/Workflow.gif
-MTSAD/README.md
-MTSAD/data/
-MTSAD/results/
-MTSAD/k18/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+data/
+outputs/
