@@ -1,39 +1,70 @@
-# TSAD · 다변량 시계열 이상 탐지와 이상 채널 식별
+# Zero-Shot Anomaly Detection and Channel Diagnosis in Multivariate Time Series with Vision Models
 
-**Multivariate Time Series Anomaly Detection and Channel Localization**
+**Nayeon Kim and Nayoung Kim** · Advisor: Sungyong Baik
 
-한양대학교 데이터사이언스학부 졸업 프로젝트 · 2026 · 김나영, 김나연
+Department of Data Science, Hanyang University · Graduation Project, 2026
 
-[논문 PDF](docs/final/paper.pdf) · [포스터 PDF](docs/final/poster.pdf) · [실험 결과](results/) · [실행 가이드](docs/run.md)
+[Paper (PDF)](docs/final/paper.pdf) · [Poster (PDF)](docs/final/poster.pdf) · [Results](results/) · [Run guide (Korean)](docs/run.md)
 
-서버의 여러 지표가 동시에 움직일 때, **언제 이상이 시작됐고 어떤 지표부터 점검해야 할까?** 이 프로젝트는 시계열을 선 그래프로 그려 이상 구간을 찾고, 각 구간에서 점검할 채널을 순서대로 제시한다. 각 채널에는 급등, 하락, 수준 변화처럼 그래프에서 관찰한 현상을 한 문장으로 덧붙인다.
+When dozens of server metrics change at once, **when did the anomaly occur, and which channels should an operator inspect first?** This project uses a frozen vision model to detect anomalous intervals in time-series plots. For each interval, it ranks the channels and describes the changes visible in their traces.
 
-SMD 서버 17대에서 통계 점수와 비전 언어 모델(VLM)의 순위를 결합했을 때, 이상 채널 회수율 **HR@100이 0.681에서 0.748로 높아졌다.** 이 수치는 탐지에 성공한 구간 안에서 채널 순위를 평가한 결과다.
+On 17 SMD servers, combining statistical and vision-language model (VLM) rankings raised **HR@100 from 0.681 to 0.748**. This measures channel recovery at labeled time steps inside detected intervals. It excludes events missed by the detector.
 
-[실제 탐지 사례](#실제-탐지-사례) · [연구 방법](#연구-방법) · [실험 결과](#실험-결과) · [빠른 시작](#빠른-시작) · [새 추론](#새-추론) · [저장소 구조](#저장소-구조) · [한계](#한계)
+[Method](#method) · [Example](#example) · [Results](#results) · [Quick start](#quick-start) · [New inference](#new-inference) · [Repository structure](#repository-structure) · [Limitations](#limitations)
 
-## 실제 탐지 사례
+## Method
 
-SMD의 `machine-1-1`에서 발견한 열 번째 구간이다. Stage 1은 원본 시계열에서 **인덱스 18,048부터 18,137까지**를 이상 구간으로 표시했다. Stage 2는 이 구간을 앞뒤 맥락과 함께 살펴보고, 변화가 두드러진 채널을 골랐다.
+### Stage 1 — When did the anomaly occur?
 
-![machine-1-1의 10번째 탐지 구간. 주황색 영역에서 채널 0은 높은 수준으로 올라가고 채널 8은 짧게 치솟는다.](docs/figures/smd-machine-1-1-event-10.png)
+[![Stage 1 from the poster. A frozen DINOv2 encoder feeds two scoring branches. Their combined score determines the start and end of each anomalous interval.](docs/figures/poster-stage1.png)](docs/figures/poster-stage1.png)
 
-*VLM이 받은 그래프 4장 중 첫 장. 주황색은 탐지 구간이다. 행마다 세로축 범위가 다르다. 가로축은 원본 3시점을 한 묶음으로 줄인 그래프 안의 위치다.*
+[Feature extraction](src/vision.py) · [Interval detection](src/stage1.py) · [Full-size figure](docs/figures/poster-stage1.png)
 
-| 최종 순위 | 채널 | VLM이 관찰한 변화 요약 |
+1. **Render each channel.** Split the signal into non-overlapping windows of 224 time steps. Render each window as a 224 × 224 line plot. DINOv2 ViT-B/14 produces a 16 × 16 grid of patch features. Each column covers 14 time steps.
+2. **Score spikes and changes in level.** Two fixed probes read spike and height information from the patch features. For periodic channels, the method estimates the usual value at each phase and measures departures from that pattern.
+3. **Look for recurring shapes.** For each patch column, find the closest matching column in every other window of the same channel. A shape that appears frequently receives a lower anomaly score than a rare shape.
+4. **Find interval boundaries.** Smooth each branch score, normalize it using the median and interquartile range, and add the two scores. A lower threshold defines candidate intervals. Gaps shorter than 50 time steps are merged. A higher threshold tests each peak. If none passes, the detector retains the strongest candidate, if one exists.
+
+### Stage 2 — Which channels should we inspect, and why?
+
+[![Stage 2 from the poster. The VLM reads each channel in context, scores its changes and provides an observation. Rank fusion combines its scores with robust statistical deviations.](docs/figures/poster-stage2.png)](docs/figures/poster-stage2.png)
+
+[Channel ranking](src/stage2.py) · [Explanation checks](src/explain.py) · [Full-size figure](docs/figures/poster-stage2.png)
+
+Stage 1 supplies the interval boundaries. Stage 2 examines **every nonconstant channel** in the original series. It uses two signals that capture different aspects of a change.
+
+| Signal | How it contributes |
+|---|---|
+| Statistical deviation | Estimate each channel’s typical level and variability using its full test-series median and median absolute deviation (MAD). Take the largest absolute robust z-score inside the interval. |
+| Visual context | Show the VLM aligned plots and a list of large deviations. On each side, the context spans four interval lengths or 400 time steps, whichever is larger, up to the series boundary. The model returns a score from 0 to 100 and a short observation per channel. |
+| Combined ranking | Rank channels separately by each score, assigning larger ranks to larger scores. Add the ranks and sort in descending order. The larger statistical deviation breaks ties. |
+
+A large spike may occur regularly on one channel. Another channel may shift to a slightly higher level and stay there. The statistical score measures the size of each departure, while the surrounding plots show whether it recurs or persists.
+
+Both method figures come from the [project poster](docs/final/poster.pdf). Select either figure to inspect its equations and labels at full resolution.
+
+## Example
+
+On SMD server `machine-1-1`, Stage 1 flagged the interval **[18048, 18138)**. Stage 2 compared 32 nonconstant channels over the same time range.
+
+![The first eight channels shown to the VLM. Channel 0 steps up and channel 8 spikes inside the orange band.](docs/figures/smd-machine-1-1-event-10.png)
+
+*First of four input panels for interval 10. Orange marks the detected interval. Each row has its own vertical scale. One horizontal position represents a block of three original time steps.*
+
+| Final rank | Channel | Observation summarized from the saved VLM response |
 |---:|---:|---|
-| 1 | 8 | 위치 140~141에서 크게 치솟은 뒤 작은 피크가 이어졌다. |
-| 2 | 13 | 구간 초반의 큰 피크 뒤로 작은 피크가 여러 번 나타났다. |
-| 3 | 12 | 구간 안에서 여러 번 치솟았고, 뒤쪽에도 비슷한 묶음이 나타났다. |
-| 4 | 9 | 위치 150과 159~161 부근에 피크가 있었고, 구간 밖인 217 부근에 더 큰 피크가 있었다. |
-| 5 | 0 | 위치 141 부근에서 한 단계 올라간 뒤 약 225까지 높은 수준을 유지했다. |
+| 1 | 8 | A large spike at positions 140–141 is followed by smaller spikes. |
+| 2 | 13 | A sharp peak near the start of the band precedes several smaller peaks. |
+| 3 | 12 | Several spikes appear inside the band. A similar cluster appears later. |
+| 4 | 9 | Spikes appear near 150 and 159–161, with an even larger spike outside the band near 217. |
+| 5 | 0 | A step up near 141 starts a plateau that lasts until about 225. |
 
-이 구간과 겹치는 정답 이벤트의 채널은 `[0, 1, 8, 9, 11, 12, 13, 14]`다. 상위 5개가 모두 정답에 포함됐다. 다만 정답 이벤트는 원본 인덱스 18,071~18,528로, 탐지 구간보다 훨씬 길다. 이 사례처럼 **어느 채널을 잘 찾았는지**와 **이상 구간을 얼마나 정확히 찾았는지**는 따로 평가한다.
+The overlapping labeled event lists channels `[0, 1, 8, 9, 11, 12, 13, 14]` using zero-based indices. All five top-ranked channels appear in that set. The labeled event nevertheless extends from index 18071 through 18528, well beyond the detected interval. This illustrates why the project evaluates **channel ranking** and **interval detection** separately.
 
 <details>
-<summary>재평가한 JSON에서 같은 사례 확인하기</summary>
+<summary>Inspect this example in the saved predictions</summary>
 
-아래 [빠른 시작](#빠른-시작)의 재평가를 마친 터미널에서 실행한다. 파일의 채널 번호는 0부터 시작하며, 구간은 시작을 포함하고 끝을 제외한다.
+Run this in the same shell after completing the [quick start](#quick-start). Channel IDs start at zero. Each interval includes its start and excludes its end.
 
 ```bash
 python - <<'PY'
@@ -50,136 +81,93 @@ for channel in event["ranking"][:5]:
 PY
 ```
 
-첫 줄의 예상 출력은 `18048 18138 [8, 13, 12, 9, 0]`이다.
+Expected first line: `18048 18138 [8, 13, 12, 9, 0]`.
 
 </details>
 
-## 연구 방법
+## Results
 
-```mermaid
-flowchart TD
-    A["다변량 시계열"] --> B["채널별 224시점 선 그래프"]
-    B --> C["DINOv2 패치 특징"]
-    C --> D["A · 급등과 높이 변화"]
-    C --> E["B · 다른 구간과의 패턴 거리"]
-    D --> F["점수 결합과 이중 임계값"]
-    E --> F
-    F --> G["이상 구간의 시작과 끝"]
-    G --> H["채널별 통계 순위"]
-    G --> I["앞뒤 맥락을 본 VLM 순위와 설명"]
-    A --> H
-    A --> I
-    H --> J["순위 합산"]
-    I --> J
-    J --> K["점검할 채널 순서와 관찰 내용"]
-```
+### Interval detection
 
-### Stage 1 · 언제 이상이 발생했는가?
+[All metrics](results/stage1.json) · [Evaluation code](src/evaluate_stage1.py)
 
-[특징 추출](src/vision.py) · [이상 점수와 구간 결정](src/stage1.py)
-
-1. **시각화** — 각 채널을 겹치지 않는 224시점 구간으로 나눠 224×224 선 그래프로 그린다. 가중치를 고정한 DINOv2 ViT-B/14가 이미지마다 16×16개의 패치 특징을 만든다. 패치 한 열은 원본 14시점에 대응한다.
-2. **경로 A** — 두 판별기가 패치에서 급격한 변화와 선의 높이를 읽는다. 채널에 주기성이 있으면 같은 주기 위치에서 반복되는 변화를 기준으로 편차를 계산한다.
-3. **경로 B** — 같은 채널의 다른 구간에서 가장 닮은 패치 열을 찾는다. 비슷한 모양이 여러 구간에 반복되면 낮은 점수를, 다른 곳에서 보기 드문 모양이면 높은 점수를 부여한다.
-4. **구간 결정** — 두 경로의 점수를 각각 평활화하고 중앙값과 사분위 범위로 표준화한 뒤 더한다. 낮은 임계값으로 구간의 범위를 정하고 높은 임계값으로 피크를 확인한다. 간격이 50시점 미만인 구간은 합친다. 높은 임계값을 넘는 구간이 없으면 낮은 임계값을 넘은 구간 중 피크가 가장 큰 하나를 남긴다.
-
-### Stage 2 · 어느 채널부터 점검해야 하는가?
-
-[그래프 생성과 순위 결합](src/stage2.py) · [설명 검증](src/explain.py)
-
-탐지 구간을 기준으로 값이 일정한 채널을 제외한 모든 채널을 평가한다. 통계와 VLM은 서로 다른 정보를 사용한다.
-
-| 기준 | 입력과 계산 |
-|---|---|
-| 통계 | 채널별 전체 테스트 시계열의 중앙값과 MAD를 기준으로 편차를 구하고, 탐지 구간 안에서 절대 편차가 가장 큰 값을 사용한다. |
-| VLM | 구간 앞뒤로 각각 구간 길이의 4배 이상, 최소 400시점을 확보하되 데이터 경계에서 자른다. 같은 시간축에 그린 그래프와 변화가 큰 위치를 보고 채널마다 0~100점과 관찰 문장을 반환한다. |
-| 최종 순위 | 두 점수를 각각 순위로 변환해 합산한다. 합이 큰 채널이 먼저 오고 동점이면 통계 점수가 큰 채널을 우선한다. |
-
-예를 들어 한 채널에서 큰 피크가 반복되면 순간 편차는 커도 해당 구간만의 특이성은 낮을 수 있다. VLM은 앞뒤의 반복 패턴을 비교하고, 통계 점수는 각 채널의 평소 변동 폭에 비해 얼마나 크게 움직였는지 반영한다.
-
-## 실험 결과
-
-### 이상 구간 탐지
-
-[전체 지표 JSON](results/stage1.json) · [평가 코드](src/evaluate_stage1.py)
-
-| 데이터셋 | 평가 대상 | AUC-PR | VUS-PR | AUC-ROC | Affiliation-F | Standard-F1 |
+| Dataset | Evaluation set | AUC-PR | VUS-PR | AUC-ROC | Affiliation-F | Standard-F1 |
 |---|---|---:|---:|---:|---:|---:|
-| SMD | TSB-AD-M 기준 20개 시계열 | 0.4883 | 0.5398 | 0.8988 | 0.8850 | 0.5208 |
-| ASD | 12개 시계열 | 0.5237 | 0.5963 | 0.8992 | 0.8290 | 0.5688 |
+| SMD | 20 series aligned to TSB-AD-M | 0.4883 | 0.5398 | 0.8988 | 0.8850 | 0.5208 |
+| ASD | 12 series | 0.5237 | 0.5963 | 0.8992 | 0.8290 | 0.5688 |
 
-VUS-PR은 이상 구간 경계의 허용 범위를 달리하며 정밀도와 재현율을 평가한다. Standard-F1은 정답 라벨을 이용해 임계값을 선택한 값이므로 실제 운영 임계값에서의 성능과 구분해야 한다.
+VUS-PR summarizes precision and recall across different tolerances around anomaly boundaries. Standard-F1 uses a threshold selected with ground-truth labels. It does not estimate performance at the detector’s label-free operating threshold.
 
-### 이상 채널 순위
+### Channel localization
 
-[전체 결과와 신뢰구간](results/stage2.txt) · [평가 계획 및 실험 기록](results/preregistration.md) · [평가 프로토콜](src/protocol.py)
+[Full results and confidence intervals](results/stage2.txt) · [Experiment plan and amendments](results/preregistration.md) · [Evaluation protocol](src/protocol.py)
 
-SMD 서버 17대에서 탐지한 238개 구간 중 이상 라벨과 채널 정답이 함께 있는 139개 이벤트, 7,630시점을 평가했다. 아래 표는 각 시점에 같은 가중치를 부여한 결과다.
+Across 17 SMD servers, the detector identified 238 intervals. Of these, 139 contained time steps with both anomaly and channel labels. The following table weights each of the 7,630 eligible time steps equally.
 
-| 채널 순위 기준 | HR@100 | HR@150 | NDCG@5 |
+| Ranking method | HR@100 | HR@150 | NDCG@5 |
 |---|---:|---:|---:|
-| Stage 1 시점 점수 | 0.627 | 0.743 | 0.684 |
-| Stage 1 구간 최대 점수 | 0.674 | 0.807 | 0.697 |
-| 통계 점수 | 0.681 | 0.818 | 0.786 |
-| VLM 점수 | 0.704 | 0.847 | 0.748 |
-| **통계와 VLM 순위 결합** | **0.748** | **0.858** | **0.837** |
+| Stage 1 score at each time step | 0.627 | 0.743 | 0.684 |
+| Stage 1 peak over the interval | 0.674 | 0.807 | 0.697 |
+| Robust z-score peak | 0.681 | 0.818 | 0.786 |
+| VLM | 0.704 | 0.847 | 0.748 |
+| **VLM + statistical rank fusion** | **0.748** | **0.858** | **0.837** |
 
-**지표 읽는 법** · 정답 채널이 4개라면 HR@100은 상위 4개, HR@150은 상위 6개에서 정답 4개 중 몇 개를 찾았는지 비율로 계산한다. NDCG@5는 상위 5개 안에서 정답이 앞에 등장할수록 높아진다.
+**Reading the metrics.** If four channels are labeled anomalous, HR@100 measures the fraction recovered in the top four predictions. HR@150 uses the top six. NDCG@5 rewards placing relevant channels closer to the top of the first five results.
 
-긴 이벤트가 결과에 미치는 영향을 확인하기 위해 이벤트마다 같은 가중치를 주고 HR@100을 다시 계산했다. 아래 신뢰구간은 이벤트를 단위로 2,000회 재표집해 구했다.
+Long events contribute more time steps. To check their influence, we also averaged HR@100 with equal weight per event. The confidence intervals below use 2,000 bootstrap samples drawn at the event level.
 
-| 평균 방식 | 통계 단독 | 순위 결합 | 차이의 95% 신뢰구간 |
+| HR@100 weighting | Statistical baseline | Rank fusion | 95% CI for the difference |
 |---|---:|---:|---:|
-| 시점별 | 0.681 | 0.748 | +0.008 ~ +0.150 |
-| 이벤트별 | 0.673 | 0.713 | +0.010 ~ +0.070 |
+| Per time step | 0.681 | 0.748 | +0.008 to +0.150 |
+| Per event | 0.673 | 0.713 | +0.010 to +0.070 |
 
-두 평균 방식 모두 HR@100의 차이는 양수였다. 시점별 NDCG@5도 0.786에서 0.837로 올랐지만, 차이의 95% 신뢰구간은 −0.018~+0.143으로 0을 포함한다.
+Both HR@100 intervals lie above zero. Time-weighted NDCG@5 also rose from 0.786 to 0.837, but the 95% confidence interval for that difference includes zero (−0.018 to +0.143).
 
-### VLM 설명 검증
+### Explanation checks
 
-[검증 결과 JSON](results/explanation.json)에서 채널별 설명 7,678건을 실제 그래프와 대조했다.
+The [automated checks](results/explanation.json) compare 7,678 channel observations with the plotted values.
 
-| 확인한 내용 | 결과 |
+| Check | Result |
 |---|---:|
-| 구간 내 최대 편차로 모델의 변화 언급 여부를 구분한 AUC | 0.789 |
-| 상승 또는 하락 한 방향을 언급한 4,296건 중 최대 편차 방향과 일치한 비율 | 83% |
-| 언급된 위치 16,182개 중 허용 범위 안에 들어온 비율 | 86% |
+| AUC of peak deviation for predicting whether the VLM described a change | 0.789 |
+| Direction agreement among 4,296 observations that mentioned only a rise or only a fall | 83% |
+| Fraction of 16,182 mentioned positions inside the expanded interval | 86% |
 
-위치 검증은 그래프 너비의 10%만큼 양쪽으로 범위를 넓혀 계산했다. 검증기는 영어 표현과 숫자를 규칙으로 추출하므로 복합적인 변화나 문장 전체의 정확성까지 평가하지는 않는다.
+The position check extends each side of the interval by 10% of the plot width. The checker extracts English words and numbers with rules. It can miss complex changes and does not establish the accuracy of an entire sentence.
 
-## 빠른 시작
+## Quick start
 
-**저장된 예측으로 Stage 2를 재평가하는 방법**이다. 원본 SMD 데이터가 필요하며, API 키와 GPU 없이 실행할 수 있다. 아래 명령은 macOS와 Linux 셸 기준이다.
+**Replay the published Stage 2 evaluation without a GPU or API key.** You need the original SMD data and a Git clone. The commands below use a macOS or Linux shell.
 
-### 1. 설치 및 테스트
+### 1. Install and test
 
 ```bash
-git clone https://github.com/nynnu/TSAD.git
-cd TSAD
+git clone https://github.com/gnaynn/ZeroShot-TSAD-Channel-Localization.git
+cd ZeroShot-TSAD-Channel-Localization
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests
 ```
 
-단위 테스트 4개는 데이터 없이 실행할 수 있다. 구간의 경계 처리와 병합, 동점 순위 처리, 상수 채널 제외를 확인한다.
+The four offline tests cover interval boundaries, merging nearby peaks, breaking ranking ties and handling constant channels.
 
-### 2. SMD 데이터 준비
+### 2. Prepare the SMD data
 
-[OmniAnomaly의 ServerMachineDataset](https://github.com/NetManAIOps/OmniAnomaly/tree/master/ServerMachineDataset)에서 아래 세 폴더를 복사한다. 각 서버의 파일명은 세 폴더에서 같아야 한다. 평가 대상 서버 목록은 [common.py](src/common.py)에 있다.
+Copy these three directories from [ServerMachineDataset](https://github.com/NetManAIOps/OmniAnomaly/tree/master/ServerMachineDataset). Use matching file names across directories for the [17 evaluation servers](src/common.py).
 
 ```text
 data/SMD/
-├── test/                  # 시점 × 채널, 쉼표로 구분한 관측값
-├── test_label/            # 시점별 이상 여부
-└── interpretation_label/  # 이벤트별 이상 채널 목록
+├── test/                  # Comma-separated observations, one row per time step
+├── test_label/            # Anomaly labels for each time step
+└── interpretation_label/  # Labeled channels for each event
 ```
 
-데이터가 이미 있다면 복사하지 않고 `export TSAD_DATA=/path/to/data`로 **SMD 폴더의 상위 경로**를 지정할 수 있다.
+If the data already exists elsewhere, set `TSAD_DATA` to the **parent of the SMD directory**. For example, use `export TSAD_DATA=/path/to/data` for `/path/to/data/SMD`.
 
-### 3. 저장된 점수와 응답 복원
+### 3. Restore scores and model responses
 
-[논문 실험 커밋](https://github.com/nynnu/TSAD/tree/a865331b8b75ef66256f0a7aa7a4d052da9f933d)에서 서버별 점수 파일 17개와 VLM 응답 238개를 읽는다. Git 이력이 필요하므로 저장소를 Git으로 복제해야 한다.
+The [experiment snapshot](https://github.com/gnaynn/ZeroShot-TSAD-Channel-Localization/tree/a865331b8b75ef66256f0a7aa7a4d052da9f933d) contains 17 score files and 238 VLM responses. A ZIP download lacks the Git history needed to retrieve them.
 
 ```bash
 git cat-file -e a865331b8b75ef66256f0a7aa7a4d052da9f933d 2>/dev/null || git fetch origin structure-review-20261111
@@ -188,9 +176,9 @@ python src/restore.py
 python src/stage2.py rank
 ```
 
-`restore.py`는 빈 출력 경로에서 한 번만 실행한다. 이미 복원했다면 같은 출력 경로를 지정하고 `rank`부터 실행한다. 이 단계에서 [앞의 사례](#실제-탐지-사례)를 포함한 238개 구간의 순위를 확인할 수 있다.
+Run `restore.py` once in an unused output directory. On subsequent runs, set the same output path and start with `rank`. The ranking file includes the [worked example](#example).
 
-### 4. 논문 수치와 비교
+### 4. Compare with the published results
 
 ```bash
 python src/protocol.py
@@ -200,19 +188,19 @@ diff -u results/stage2.txt "$TSAD_OUTPUT/metrics.txt"
 diff -u results/explanation.json "$TSAD_OUTPUT"/stage2/explain_check_*.json
 ```
 
-두 `diff` 명령이 아무 차이도 출력하지 않으면 저장된 논문 결과와 일치한다.
+If both `diff` commands finish silently with exit status zero, the generated files match the published results.
 
-| 출력 경로 · `TSAD_OUTPUT` 기준 | 내용 |
+| Path under `TSAD_OUTPUT` | Contents |
 |---|---|
-| `stage1/SMD/*.npz` | 시점 점수 `S`, 채널 점수 `Z`, 이상 마스크 `mask`, 평활화 길이 `w` |
-| `stage2/rankings_*.json` | 구간별 채널 순위, VLM 점수와 설명 |
-| `protocol/protocol.json` | 비교 기준별 성능과 평가 대상 통계 |
-| `metrics.txt` | 순위 지표, 평균 방식별 비교와 신뢰구간 |
-| `stage2/explain_check_*.json` | 변화 여부, 방향 및 위치에 대한 검증 결과 |
+| `stage1/SMD/*.npz` | Time scores `S`, channel scores `Z`, anomaly mask `mask` and smoothing width `w` |
+| `stage2/rankings_*.json` | Ranked channels, VLM scores and observations by interval |
+| `protocol/protocol.json` | Baseline metrics and evaluation subsets |
+| `metrics.txt` | Ranking metrics, weighting schemes and confidence intervals |
+| `stage2/explain_check_*.json` | Change, direction and position checks |
 
-## 새 추론
+## New inference
 
-원본 데이터에서 직접 구간을 탐지하려면 복원한 결과와 다른 출력 경로를 지정한다. 첫 실행 시 PyTorch Hub에서 DINOv2를 내려받는다.
+Use a fresh output directory for each new dataset or configuration to avoid reusing cached results. The first Stage 1 run downloads DINOv2 via PyTorch Hub.
 
 ```bash
 export TSAD_OUTPUT=outputs/new
@@ -220,49 +208,73 @@ python -m pip install torch torchvision
 python src/stage1.py SMD machine-1-1
 ```
 
-서버 하나에서 동작을 확인한 뒤 전체 SMD를 처리하면 Stage 2용 그래프와 프롬프트를 로컬에서 생성할 수 있다.
+After checking one server, process the full SMD test set and prepare Stage 2 images and prompts locally.
 
 ```bash
 python src/stage1.py SMD
 python src/stage2.py prepare
 ```
 
-> [!IMPORTANT]
-> 여기까지는 외부 VLM 호출이 없다. `stage2.py run --execute`를 실행하면 그래프와 프롬프트가 외부 API에 전송되고 요금이 발생할 수 있다. 요청 한 건으로 먼저 확인하는 방법과 모델 설정은 [실행 가이드](docs/run.md)에 정리했다.
+<details>
+<summary>Optional: run the VLM on one interval</summary>
 
-Stage 1의 SMD·ASD 평가에는 별도 데이터와 TSB-AD 평가 패키지가 필요하다. [데이터 배치와 지표 계산 방법](docs/run.md)을 참고한다.
+**This step sends graphs and prompts to an external API and may incur charges.** Use data you have permission to share. Set `OPENAI_API_KEY` in your environment and set `VLM_MODEL` to a model that supports images, structured outputs and the requested reasoning settings.
 
-## 저장소 구조
-
-```text
-TSAD/
-├── docs/
-│   ├── final/              논문과 포스터 PDF
-│   ├── figures/            실제 모델 입력 예시
-│   └── run.md              실험별 설치 및 실행 절차
-├── src/
-│   ├── models/             급등과 높이를 판별하는 두 모델
-│   ├── vision.py           이미지 변환과 DINOv2 특징 추출
-│   ├── stage1.py           두 경로의 점수 결합과 구간 탐지
-│   ├── evaluate_stage1.py  SMD·ASD 탐지 지표 계산
-│   ├── stage2.py           그래프 준비, VLM 호출, 순위 결합과 평가
-│   ├── common.py           평가 서버 목록과 공통 지표
-│   ├── protocol.py         기준선과 하위 집단 평가
-│   ├── explain.py          VLM 관찰 문장 검증
-│   └── restore.py          논문 실험의 저장된 예측 복원
-├── results/                논문 수치와 평가 기록
-├── tests/                  오프라인 단위 테스트
-└── requirements.txt        저장된 예측 재평가에 필요한 패키지
+```bash
+python -m pip install openai
+python src/stage2.py run --execute --pilot 1 --model "$VLM_MODEL"
+python src/stage2.py rank --model "$VLM_MODEL"
 ```
 
-## 한계
+To process all intervals, remove `--pilot 1` after reviewing the cost. Run `rank` again, followed by `python src/protocol.py`, `python src/stage2.py eval --model "$VLM_MODEL"` and `python src/explain.py --model "$VLM_MODEL"`. Keep the same `--effort` value across model-specific commands. It defaults to `none`. New model responses may differ from the saved ones.
 
-- **제로샷 범위** — DINOv2의 가중치는 고정했지만 두 판별기는 SMD 정상 구간에 합성한 이상 신호로 학습했다. SMD와 ASD 결과를 확인한 뒤 점수 결합 방식도 선택했으므로, 두 데이터셋만으로 새로운 환경에서의 일반화 성능을 확정할 수 없다.
-- **오프라인 분석** — 같은 테스트 시계열의 다른 구간과 전체 분포를 사용한다. 실시간 경보에 적용하려면 미래 시점을 사용하지 않는 조건에서 별도로 평가해야 한다.
-- **채널 순위의 평가 범위** — Stage 1이 놓친 이벤트는 채널 순위 평가에서 제외된다. 상위 채널은 우선 점검할 대상이며 실제 장애의 인과적 원인을 입증하지 않는다.
+</details>
 
-## 저자와 참고 자료
+<details>
+<summary>Optional: evaluate Stage 1 on SMD and ASD</summary>
 
-김나영 · 김나연 — 한양대학교 데이터사이언스학부, 2026년 졸업 프로젝트
+Place the TSB-AD-M CSV files in `data/TSB-AD-M/` and the ASD series and labels in `data/ASD/test/` and `data/ASD/test_label/`. The evaluator uses the CSV lengths and server-specific offsets for SMD and the full test series for ASD.
 
-[최종 논문](docs/final/paper.pdf) · [포스터](docs/final/poster.pdf) · [DINOv2](https://github.com/facebookresearch/dinov2) · [SMD / OmniAnomaly](https://github.com/NetManAIOps/OmniAnomaly/tree/master/ServerMachineDataset) · [TSB-AD](https://github.com/TheDatumOrg/TSB-AD)
+```bash
+python -m pip install TSB-AD
+python src/evaluate_stage1.py SMD
+python src/stage1.py ASD
+python src/evaluate_stage1.py ASD
+```
+
+</details>
+
+## Repository structure
+
+```text
+.
+├── docs/
+│   ├── final/              Paper and poster PDFs
+│   ├── figures/            Poster diagrams and sample VLM input
+│   └── run.md              Detailed run guide in Korean
+├── src/
+│   ├── models/             Fixed spike and height probes
+│   ├── vision.py           Plot rendering and DINOv2 feature extraction
+│   ├── stage1.py           Branch scoring and interval detection
+│   ├── evaluate_stage1.py  SMD and ASD evaluation
+│   ├── stage2.py           VLM requests, channel ranking and evaluation
+│   ├── common.py           Evaluation cohort and shared metrics
+│   ├── protocol.py         Baselines and evaluation subsets
+│   ├── explain.py          Checks against observed signals
+│   └── restore.py          Recovery of the published predictions
+├── results/                Reported metrics and experiment records
+├── tests/                  Offline unit tests
+└── requirements.txt        Dependencies for replaying saved predictions
+```
+
+## Limitations
+
+- **Zero-shot scope.** DINOv2 is frozen, but the probes were fitted on synthetic spikes added to normal SMD windows. The fusion rule was selected after inspecting both SMD and ASD results. Independent datasets are needed to assess generalization.
+- **Offline evaluation.** The detector uses other windows and distribution statistics from the full test series. A streaming deployment would need a separate evaluation using only past observations.
+- **Conditional diagnosis.** The ranking metrics exclude missed events. The ranked channels suggest where to investigate and do not establish the cause of a failure.
+
+## Project and references
+
+Developed by Nayeon Kim and Nayoung Kim at Hanyang University. This repository is a fork of [nynnu/TSAD](https://github.com/nynnu/TSAD).
+
+[Paper](docs/final/paper.pdf) · [Poster](docs/final/poster.pdf) · [DINOv2](https://github.com/facebookresearch/dinov2) · [SMD / OmniAnomaly](https://github.com/NetManAIOps/OmniAnomaly/tree/master/ServerMachineDataset) · [TSB-AD](https://github.com/TheDatumOrg/TSB-AD)
